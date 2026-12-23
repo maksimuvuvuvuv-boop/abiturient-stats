@@ -1,13 +1,13 @@
 {
-  "generated_at": "23.12.2026 18:44",
+  "generated_at": "23.12.2026 18:55",
   "totals": {
-    "files_unique": 1249,
+    "files_unique": 1250,
     "universities": 250,
     "regions": 104,
-    "records": 345061,
+    "records": 345102,
     "fio_occ": 51475,
     "fio_init_occ": 7,
-    "snils_occ": 293566,
+    "snils_occ": 293607,
     "unique_snils": 195776,
     "unique_fio_full": 45126,
     "unique_fio_init": 7,
@@ -18,7 +18,7 @@
     "cross_uni_people": 7490,
     "ocr_pages": 520,
     "ocr_pending_files": 0,
-    "files_total": 1251,
+    "files_total": 1252,
     "byte_dup_extra": 2
   },
   "slices": {
@@ -42,13 +42,13 @@
       "ocr_pending_files": 0
     },
     "partner": {
-      "files_unique": 256,
+      "files_unique": 257,
       "universities": 113,
       "regions": 41,
-      "records": 229667,
+      "records": 229708,
       "fio_occ": 1725,
       "fio_init_occ": 0,
-      "snils_occ": 227942,
+      "snils_occ": 227983,
       "unique_snils": 161816,
       "unique_fio_full": 1656,
       "unique_fio_init": 0,
@@ -122,13 +122,13 @@
   },
   "content_overlaps": {
     "same_uni_year_unique_sum": 255503,
-    "same_uni_year_groups": 75,
-    "same_uni_year_overlap_people": 52747,
-    "within_partner": 22586,
+    "same_uni_year_groups": 76,
+    "same_uni_year_overlap_people": 52788,
+    "within_partner": 22627,
     "within_moscow": 5265,
     "cross_slice": 24778,
-    "subset_files_count": 345,
-    "mislabeled_suspects_count": 61
+    "subset_files_count": 346,
+    "mislabeled_suspects_count": 62
   },
   "top_pairs": {
     "snils": [
@@ -24606,14 +24606,25 @@
         "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 41,
+      "records": 82,
       "unique_people": 41,
       "unique_snils": 41,
       "unique_fio": 0,
       "source_url": "",
       "folder_path": "data/partner_xlsx",
-      "size_str": "6.2 КБ",
+      "size_str": "12.3 КБ",
       "files": [
+        {
+          "name": "АкадСКР_Москва_2022_все.xlsx",
+          "rel_path": "data/partner_xlsx/АкадСКР_Москва_2022_все.xlsx",
+          "size_bytes": 6250,
+          "size_str": "6.1 КБ",
+          "rows": 41,
+          "unique_people": 41,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        },
         {
           "name": "АкадСКР_Москва_2022_мск2.xlsx",
           "rel_path": "data/partner_xlsx/АкадСКР_Москва_2022_мск2.xlsx",
