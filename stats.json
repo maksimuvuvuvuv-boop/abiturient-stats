@@ -1,24 +1,24 @@
 {
-  "generated_at": "23.12.2026 19:21",
+  "generated_at": "23.12.2026 20:01",
   "totals": {
-    "files_unique": 1274,
-    "universities": 254,
+    "files_unique": 1275,
+    "universities": 255,
     "regions": 104,
-    "records": 357791,
+    "records": 358089,
     "fio_occ": 51475,
     "fio_init_occ": 7,
-    "snils_occ": 306296,
-    "unique_snils": 204448,
+    "snils_occ": 306594,
+    "unique_snils": 204736,
     "unique_fio_full": 45126,
     "unique_fio_init": 7,
     "unique_fio_total": 45133,
-    "unique_people": 249581,
-    "cross_uni_snils": 7284,
+    "unique_people": 249869,
+    "cross_uni_snils": 7294,
     "cross_uni_fio": 269,
-    "cross_uni_people": 7553,
+    "cross_uni_people": 7563,
     "ocr_pages": 520,
     "ocr_pending_files": 0,
-    "files_total": 1276,
+    "files_total": 1277,
     "byte_dup_extra": 2
   },
   "slices": {
@@ -42,21 +42,21 @@
       "ocr_pending_files": 0
     },
     "partner": {
-      "files_unique": 281,
-      "universities": 119,
+      "files_unique": 282,
+      "universities": 120,
       "regions": 41,
-      "records": 242397,
+      "records": 242695,
       "fio_occ": 1725,
       "fio_init_occ": 0,
-      "snils_occ": 240672,
-      "unique_snils": 170542,
+      "snils_occ": 240970,
+      "unique_snils": 170831,
       "unique_fio_full": 1656,
       "unique_fio_init": 0,
       "unique_fio_total": 1656,
-      "unique_people": 172198,
-      "cross_uni_snils": 4711,
+      "unique_people": 172487,
+      "cross_uni_snils": 4720,
       "cross_uni_fio": 68,
-      "cross_uni_people": 4779,
+      "cross_uni_people": 4788,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
@@ -123,7 +123,7 @@
     "overlap_diff_uni": 933
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 264374,
+    "same_uni_year_unique_sum": 264672,
     "same_uni_year_groups": 78,
     "same_uni_year_overlap_people": 56592,
     "within_partner": 26407,
@@ -24792,6 +24792,38 @@
           "size_str": "25.1 КБ",
           "rows": 1016,
           "unique_people": 1016,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "акадгпсмчс",
+      "vuz_short": "АкадГПСМЧС",
+      "vuz_full": "АкадГПСМЧС",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 298,
+      "unique_people": 298,
+      "unique_snils": 298,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "12.2 КБ",
+      "files": [
+        {
+          "name": "АкадГПСМЧС_СПб_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/АкадГПСМЧС_СПб_2024_все.xlsx",
+          "size_bytes": 12468,
+          "size_str": "12.2 КБ",
+          "rows": 298,
+          "unique_people": 298,
           "ident": "СНИЛС",
           "source_url": "",
           "is_dup": false
