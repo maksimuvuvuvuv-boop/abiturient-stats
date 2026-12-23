@@ -1,24 +1,24 @@
 {
-  "generated_at": "23.12.2026 21:24",
+  "generated_at": "23.12.2026 23:43",
   "totals": {
-    "files_unique": 1293,
+    "files_unique": 1296,
     "universities": 257,
     "regions": 104,
-    "records": 412024,
+    "records": 435828,
     "fio_occ": 51475,
     "fio_init_occ": 7,
-    "snils_occ": 360529,
-    "unique_snils": 232155,
+    "snils_occ": 384333,
+    "unique_snils": 240484,
     "unique_fio_full": 45126,
     "unique_fio_init": 7,
     "unique_fio_total": 45133,
-    "unique_people": 277288,
-    "cross_uni_snils": 9183,
+    "unique_people": 285617,
+    "cross_uni_snils": 9597,
     "cross_uni_fio": 269,
-    "cross_uni_people": 9452,
+    "cross_uni_people": 9866,
     "ocr_pages": 520,
     "ocr_pending_files": 0,
-    "files_total": 1295,
+    "files_total": 1298,
     "byte_dup_extra": 2
   },
   "slices": {
@@ -42,21 +42,21 @@
       "ocr_pending_files": 0
     },
     "partner": {
-      "files_unique": 300,
+      "files_unique": 303,
       "universities": 122,
       "regions": 41,
-      "records": 296630,
+      "records": 320434,
       "fio_occ": 1725,
       "fio_init_occ": 0,
-      "snils_occ": 294905,
-      "unique_snils": 198421,
+      "snils_occ": 318709,
+      "unique_snils": 206776,
       "unique_fio_full": 1656,
       "unique_fio_init": 0,
       "unique_fio_total": 1656,
-      "unique_people": 200077,
-      "cross_uni_snils": 6447,
+      "unique_people": 208432,
+      "cross_uni_snils": 6835,
       "cross_uni_fio": 68,
-      "cross_uni_people": 6515,
+      "cross_uni_people": 6903,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
@@ -116,24 +116,28 @@
       "rsuh.ru",
       "synergyuniversity.ru"
     ],
-    "overlap_snils": 22218,
+    "overlap_snils": 22228,
     "overlap_fio": 7,
-    "overlap_people_total": 22225,
+    "overlap_people_total": 22235,
     "overlap_same_uni": 21157,
-    "overlap_diff_uni": 1068
+    "overlap_diff_uni": 1078
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 294577,
-    "same_uni_year_groups": 81,
-    "same_uni_year_overlap_people": 59496,
-    "within_partner": 29310,
+    "same_uni_year_unique_sum": 303333,
+    "same_uni_year_groups": 83,
+    "same_uni_year_overlap_people": 70972,
+    "within_partner": 40786,
     "within_moscow": 5263,
     "cross_slice": 24805,
-    "subset_files_count": 357,
-    "mislabeled_suspects_count": 68
+    "subset_files_count": 358,
+    "mislabeled_suspects_count": 69
   },
   "top_pairs": {
     "snils": [
+      {
+        "pair": "mai.ru <-> мирэа",
+        "count": 892
+      },
       {
         "pair": "herzen.spb.ru <-> spbgik.ru",
         "count": 873
@@ -143,16 +147,12 @@
         "count": 864
       },
       {
-        "pair": "mai.ru <-> мирэа",
-        "count": 691
+        "pair": "muctr.ru <-> мирэа",
+        "count": 634
       },
       {
         "pair": "chesu.ru <-> kubsu.ru",
         "count": 631
-      },
-      {
-        "pair": "muctr.ru <-> мирэа",
-        "count": 566
       },
       {
         "pair": "almazovcentre.ru <-> алмазовскийнмиц",
@@ -191,7 +191,7 @@
         "count": 156
       },
       {
-        "pair": "rsmu.ru <-> stgmu.ru",
+        "pair": "madi.ru <-> мирэа",
         "count": 119
       }
     ],
@@ -23248,13 +23248,13 @@
         "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 194,
-      "unique_people": 194,
-      "unique_snils": 194,
+      "records": 969,
+      "unique_people": 775,
+      "unique_snils": 775,
       "unique_fio": 0,
       "source_url": "https://tyumsmu.ru/",
       "folder_path": "data/partner_xlsx",
-      "size_str": "12.9 КБ",
+      "size_str": "31.4 КБ",
       "files": [
         {
           "name": "ТюмГМУ_2026_объединённый.xlsx",
@@ -23263,6 +23263,17 @@
           "size_str": "12.9 КБ",
           "rows": 194,
           "unique_people": 194,
+          "ident": "СНИЛС",
+          "source_url": "https://tyumsmu.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "ТюмГМУ_Тюмень_2026_все.xlsx",
+          "rel_path": "data/partner_xlsx/ТюмГМУ_Тюмень_2026_все.xlsx",
+          "size_bytes": 18972,
+          "size_str": "18.5 КБ",
+          "rows": 775,
+          "unique_people": 775,
           "ident": "СНИЛС",
           "source_url": "https://tyumsmu.ru/",
           "is_dup": false
@@ -26140,14 +26151,25 @@
         "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 18191,
-      "unique_people": 11794,
-      "unique_snils": 11794,
+      "records": 33982,
+      "unique_people": 16303,
+      "unique_snils": 16303,
       "unique_fio": 0,
       "source_url": "",
       "folder_path": "data/partner_xlsx",
-      "size_str": "706.9 КБ",
+      "size_str": "1.03 МБ",
       "files": [
+        {
+          "name": "МИРЭА_Москва_2022_cdx.xlsx",
+          "rel_path": "data/partner_xlsx/МИРЭА_Москва_2022_cdx.xlsx",
+          "size_bytes": 358322,
+          "size_str": "349.9 КБ",
+          "rows": 15791,
+          "unique_people": 15791,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        },
         {
           "name": "МИРЭА_Москва_2022_все.xlsx",
           "rel_path": "data/partner_xlsx/МИРЭА_Москва_2022_все.xlsx",
@@ -26155,6 +26177,38 @@
           "size_str": "706.9 КБ",
           "rows": 18191,
           "unique_people": 11794,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "мирэа",
+      "vuz_short": "МИРЭА",
+      "vuz_full": "МИРЭА",
+      "year": "2023",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 1567,
+      "unique_people": 1567,
+      "unique_snils": 1567,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "39.5 КБ",
+      "files": [
+        {
+          "name": "МИРЭА_Москва_2023_cdx.xlsx",
+          "rel_path": "data/partner_xlsx/МИРЭА_Москва_2023_cdx.xlsx",
+          "size_bytes": 40435,
+          "size_str": "39.5 КБ",
+          "rows": 1567,
+          "unique_people": 1567,
           "ident": "СНИЛС",
           "source_url": "",
           "is_dup": false
@@ -26600,21 +26654,21 @@
         "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 95,
-      "unique_people": 95,
-      "unique_snils": 95,
+      "records": 5766,
+      "unique_people": 2194,
+      "unique_snils": 2194,
       "unique_fio": 0,
       "source_url": "",
       "folder_path": "data/partner_xlsx",
-      "size_str": "8.9 КБ",
+      "size_str": "200.6 КБ",
       "files": [
         {
           "name": "СыктГУ_Сыктывкар_2023_все.xlsx",
           "rel_path": "data/partner_xlsx/СыктГУ_Сыктывкар_2023_все.xlsx",
-          "size_bytes": 9142,
-          "size_str": "8.9 КБ",
-          "rows": 95,
-          "unique_people": 95,
+          "size_bytes": 205421,
+          "size_str": "200.6 КБ",
+          "rows": 5766,
+          "unique_people": 2194,
           "ident": "СНИЛС",
           "source_url": "",
           "is_dup": false
