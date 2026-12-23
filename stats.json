@@ -1,43 +1,43 @@
 {
-  "generated_at": "23.12.2026 18:24",
+  "generated_at": "23.12.2026 18:44",
   "totals": {
-    "files_unique": 1197,
-    "universities": 228,
-    "regions": 103,
-    "records": 338990,
-    "fio_occ": 48498,
+    "files_unique": 1249,
+    "universities": 250,
+    "regions": 104,
+    "records": 345061,
+    "fio_occ": 51475,
     "fio_init_occ": 7,
-    "snils_occ": 290472,
-    "unique_snils": 192803,
-    "unique_fio_full": 42210,
+    "snils_occ": 293566,
+    "unique_snils": 195776,
+    "unique_fio_full": 45126,
     "unique_fio_init": 7,
-    "unique_fio_total": 42217,
-    "unique_people": 235020,
-    "cross_uni_snils": 7199,
-    "cross_uni_fio": 241,
-    "cross_uni_people": 7440,
+    "unique_fio_total": 45133,
+    "unique_people": 240909,
+    "cross_uni_snils": 7221,
+    "cross_uni_fio": 269,
+    "cross_uni_people": 7490,
     "ocr_pages": 520,
     "ocr_pending_files": 0,
-    "files_total": 1199,
+    "files_total": 1251,
     "byte_dup_extra": 2
   },
   "slices": {
     "russia": {
-      "files_unique": 234,
-      "universities": 118,
-      "regions": 77,
-      "records": 66410,
-      "fio_occ": 30007,
+      "files_unique": 286,
+      "universities": 148,
+      "regions": 79,
+      "records": 72481,
+      "fio_occ": 32984,
       "fio_init_occ": 0,
-      "snils_occ": 36403,
-      "unique_snils": 35524,
-      "unique_fio_full": 29218,
+      "snils_occ": 39497,
+      "unique_snils": 38612,
+      "unique_fio_full": 32138,
       "unique_fio_init": 0,
-      "unique_fio_total": 29218,
-      "unique_people": 64742,
+      "unique_fio_total": 32138,
+      "unique_people": 70750,
       "cross_uni_snils": 67,
-      "cross_uni_fio": 74,
-      "cross_uni_people": 141,
+      "cross_uni_fio": 98,
+      "cross_uni_people": 165,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
@@ -121,13 +121,13 @@
     "overlap_diff_uni": 911
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 249443,
-    "same_uni_year_groups": 73,
-    "same_uni_year_overlap_people": 52736,
+    "same_uni_year_unique_sum": 255503,
+    "same_uni_year_groups": 75,
+    "same_uni_year_overlap_people": 52747,
     "within_partner": 22586,
     "within_moscow": 5265,
-    "cross_slice": 24772,
-    "subset_files_count": 339,
+    "cross_slice": 24778,
+    "subset_files_count": 345,
     "mislabeled_suspects_count": 61
   },
   "top_pairs": {
@@ -239,6 +239,10 @@
         "count": 3
       },
       {
+        "pair": "mi.university <-> mosgu.ru",
+        "count": 3
+      },
+      {
         "pair": "mrsu.ru <-> smolgu.ru",
         "count": 3
       },
@@ -248,10 +252,6 @@
       },
       {
         "pair": "mai.ru <-> smolgu.ru",
-        "count": 2
-      },
-      {
-        "pair": "mai.ru <-> tgpi.ru",
         "count": 2
       }
     ]
@@ -824,6 +824,74 @@
           "unique_people": 456,
           "ident": "СНИЛС",
           "source_url": "https://asu.edu.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "atiso.ru",
+      "vuz_short": "профсоюзов высшего образования \"Академия т",
+      "vuz_full": "Образовательное учреждение профсоюзов высшего образования \"Академия труда и социальных отношений\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 70,
+      "unique_people": 70,
+      "unique_snils": 0,
+      "unique_fio": 70,
+      "source_url": "https://atiso.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "9.0 КБ",
+      "files": [
+        {
+          "name": "atiso.ru_2025_order.xlsx",
+          "rel_path": "data/russia_xlsx/atiso.ru_2025_order.xlsx",
+          "size_bytes": 9213,
+          "size_str": "9.0 КБ",
+          "rows": 70,
+          "unique_people": 70,
+          "ident": "ФИО",
+          "source_url": "https://atiso.ru/upload/iblock/0a9/ufidru2cqede11wmljte35pk61mzb1us/Prikaz-OS_457_SPO_9_40.02.04_26.08.2025.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "atiso.ru",
+      "vuz_short": "профсоюзов высшего образования \"Академия т",
+      "vuz_full": "Образовательное учреждение профсоюзов высшего образования \"Академия труда и социальных отношений\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 52,
+      "unique_people": 52,
+      "unique_snils": 0,
+      "unique_fio": 52,
+      "source_url": "https://atiso.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "8.1 КБ",
+      "files": [
+        {
+          "name": "atiso.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/atiso.ru_2026_order.xlsx",
+          "size_bytes": 8338,
+          "size_str": "8.1 КБ",
+          "rows": 52,
+          "unique_people": 52,
+          "ident": "ФИО",
+          "source_url": "https://atiso.ru/upload/iblock/1dd/x1zpso78a7ymakg9rhf1jfgr5kkub55k/OS_395.pdf",
           "is_dup": false
         }
       ]
@@ -2359,6 +2427,40 @@
       ]
     },
     {
+      "cid": "dashkova.ru",
+      "vuz_short": "Московский Гуманитарный Институт им. Е.Р.",
+      "vuz_full": "Московский Гуманитарный Институт им. Е.Р. Дашковой",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Moscow"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 350,
+      "unique_people": 350,
+      "unique_snils": 0,
+      "unique_fio": 350,
+      "source_url": "https://dashkova.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "20.9 КБ",
+      "files": [
+        {
+          "name": "dashkova.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/dashkova.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 21443,
+          "size_str": "20.9 КБ",
+          "rows": 350,
+          "unique_people": 350,
+          "ident": "ФИО",
+          "source_url": "http://dashkova.ru/sites/default/files/files_for_download/Razdel_POSTUPAYUSHIM/Info_o_prieme/konkurs_ochka_.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "dipacademy.ru",
       "vuz_short": "ДипАкадемия",
       "vuz_full": "Дипломатическая академия МИД России",
@@ -2457,6 +2559,40 @@
           "unique_people": 1,
           "ident": "СНИЛС",
           "source_url": "https://www.dipacademy.ru",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "doctorantura.ru",
+      "vuz_short": "Религиозная организация - духовная образов",
+      "vuz_full": "Религиозная организация - духовная образовательная организация высшего образования Русской Православной Церкви \"Общецерковная аспирантура и докторантура им. святых равноапостольных Кирилла и Мефодия\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 7,
+      "unique_people": 7,
+      "unique_snils": 0,
+      "unique_fio": 7,
+      "source_url": "https://doctorantura.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.6 КБ",
+      "files": [
+        {
+          "name": "doctorantura.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/doctorantura.ru_2026_order.xlsx",
+          "size_bytes": 5753,
+          "size_str": "5.6 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://doctorantura.ru/pdf/dokumenty_doktorantury/prikaz_202_2_3_ot_23_10_2026_g_o_zachislenii_v_doktoranturu.pdf",
           "is_dup": false
         }
       ]
@@ -3676,6 +3812,40 @@
       ]
     },
     {
+      "cid": "gnesin-academy.ru",
+      "vuz_short": "РАМ им. Гнесиных",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Российская академия музыки имени Гнесиных»",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 12,
+      "unique_people": 12,
+      "unique_snils": 0,
+      "unique_fio": 12,
+      "source_url": "http://www.gnesin-academy.ru",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.9 КБ",
+      "files": [
+        {
+          "name": "gnesin-academy.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/gnesin-academy.ru_2026_order.xlsx",
+          "size_bytes": 6082,
+          "size_str": "5.9 КБ",
+          "rows": 12,
+          "unique_people": 12,
+          "ident": "ФИО",
+          "source_url": "https://gnesin-academy.ru/upload/iblock/73f/2iorghxtk56e0iwq4xc6mgzkxyleg3o2/prikaz-1458-ot-19.08.2026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "gorskigau.com",
       "vuz_short": "Горский государственный аграрный университ",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Горский государственный аграрный университет»",
@@ -4488,6 +4658,108 @@
       ]
     },
     {
+      "cid": "ineup.ru",
+      "vuz_short": "Институт экономики и управления в промышле",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Институт экономики и управления в промышленности\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 5,
+      "unique_people": 5,
+      "unique_snils": 0,
+      "unique_fio": 5,
+      "source_url": "https://ineup.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.5 КБ",
+      "files": [
+        {
+          "name": "ineup.ru_unknown_order.xlsx",
+          "rel_path": "data/russia_xlsx/ineup.ru_unknown_order.xlsx",
+          "size_bytes": 5630,
+          "size_str": "5.5 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "http://www.ineup.ru/images/doc_of/abitur/Prikaz_zach_11.10.2018.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ineup.ru",
+      "vuz_short": "Институт экономики и управления в промышле",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Институт экономики и управления в промышленности\"",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 23,
+      "unique_people": 23,
+      "unique_snils": 0,
+      "unique_fio": 23,
+      "source_url": "https://ineup.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.5 КБ",
+      "files": [
+        {
+          "name": "ineup.ru_2024_order.xlsx",
+          "rel_path": "data/russia_xlsx/ineup.ru_2024_order.xlsx",
+          "size_bytes": 6640,
+          "size_str": "6.5 КБ",
+          "rows": 23,
+          "unique_people": 23,
+          "ident": "ФИО",
+          "source_url": "http://ineup.ru/abitur/files/aig/No_228_ot_26.08.24_o_zachislenii_zaochnaya_forma.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ineup.ru",
+      "vuz_short": "Институт экономики и управления в промышле",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Институт экономики и управления в промышленности\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 7,
+      "unique_people": 7,
+      "unique_snils": 0,
+      "unique_fio": 7,
+      "source_url": "https://ineup.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.7 КБ",
+      "files": [
+        {
+          "name": "ineup.ru_2025_order.xlsx",
+          "rel_path": "data/russia_xlsx/ineup.ru_2025_order.xlsx",
+          "size_bytes": 5805,
+          "size_str": "5.7 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "http://ineup.ru/abitur/files/vif/No_274_ot_28.12.24_o_zachislenii_ochno-zaochnaya_forma.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "innopolis.university",
       "vuz_short": "Университет Иннополис",
       "vuz_full": "Автономная некоммерческая организация высшего образования «Университет Иннополис»",
@@ -4517,6 +4789,40 @@
           "unique_people": 19,
           "ident": "ФИО",
           "source_url": "https://innopolis.university/files/В_2025_2026_учебному_году.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "inpsycho.ru",
+      "vuz_short": "МИП",
+      "vuz_full": "Негосударственное образовательное частное учреждение высшего образования \"Московский институт психоанализа\"",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 91,
+      "unique_people": 91,
+      "unique_snils": 0,
+      "unique_fio": 91,
+      "source_url": "http://www.inpsycho.ru",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "9.7 КБ",
+      "files": [
+        {
+          "name": "inpsycho.ru_2020_order.xlsx",
+          "rel_path": "data/russia_xlsx/inpsycho.ru_2020_order.xlsx",
+          "size_bytes": 9948,
+          "size_str": "9.7 КБ",
+          "rows": 91,
+          "unique_people": 91,
+          "ident": "ФИО",
+          "source_url": "https://inpsycho.ru/abitur/files/Prikazy_o_zachislenii_37.03.01_Psixologiya_(uroveny_bakalavriata)_26.03.2020(4).pdf",
           "is_dup": false
         }
       ]
@@ -4734,6 +5040,74 @@
           "unique_people": 86,
           "ident": "СНИЛС",
           "source_url": "https://inpsycho.ru/abitur/files/aim/Prikaz_osnovnoi_etap.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "inpsycho.ru",
+      "vuz_short": "МИП",
+      "vuz_full": "Негосударственное образовательное частное учреждение высшего образования \"Московский институт психоанализа\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "records": 928,
+      "unique_people": 928,
+      "unique_snils": 927,
+      "unique_fio": 1,
+      "source_url": "http://www.inpsycho.ru",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "37.1 КБ",
+      "files": [
+        {
+          "name": "inpsycho.ru_2025_order.xlsx",
+          "rel_path": "data/russia_xlsx/inpsycho.ru_2025_order.xlsx",
+          "size_bytes": 37985,
+          "size_str": "37.1 КБ",
+          "rows": 928,
+          "unique_people": 928,
+          "ident": "СНИЛС + ФИО",
+          "source_url": "https://inpsycho.ru/abitur/files/aiq/MIP_PechatnyeFormyPrikazov_168-12.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "instituteofeurope.ru",
+      "vuz_short": "НАУКИ ИНСТИТУТ ЕВРОПЫ РОССИЙСКОЙ АКАДЕМИИ",
+      "vuz_full": "ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ УЧРЕЖДЕНИЕ НАУКИ ИНСТИТУТ ЕВРОПЫ РОССИЙСКОЙ АКАДЕМИИ НАУК",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Moscow"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 2,
+      "unique_people": 2,
+      "unique_snils": 0,
+      "unique_fio": 2,
+      "source_url": "https://instituteofeurope.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "instituteofeurope.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/instituteofeurope.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 5425,
+          "size_str": "5.3 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://www.instituteofeurope.ru/images/stories/vacancy/1-4.pdf",
           "is_dup": false
         }
       ]
@@ -5229,6 +5603,154 @@
           "unique_people": 22,
           "ident": "СНИЛС",
           "source_url": "https://itpi-mf.ru/DOC/Pravilo_priema_VO_2023/itpi_zach.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "j-univer.ru",
+      "vuz_short": "Еврейский университет",
+      "vuz_full": "Образовательное частное учреждение высшего образования \"Еврейский университет\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 72,
+      "unique_people": 72,
+      "unique_snils": 0,
+      "unique_fio": 72,
+      "source_url": "https://j-univer.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "14.0 КБ",
+      "files": [
+        {
+          "name": "j-univer.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/j-univer.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 8285,
+          "size_str": "8.1 КБ",
+          "rows": 60,
+          "unique_people": 60,
+          "ident": "ФИО",
+          "source_url": "https://j-univer.ru/applicants/spiski-abiturientov/",
+          "is_dup": false
+        },
+        {
+          "name": "j-univer.ru_unknown_order.xlsx",
+          "rel_path": "data/russia_xlsx/j-univer.ru_unknown_order.xlsx",
+          "size_bytes": 6023,
+          "size_str": "5.9 КБ",
+          "rows": 12,
+          "unique_people": 12,
+          "ident": "ФИО",
+          "source_url": "https://j-univer.ru/wp-content/uploads/prikaz-04-01-19-035.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "j-univer.ru",
+      "vuz_short": "Еврейский университет",
+      "vuz_full": "Образовательное частное учреждение высшего образования \"Еврейский университет\"",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 33,
+      "unique_people": 33,
+      "unique_snils": 0,
+      "unique_fio": 33,
+      "source_url": "https://j-univer.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.0 КБ",
+      "files": [
+        {
+          "name": "j-univer.ru_2022_order.xlsx",
+          "rel_path": "data/russia_xlsx/j-univer.ru_2022_order.xlsx",
+          "size_bytes": 7125,
+          "size_str": "7.0 КБ",
+          "rows": 33,
+          "unique_people": 33,
+          "ident": "ФИО",
+          "source_url": "https://j-univer.ru/wp-content/uploads/22-23_prikaz_zachislenie-na-1-kurs_zaochnoe.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "j-univer.ru",
+      "vuz_short": "Еврейский университет",
+      "vuz_full": "Образовательное частное учреждение высшего образования \"Еврейский университет\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 6,
+      "unique_people": 6,
+      "unique_snils": 0,
+      "unique_fio": 6,
+      "source_url": "https://j-univer.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.5 КБ",
+      "files": [
+        {
+          "name": "j-univer.ru_2025_order.xlsx",
+          "rel_path": "data/russia_xlsx/j-univer.ru_2025_order.xlsx",
+          "size_bytes": 5671,
+          "size_str": "5.5 КБ",
+          "rows": 6,
+          "unique_people": 6,
+          "ident": "ФИО",
+          "source_url": "https://j-univer.ru/wp-content/uploads/prikaz-o-zachislenii-zaochnoe-2025-1.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "j-univer.ru",
+      "vuz_short": "Еврейский университет",
+      "vuz_full": "Образовательное частное учреждение высшего образования \"Еврейский университет\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 29,
+      "unique_people": 29,
+      "unique_snils": 0,
+      "unique_fio": 29,
+      "source_url": "https://j-univer.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.7 КБ",
+      "files": [
+        {
+          "name": "j-univer.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/j-univer.ru_2026_order.xlsx",
+          "size_bytes": 6845,
+          "size_str": "6.7 КБ",
+          "rows": 29,
+          "unique_people": 29,
+          "ident": "ФИО",
+          "source_url": "https://j-univer.ru/wp-content/uploads/prikaz-o-zachislenii-obshhij-ochnoe-2026-2.pdf",
           "is_dup": false
         }
       ]
@@ -9507,6 +10029,40 @@
       ]
     },
     {
+      "cid": "mfua.ru",
+      "vuz_short": "МФЮА",
+      "vuz_full": "Аккредитованное образовательное частное учреждение высшего образования «Московский финансово-юридический университет МФЮА»",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 8,
+      "unique_people": 8,
+      "unique_snils": 0,
+      "unique_fio": 8,
+      "source_url": "http://www.mfua.ru",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.8 КБ",
+      "files": [
+        {
+          "name": "mfua.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/mfua.ru_2026_order.xlsx",
+          "size_bytes": 5931,
+          "size_str": "5.8 КБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://www.mfua.ru/abitur/files/aib/26010201570.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "mgafk.ru",
       "vuz_short": "Московская государственная академия физиче",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Московская государственная академия физической культуры\"",
@@ -9570,6 +10126,74 @@
           "unique_people": 30,
           "ident": "ФИО",
           "source_url": "https://mgafk.ru/konkurs-pps/download/spisokrabotnikovsokonchaniemkonkursav2026_2027.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mgei.ru",
+      "vuz_short": "Московский гуманитарно-экономический инсти",
+      "vuz_full": "Московский гуманитарно-экономический институт",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Moscow"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 217,
+      "unique_people": 217,
+      "unique_snils": 217,
+      "unique_fio": 0,
+      "source_url": "https://mgei.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "13.2 КБ",
+      "files": [
+        {
+          "name": "mgei.ru_2024_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mgei.ru_2024_competitive_list.xlsx",
+          "size_bytes": 13511,
+          "size_str": "13.2 КБ",
+          "rows": 217,
+          "unique_people": 217,
+          "ident": "СНИЛС",
+          "source_url": "https://mgei.ru/upload/P/Списки%20зачисленных%2031_07_2024%20(бакалавриат,%20специалитет).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mgppu.ru",
+      "vuz_short": "Московский государственный психолого-педаг",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Московский государственный психолого-педагогический университет\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 5,
+      "unique_people": 5,
+      "unique_snils": 5,
+      "unique_fio": 0,
+      "source_url": "https://mgppu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.4 КБ",
+      "files": [
+        {
+          "name": "mgppu.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mgppu.ru_2025_competitive_list.xlsx",
+          "size_bytes": 5555,
+          "size_str": "5.4 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "СНИЛС",
+          "source_url": "https://mgppu.ru/resources/abitur/priem2025/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B%2C%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8B%D0%B5%20%D0%BF%D0%BE%D1%87%D1%82%D0%BE%D0%B9%2020252.pdf",
           "is_dup": false
         }
       ]
@@ -10151,6 +10775,74 @@
           "unique_people": 308,
           "ident": "ФИО",
           "source_url": "https://mgri.ru/abitur/files/zip/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1220_ot_07.08.2026_Prik_Byudghet_26._BAK_ot_(65616v2)_.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mgsu.ru",
+      "vuz_short": "Национальный исследовательский Московский",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Национальный исследовательский Московский государственный строительный университет\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 135,
+      "unique_people": 135,
+      "unique_snils": 0,
+      "unique_fio": 135,
+      "source_url": "https://mgsu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "11.3 КБ",
+      "files": [
+        {
+          "name": "mgsu.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mgsu.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 11565,
+          "size_str": "11.3 КБ",
+          "rows": 135,
+          "unique_people": 135,
+          "ident": "ФИО",
+          "source_url": "https://mgsu.ru/science/N-Issled_i_innovac_deyat/otraslevoe-byuro-nauchnykh-perevodov/spisok_predvarit_itog_30092026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mgsu.ru",
+      "vuz_short": "Национальный исследовательский Московский",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Национальный исследовательский Московский государственный строительный университет\"",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 7,
+      "unique_people": 7,
+      "unique_snils": 0,
+      "unique_fio": 7,
+      "source_url": "https://mgsu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.6 КБ",
+      "files": [
+        {
+          "name": "mgsu.ru_2022_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mgsu.ru_2022_competitive_list.xlsx",
+          "size_bytes": 5749,
+          "size_str": "5.6 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://mgsu.ru/science/Nauchniye_meropr/Konkursi-i-granti/!Anketa_06.2022_образец.xlsx",
           "is_dup": false
         }
       ]
@@ -10921,6 +11613,108 @@
       ]
     },
     {
+      "cid": "mguu.ru",
+      "vuz_short": "Московский городской университет управлени",
+      "vuz_full": "Государственное автономное образовательное учреждение высшего образования \"Московский городской университет управления Правительства Москвы имени Ю.М.Лужкова\"",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 6,
+      "unique_people": 6,
+      "unique_snils": 0,
+      "unique_fio": 6,
+      "source_url": "https://mguu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.6 КБ",
+      "files": [
+        {
+          "name": "mguu.ru_2020_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mguu.ru_2020_competitive_list.xlsx",
+          "size_bytes": 5691,
+          "size_str": "5.6 КБ",
+          "rows": 6,
+          "unique_people": 6,
+          "ident": "ФИО",
+          "source_url": "https://mguu.ru/wp-content/uploads/2020/05/Ivanov-Mihail-Sergeevich.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mguu.ru",
+      "vuz_short": "Московский городской университет управлени",
+      "vuz_full": "Государственное автономное образовательное учреждение высшего образования \"Московский городской университет управления Правительства Москвы имени Ю.М.Лужкова\"",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 5,
+      "unique_people": 5,
+      "unique_snils": 0,
+      "unique_fio": 5,
+      "source_url": "https://mguu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.5 КБ",
+      "files": [
+        {
+          "name": "mguu.ru_2022_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mguu.ru_2022_competitive_list.xlsx",
+          "size_bytes": 5618,
+          "size_str": "5.5 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mguu.ru/wp-content/uploads/2022/05/Kalachikova-i-dr..pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mguu.ru",
+      "vuz_short": "Московский городской университет управлени",
+      "vuz_full": "Государственное автономное образовательное учреждение высшего образования \"Московский городской университет управления Правительства Москвы имени Ю.М.Лужкова\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "source_url": "https://mguu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.2 КБ",
+      "files": [
+        {
+          "name": "mguu.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mguu.ru_2025_competitive_list.xlsx",
+          "size_bytes": 5346,
+          "size_str": "5.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mguu.ru/wp-content/uploads/2025/05/Nikitin-M.S.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "mhatschool",
       "vuz_short": "MHATSCHOOL",
       "vuz_full": "MHATSCHOOL",
@@ -11038,6 +11832,40 @@
           "unique_people": 4,
           "ident": "СНИЛС",
           "source_url": "http://mhatschool.ru/upload/medialibrary/74c/i0fo3jsjekrzvmqh0brrlmwmgd97dbwc/6.%20Сведения%20о%20зачислении%20%20(ТХОС-КОСТЮМ)%20(бюджет).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mi.university",
+      "vuz_short": "Международный университет в Москве",
+      "vuz_full": "Международный университет в Москве",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Moscow"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 116,
+      "unique_people": 116,
+      "unique_snils": 0,
+      "unique_fio": 116,
+      "source_url": "https://mi.university/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "11.2 КБ",
+      "files": [
+        {
+          "name": "mi.university_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mi.university_2026_competitive_list.xlsx",
+          "size_bytes": 11447,
+          "size_str": "11.2 КБ",
+          "rows": 116,
+          "unique_people": 116,
+          "ident": "ФИО",
+          "source_url": "https://mi.university/wp-content/uploads/2026/05/Список-ППС-Университета-у-которых-заканчивается-срок-действия-ТД-в-2026-году-1.pdf",
           "is_dup": false
         }
       ]
@@ -11176,6 +12004,142 @@
           "unique_people": 761,
           "ident": "СНИЛС",
           "source_url": "http://www.miet.ru",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "miiimel.ru",
+      "vuz_short": "Международный институт информатики, управл",
+      "vuz_full": "Негосударственное образовательное частное учреждение высшего образования «Международный институт информатики, управления, экономики и права в г. Москве»",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 8,
+      "unique_people": 8,
+      "unique_snils": 0,
+      "unique_fio": 8,
+      "source_url": "https://miiimel.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.7 КБ",
+      "files": [
+        {
+          "name": "miiimel.ru_2020_order.xlsx",
+          "rel_path": "data/russia_xlsx/miiimel.ru_2020_order.xlsx",
+          "size_bytes": 5801,
+          "size_str": "5.7 КБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://miiimel.ru/wp-content/uploads/2020/03/Приказ-зачисление-17.03.20.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "miiimel.ru",
+      "vuz_short": "Международный институт информатики, управл",
+      "vuz_full": "Негосударственное образовательное частное учреждение высшего образования «Международный институт информатики, управления, экономики и права в г. Москве»",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 287,
+      "unique_people": 287,
+      "unique_snils": 0,
+      "unique_fio": 287,
+      "source_url": "https://miiimel.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "19.2 КБ",
+      "files": [
+        {
+          "name": "miiimel.ru_2021_order.xlsx",
+          "rel_path": "data/russia_xlsx/miiimel.ru_2021_order.xlsx",
+          "size_bytes": 19610,
+          "size_str": "19.2 КБ",
+          "rows": 287,
+          "unique_people": 287,
+          "ident": "ФИО",
+          "source_url": "https://miiimel.ru/wp-content/uploads/2021/02/Приказ-о-зач.-15.01.21.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "miiimel.ru",
+      "vuz_short": "Международный институт информатики, управл",
+      "vuz_full": "Негосударственное образовательное частное учреждение высшего образования «Международный институт информатики, управления, экономики и права в г. Москве»",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 23,
+      "unique_people": 23,
+      "unique_snils": 0,
+      "unique_fio": 23,
+      "source_url": "https://miiimel.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.4 КБ",
+      "files": [
+        {
+          "name": "miiimel.ru_2023_order.xlsx",
+          "rel_path": "data/russia_xlsx/miiimel.ru_2023_order.xlsx",
+          "size_bytes": 6559,
+          "size_str": "6.4 КБ",
+          "rows": 23,
+          "unique_people": 23,
+          "ident": "ФИО",
+          "source_url": "https://miiimel.ru/wp-content/uploads/2023/11/prikaz-o-zachichislenii-31.08.23g.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "miiimel.ru",
+      "vuz_short": "Международный институт информатики, управл",
+      "vuz_full": "Негосударственное образовательное частное учреждение высшего образования «Международный институт информатики, управления, экономики и права в г. Москве»",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 4,
+      "unique_people": 4,
+      "unique_snils": 0,
+      "unique_fio": 4,
+      "source_url": "https://miiimel.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.4 КБ",
+      "files": [
+        {
+          "name": "miiimel.ru_2025_order.xlsx",
+          "rel_path": "data/russia_xlsx/miiimel.ru_2025_order.xlsx",
+          "size_bytes": 5543,
+          "size_str": "5.4 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://miiimel.ru/wp-content/uploads/2025/06/prikaz-o-zachislenii-ot-30.08.2024g.pdf",
           "is_dup": false
         }
       ]
@@ -11403,6 +12367,74 @@
           "unique_people": 2,
           "ident": "СНИЛС",
           "source_url": "https://www.mosconsv.ru/upload/images/Documents/Priem/2023/zachislenie_perevod_10082023.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mosgu.ru",
+      "vuz_short": "Московский гуманитарный университет",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Московский гуманитарный университет\"",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 184,
+      "unique_people": 184,
+      "unique_snils": 0,
+      "unique_fio": 184,
+      "source_url": "https://mosgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "13.7 КБ",
+      "files": [
+        {
+          "name": "mosgu.ru_2023_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mosgu.ru_2023_competitive_list.xlsx",
+          "size_bytes": 14068,
+          "size_str": "13.7 КБ",
+          "rows": 184,
+          "unique_people": 184,
+          "ident": "ФИО",
+          "source_url": "https://mosgu.ru/about/konkurs-pps/2017-2018_spisok_PPS,u_kotoryh_istekaet_srok_izbraniya_po_konkursu.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mospolytech.ru",
+      "vuz_short": "Мосполитех",
+      "vuz_full": "Московский политехнический университет",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "source_url": "https://mospolytech.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.2 КБ",
+      "files": [
+        {
+          "name": "mospolytech.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mospolytech.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 5365,
+          "size_str": "5.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mospolytech.ru/postupayushchim/priem-v-universitet/raiting-obshezhitiy/",
           "is_dup": false
         }
       ]
@@ -14196,6 +15228,52 @@
       ]
     },
     {
+      "cid": "mspi.moscow",
+      "vuz_short": "Московский социально-педагогический инстит",
+      "vuz_full": "Негосударственное образовательное учреждение высшего образования \"Московский социально-педагогический институт\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 139,
+      "unique_people": 139,
+      "unique_snils": 0,
+      "unique_fio": 139,
+      "source_url": "https://mspi.moscow/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "17.2 КБ",
+      "files": [
+        {
+          "name": "mspi.moscow_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mspi.moscow_2026_competitive_list.xlsx",
+          "size_bytes": 8358,
+          "size_str": "8.2 КБ",
+          "rows": 59,
+          "unique_people": 59,
+          "ident": "ФИО",
+          "source_url": "https://doc.mspi.moscow/ab/26/Z/1 350б от 29.08.26 прот. 3 от 28.08.26 БЮДЖ 26_27 (1).pdf",
+          "is_dup": false
+        },
+        {
+          "name": "mspi.moscow_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/mspi.moscow_2026_order.xlsx",
+          "size_bytes": 9207,
+          "size_str": "9.0 КБ",
+          "rows": 80,
+          "unique_people": 80,
+          "ident": "ФИО",
+          "source_url": "https://doc.mspi.moscow/ab/26/Z/1 351б Приказ № 1850 от 31.08.2026 (1).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "mtkspb.ru",
       "vuz_short": "Санкт-Петербургский технический институт м",
       "vuz_full": "Санкт-Петербургский технический институт медицинских",
@@ -14708,6 +15786,40 @@
       ]
     },
     {
+      "cid": "muppi.ru",
+      "vuz_short": "Международный университет психолого-педаго",
+      "vuz_full": "Негосударственное образовательное частное учреждение высшего образования \"Международный университет психолого-педагогических инноваций\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 12,
+      "unique_people": 12,
+      "unique_snils": 0,
+      "unique_fio": 12,
+      "source_url": "https://muppi.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.9 КБ",
+      "files": [
+        {
+          "name": "muppi.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/muppi.ru_2026_competitive_list.xlsx",
+          "size_bytes": 5996,
+          "size_str": "5.9 КБ",
+          "rows": 12,
+          "unique_people": 12,
+          "ident": "ФИО",
+          "source_url": "https://muppi.ru/entrant/priyem-2026/normativnye-dokumenty/приказ%207%20от%2015.01.2026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "narfu.ru",
       "vuz_short": "Северный (Арктический) федеральный универс",
       "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования «Северный (Арктический) федеральный университет имени М. В. Ломоносова».",
@@ -14875,6 +15987,40 @@
           "unique_people": 347,
           "ident": "СНИЛС",
           "source_url": "https://www.nibmoscow.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "niomed.org",
+      "vuz_short": "Национальный институт организации медицинс",
+      "vuz_full": "Автономная некоммерческая организация высшего образования «Национальный институт организации медицинской деятельности»",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 4,
+      "unique_people": 4,
+      "unique_snils": 4,
+      "unique_fio": 0,
+      "source_url": "https://niomed.org/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.4 КБ",
+      "files": [
+        {
+          "name": "niomed.org_2024_order.xlsx",
+          "rel_path": "data/russia_xlsx/niomed.org_2024_order.xlsx",
+          "size_bytes": 5479,
+          "size_str": "5.4 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "СНИЛС",
+          "source_url": "http://niomed.org/abitur/files/zis/001-O_zachislenii_v_kontingent_obuchayuschixsya-PDF.pdf.sig",
           "is_dup": false
         }
       ]
@@ -15351,6 +16497,74 @@
           "unique_people": 235,
           "ident": "СНИЛС",
           "source_url": "https://www.osu.ru/doc/646",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ouep.ru",
+      "vuz_short": "Открытый университет экономики, управления",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Открытый университет экономики, управления и права\"",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 1,
+      "unique_fio": 0,
+      "source_url": "https://ouep.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.2 КБ",
+      "files": [
+        {
+          "name": "ouep.ru_2024_order.xlsx",
+          "rel_path": "data/russia_xlsx/ouep.ru_2024_order.xlsx",
+          "size_bytes": 5326,
+          "size_str": "5.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "СНИЛС",
+          "source_url": "https://ouep.ru/wp-content/uploads/01_130-c_31.10.2024.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ouep.ru",
+      "vuz_short": "Открытый университет экономики, управления",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Открытый университет экономики, управления и права\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 154,
+      "unique_people": 154,
+      "unique_snils": 154,
+      "unique_fio": 0,
+      "source_url": "https://ouep.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "10.7 КБ",
+      "files": [
+        {
+          "name": "ouep.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/ouep.ru_2025_competitive_list.xlsx",
+          "size_bytes": 10909,
+          "size_str": "10.7 КБ",
+          "rows": 154,
+          "unique_people": 154,
+          "ident": "СНИЛС",
+          "source_url": "https://ouep.ru/wp-content/uploads/2025/04/spisok_vstupit.ispyt_bak1.pdf",
           "is_dup": false
         }
       ]
@@ -15846,6 +17060,40 @@
       "cid": "raa.ru",
       "vuz_short": "РААН",
       "vuz_full": "Автономная некоммерческая организация высшего образования «Российский университет адвокатуры и нотариата имени Г.Б. Мирзоева»",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 9,
+      "unique_people": 9,
+      "unique_snils": 9,
+      "unique_fio": 0,
+      "source_url": "http://www.raa.ru",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.6 КБ",
+      "files": [
+        {
+          "name": "raa.ru_2022_order.xlsx",
+          "rel_path": "data/russia_xlsx/raa.ru_2022_order.xlsx",
+          "size_bytes": 5687,
+          "size_str": "5.6 КБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "СНИЛС",
+          "source_url": "https://raa.ru/abitur/files/185_BAK_3110(1).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "raa.ru",
+      "vuz_short": "РААН",
+      "vuz_full": "Автономная некоммерческая организация высшего образования «Российский университет адвокатуры и нотариата имени Г.Б. Мирзоева»",
       "year": "2022_2023",
       "slice": "moscow",
       "regions": [
@@ -15947,6 +17195,52 @@
       "cid": "raa.ru",
       "vuz_short": "РААН",
       "vuz_full": "Автономная некоммерческая организация высшего образования «Российский университет адвокатуры и нотариата имени Г.Б. Мирзоева»",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 60,
+      "unique_people": 55,
+      "unique_snils": 55,
+      "unique_fio": 0,
+      "source_url": "http://www.raa.ru",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "12.6 КБ",
+      "files": [
+        {
+          "name": "raa.ru_2023_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/raa.ru_2023_competitive_list.xlsx",
+          "size_bytes": 7359,
+          "size_str": "7.2 КБ",
+          "rows": 55,
+          "unique_people": 55,
+          "ident": "СНИЛС",
+          "source_url": "https://raa.ru/abitur/files/Spisok_abiturientov_03.08._bez_fio_(1).docx",
+          "is_dup": false
+        },
+        {
+          "name": "raa.ru_2023_order.xlsx",
+          "rel_path": "data/russia_xlsx/raa.ru_2023_order.xlsx",
+          "size_bytes": 5522,
+          "size_str": "5.4 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "СНИЛС",
+          "source_url": "https://raa.ru/abitur/files/100_zach_212.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "raa.ru",
+      "vuz_short": "РААН",
+      "vuz_full": "Автономная некоммерческая организация высшего образования «Российский университет адвокатуры и нотариата имени Г.Б. Мирзоева»",
       "year": "2025_2026",
       "slice": "moscow",
       "regions": [
@@ -16013,6 +17307,40 @@
       ]
     },
     {
+      "cid": "reaviz.ru",
+      "vuz_short": "Реавиз",
+      "vuz_full": "Частное учреждение образовательная организация высшего образования «Московский медицинский университет «Реавиз»",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 46,
+      "unique_people": 46,
+      "unique_snils": 0,
+      "unique_fio": 46,
+      "source_url": "https://mmu.reaviz.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.5 КБ",
+      "files": [
+        {
+          "name": "mmu.reaviz.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mmu.reaviz.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 7666,
+          "size_str": "7.5 КБ",
+          "rows": 46,
+          "unique_people": 46,
+          "ident": "ФИО",
+          "source_url": "https://mmu.reaviz.ru/konkurs_grantov/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "rgsai.ru",
       "vuz_short": "РГСАИ",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Российская государственная специализированная академия искусств\"",
@@ -16043,6 +17371,74 @@
           "unique_people": 6,
           "ident": "ФИО",
           "source_url": "https://rgsai.ru/upload/medialibrary/fe0/k96o53k3xtatympihr9dkt1ov1d4xlvz.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rgsu.net",
+      "vuz_short": "Российский государственный социальный унив",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Российский государственный социальный университет»",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 21,
+      "unique_people": 21,
+      "unique_snils": 0,
+      "unique_fio": 21,
+      "source_url": "https://rgsu.net/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.4 КБ",
+      "files": [
+        {
+          "name": "rgsu.net_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/rgsu.net_unknown_competitive_list.xlsx",
+          "size_bytes": 6556,
+          "size_str": "6.4 КБ",
+          "rows": 21,
+          "unique_people": 21,
+          "ident": "ФИО",
+          "source_url": "https://rgsu.net/netcat_files/multiUpload/storage/S/spiski%20postupayuschih%20na%20podgotovitel'noe%20otdelenie%202026-2027%20(2).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rgsu.net",
+      "vuz_short": "Российский государственный социальный унив",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Российский государственный социальный университет»",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 3,
+      "unique_people": 3,
+      "unique_snils": 0,
+      "unique_fio": 3,
+      "source_url": "https://rgsu.net/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.4 КБ",
+      "files": [
+        {
+          "name": "rgsu.net_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/rgsu.net_2026_order.xlsx",
+          "size_bytes": 5516,
+          "size_str": "5.4 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "https://rgsu.net/netcat_files/507/1232/Prikaz_o_zachislenii_na_podgotovitel_noe_otdelenie_RGSU_2026_g..pdf",
           "is_dup": false
         }
       ]
@@ -16624,6 +18020,40 @@
       ]
     },
     {
+      "cid": "rguts.ru",
+      "vuz_short": "РГУТИС",
+      "vuz_full": "Институт туризма и гостеприимства (г.Москва) (филиал) федерального государственного бюджетного образовательного учреждения высшего образования \"Российский государственный университет туризма и сервиса\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "records": 697,
+      "unique_people": 697,
+      "unique_snils": 328,
+      "unique_fio": 369,
+      "source_url": "https://rguts.ru",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "36.2 КБ",
+      "files": [
+        {
+          "name": "rguts.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/rguts.ru_2026_order.xlsx",
+          "size_bytes": 37044,
+          "size_str": "36.2 КБ",
+          "rows": 697,
+          "unique_people": 697,
+          "ident": "СНИЛС + ФИО",
+          "source_url": "https://rguts.ru/files/document/0007cd3c47e78d2a198452dc855a45d6.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "rhga.ru",
       "vuz_short": "Русская христианская гуманитарная академия",
       "vuz_full": "Автономная некоммерческая организация высшего образования \"Русская христианская гуманитарная академия им. Ф.М. Достоевского\"",
@@ -16653,6 +18083,40 @@
           "unique_people": 389,
           "ident": "СНИЛС",
           "source_url": "https://rhga.ru/upload/iblock/049/38n7ipx4r0ij45j8imk3xjkg0o2q5q2b.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rmat.ru",
+      "vuz_short": "Российская международная академия туризма",
+      "vuz_full": "Образовательное частное учреждение высшего образования \"Российская международная академия туризма\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Московская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 355,
+      "unique_people": 355,
+      "unique_snils": 355,
+      "unique_fio": 0,
+      "source_url": "https://rmat.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "17.6 КБ",
+      "files": [
+        {
+          "name": "rmat.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/rmat.ru_2026_order.xlsx",
+          "size_bytes": 18060,
+          "size_str": "17.6 КБ",
+          "rows": 355,
+          "unique_people": 355,
+          "ident": "СНИЛС",
+          "source_url": "https://www.rmat.ru/rupriem_zachislenie/rubiblioteka1/wyswyg/file/2026_dokyment/10_2026/prikaz_spo_06_10_2026_na_sayt.pdf",
           "is_dup": false
         }
       ]
@@ -17019,6 +18483,52 @@
           "unique_people": 34,
           "ident": "ФИО",
           "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2030.07.2026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rpa-mu.ru",
+      "vuz_short": "ВГУЮ (РПА)",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Всероссийский государственный университет юстиции (РПА Минюста России)»",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "records": 1399,
+      "unique_people": 1399,
+      "unique_snils": 1034,
+      "unique_fio": 365,
+      "source_url": "http://rpa-mu.ru",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "63.6 КБ",
+      "files": [
+        {
+          "name": "rpa-mu.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/rpa-mu.ru_2026_competitive_list.xlsx",
+          "size_bytes": 41396,
+          "size_str": "40.4 КБ",
+          "rows": 1034,
+          "unique_people": 1034,
+          "ident": "СНИЛС",
+          "source_url": "https://izh.rpa-mu.ru/Media/izh/Priem2026/SpiskiPostup2026/SPO-3.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "rpa-mu.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/rpa-mu.ru_2026_order.xlsx",
+          "size_bytes": 23726,
+          "size_str": "23.2 КБ",
+          "rows": 365,
+          "unique_people": 365,
+          "ident": "ФИО",
+          "source_url": "https://kzn.rpa-mu.ru/Media/kzn/priem%202025/Приказ%20№%2001%201456-стф%20от%2019.08.2026%20с%20ЭЦП.pdf",
           "is_dup": false
         }
       ]
@@ -17476,6 +18986,40 @@
       ]
     },
     {
+      "cid": "rsuh.ru",
+      "vuz_short": "РГГУ",
+      "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Российский государственный гуманитарный университет\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 193,
+      "unique_people": 193,
+      "unique_snils": 0,
+      "unique_fio": 193,
+      "source_url": "https://www.rsuh.ru",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "14.4 КБ",
+      "files": [
+        {
+          "name": "rsuh.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/rsuh.ru_2026_competitive_list.xlsx",
+          "size_bytes": 14737,
+          "size_str": "14.4 КБ",
+          "rows": 193,
+          "unique_people": 193,
+          "ident": "ФИО",
+          "source_url": "https://rsuh.ru/upload/press/konkurs_pps/Прилож_к_приказу_список_ППС_истек_ТК.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "ruc.su",
       "vuz_short": "РУК",
       "vuz_full": "Российский университет кооперации",
@@ -17863,6 +19407,74 @@
       ]
     },
     {
+      "cid": "schnittke-mgim.ru",
+      "vuz_short": "города Москвы \"Московский государственный",
+      "vuz_full": "Государственное бюджетное образовательное учреждение высшего образования города Москвы \"Московский государственный институт музыки имени А.Г. Шнитке\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 42,
+      "unique_people": 42,
+      "unique_snils": 0,
+      "unique_fio": 42,
+      "source_url": "https://schnittke-mgim.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.2 КБ",
+      "files": [
+        {
+          "name": "schnittke-mgim.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/schnittke-mgim.ru_2025_competitive_list.xlsx",
+          "size_bytes": 7407,
+          "size_str": "7.2 КБ",
+          "rows": 42,
+          "unique_people": 42,
+          "ident": "ФИО",
+          "source_url": "http://schnittke-mgim.ru/upload/files/competitions/konkurs-imeni-Meshko-uchastniki-2-tura.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "schnittke-mgim.ru",
+      "vuz_short": "города Москвы \"Московский государственный",
+      "vuz_full": "Государственное бюджетное образовательное учреждение высшего образования города Москвы \"Московский государственный институт музыки имени А.Г. Шнитке\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 61,
+      "unique_people": 61,
+      "unique_snils": 0,
+      "unique_fio": 61,
+      "source_url": "https://schnittke-mgim.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "8.5 КБ",
+      "files": [
+        {
+          "name": "schnittke-mgim.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/schnittke-mgim.ru_2026_order.xlsx",
+          "size_bytes": 8667,
+          "size_str": "8.5 КБ",
+          "rows": 61,
+          "unique_people": 61,
+          "ident": "ФИО",
+          "source_url": "http://schnittke-mgim.ru/upload/files/38-%D0%BB%D1%81%20%D0%9C%D0%9A%20%D0%BE%D1%82%2027_07_2026%20%D0%BE%20%D0%B7%D0%B0%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%A1%D0%90%D0%99%D0%A2(1).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "sevsu.ru",
       "vuz_short": "СевГУ",
       "vuz_full": "Севастопольский государственный университет",
@@ -18058,6 +19670,52 @@
           "unique_people": 1965,
           "ident": "ФИО",
           "source_url": "https://sfedu.ru/ppsr/files/approve39-2023.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "sfga.ru",
+      "vuz_short": "Столичная Финансово-Гуманитарная Академия",
+      "vuz_full": "Столичная Финансово-Гуманитарная Академия",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Moscow"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 181,
+      "unique_people": 181,
+      "unique_snils": 0,
+      "unique_fio": 181,
+      "source_url": "https://sfga.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "18.7 КБ",
+      "files": [
+        {
+          "name": "sfga.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/sfga.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 13610,
+          "size_str": "13.3 КБ",
+          "rows": 178,
+          "unique_people": 178,
+          "ident": "ФИО",
+          "source_url": "http://sfga.ru/download/files/pk/2015/spisok_postup_2015.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "sfga.ru_unknown_order.xlsx",
+          "rel_path": "data/russia_xlsx/sfga.ru_unknown_order.xlsx",
+          "size_bytes": 5530,
+          "size_str": "5.4 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "http://sfga.ru/entrance_examination/2018/о зачислении на 1 курс (бакалавриат) от 30.09.17.pdf",
           "is_dup": false
         }
       ]
