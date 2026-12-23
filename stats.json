@@ -1,24 +1,24 @@
 {
-  "generated_at": "23.12.2026 19:16",
+  "generated_at": "23.12.2026 19:21",
   "totals": {
-    "files_unique": 1270,
-    "universities": 253,
+    "files_unique": 1274,
+    "universities": 254,
     "regions": 104,
-    "records": 356835,
+    "records": 357791,
     "fio_occ": 51475,
     "fio_init_occ": 7,
-    "snils_occ": 305340,
-    "unique_snils": 203508,
+    "snils_occ": 306296,
+    "unique_snils": 204448,
     "unique_fio_full": 45126,
     "unique_fio_init": 7,
     "unique_fio_total": 45133,
-    "unique_people": 248641,
-    "cross_uni_snils": 7269,
+    "unique_people": 249581,
+    "cross_uni_snils": 7284,
     "cross_uni_fio": 269,
-    "cross_uni_people": 7538,
+    "cross_uni_people": 7553,
     "ocr_pages": 520,
     "ocr_pending_files": 0,
-    "files_total": 1272,
+    "files_total": 1276,
     "byte_dup_extra": 2
   },
   "slices": {
@@ -42,21 +42,21 @@
       "ocr_pending_files": 0
     },
     "partner": {
-      "files_unique": 277,
-      "universities": 118,
+      "files_unique": 281,
+      "universities": 119,
       "regions": 41,
-      "records": 241441,
+      "records": 242397,
       "fio_occ": 1725,
       "fio_init_occ": 0,
-      "snils_occ": 239716,
-      "unique_snils": 169600,
+      "snils_occ": 240672,
+      "unique_snils": 170542,
       "unique_fio_full": 1656,
       "unique_fio_init": 0,
       "unique_fio_total": 1656,
-      "unique_people": 171256,
-      "cross_uni_snils": 4698,
+      "unique_people": 172198,
+      "cross_uni_snils": 4711,
       "cross_uni_fio": 68,
-      "cross_uni_people": 4766,
+      "cross_uni_people": 4779,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
@@ -123,14 +123,14 @@
     "overlap_diff_uni": 933
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 263418,
+    "same_uni_year_unique_sum": 264374,
     "same_uni_year_groups": 78,
     "same_uni_year_overlap_people": 56592,
     "within_partner": 26407,
     "within_moscow": 5263,
     "cross_slice": 24804,
     "subset_files_count": 353,
-    "mislabeled_suspects_count": 64
+    "mislabeled_suspects_count": 65
   },
   "top_pairs": {
     "snils": [
@@ -8260,13 +8260,13 @@
         "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 3,
-      "unique_people": 3,
-      "unique_snils": 3,
+      "records": 656,
+      "unique_people": 656,
+      "unique_snils": 656,
       "unique_fio": 0,
       "source_url": "https://www.magtu.ru/",
       "folder_path": "data/partner_xlsx",
-      "size_str": "5.3 КБ",
+      "size_str": "32.0 КБ",
       "files": [
         {
           "name": "МГТУ_2022_объединённый.xlsx",
@@ -8275,6 +8275,17 @@
           "size_str": "5.3 КБ",
           "rows": 3,
           "unique_people": 3,
+          "ident": "СНИЛС",
+          "source_url": "https://www.magtu.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "МГТУ_Майкоп_2022_все.xlsx",
+          "rel_path": "data/partner_xlsx/МГТУ_Майкоп_2022_все.xlsx",
+          "size_bytes": 27252,
+          "size_str": "26.6 КБ",
+          "rows": 653,
+          "unique_people": 653,
           "ident": "СНИЛС",
           "source_url": "https://www.magtu.ru/",
           "is_dup": false
@@ -25657,6 +25668,38 @@
       "cid": "мау",
       "vuz_short": "МАУ",
       "vuz_full": "МАУ",
+      "year": "2022",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 153,
+      "unique_people": 153,
+      "unique_snils": 153,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "11.4 КБ",
+      "files": [
+        {
+          "name": "МАУ_Апатиты_2022_все.xlsx",
+          "rel_path": "data/partner_xlsx/МАУ_Апатиты_2022_все.xlsx",
+          "size_bytes": 11658,
+          "size_str": "11.4 КБ",
+          "rows": 153,
+          "unique_people": 153,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "мау",
+      "vuz_short": "МАУ",
+      "vuz_full": "МАУ",
       "year": "2024",
       "slice": "partner",
       "regions": [],
@@ -26342,6 +26385,70 @@
           "size_str": "15.8 КБ",
           "rows": 441,
           "unique_people": 440,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "яргау",
+      "vuz_short": "ЯрГАУ",
+      "vuz_full": "ЯрГАУ",
+      "year": "2022",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 135,
+      "unique_people": 135,
+      "unique_snils": 135,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "9.4 КБ",
+      "files": [
+        {
+          "name": "ЯрГАУ_Ярославль_2022_все.xlsx",
+          "rel_path": "data/partner_xlsx/ЯрГАУ_Ярославль_2022_все.xlsx",
+          "size_bytes": 9607,
+          "size_str": "9.4 КБ",
+          "rows": 135,
+          "unique_people": 135,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "яргау",
+      "vuz_short": "ЯрГАУ",
+      "vuz_full": "ЯрГАУ",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 15,
+      "unique_people": 15,
+      "unique_snils": 15,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "ЯрГАУ_Ярославль_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/ЯрГАУ_Ярославль_2024_все.xlsx",
+          "size_bytes": 5411,
+          "size_str": "5.3 КБ",
+          "rows": 15,
+          "unique_people": 15,
           "ident": "СНИЛС",
           "source_url": "",
           "is_dup": false
