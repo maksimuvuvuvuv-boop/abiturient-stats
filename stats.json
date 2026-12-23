@@ -1,43 +1,43 @@
 {
-  "generated_at": "23.12.2026 16:27",
+  "generated_at": "23.12.2026 17:00",
   "totals": {
-    "files_unique": 837,
-    "universities": 102,
+    "files_unique": 868,
+    "universities": 113,
     "regions": 40,
-    "records": 122109,
+    "records": 139202,
     "fio_occ": 18491,
     "fio_init_occ": 7,
-    "snils_occ": 103598,
-    "unique_snils": 89606,
+    "snils_occ": 120691,
+    "unique_snils": 101946,
     "unique_fio_full": 13077,
     "unique_fio_init": 7,
     "unique_fio_total": 13084,
-    "unique_people": 102690,
-    "cross_uni_snils": 2510,
+    "unique_people": 115030,
+    "cross_uni_snils": 2675,
     "cross_uni_fio": 101,
-    "cross_uni_people": 2611,
+    "cross_uni_people": 2776,
     "ocr_pages": 520,
     "ocr_pending_files": 0,
-    "files_total": 839,
+    "files_total": 870,
     "byte_dup_extra": 2
   },
   "slices": {
     "partner": {
-      "files_unique": 130,
-      "universities": 77,
+      "files_unique": 161,
+      "universities": 89,
       "regions": 40,
-      "records": 79196,
+      "records": 96289,
       "fio_occ": 1725,
       "fio_init_occ": 0,
-      "snils_occ": 77471,
-      "unique_snils": 71621,
+      "snils_occ": 94564,
+      "unique_snils": 86113,
       "unique_fio_full": 1656,
       "unique_fio_init": 0,
       "unique_fio_total": 1656,
-      "unique_people": 73277,
-      "cross_uni_snils": 2344,
+      "unique_people": 87769,
+      "cross_uni_snils": 2501,
       "cross_uni_fio": 68,
-      "cross_uni_people": 2412,
+      "cross_uni_people": 2569,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
@@ -81,29 +81,30 @@
     }
   },
   "cross_slice": {
-    "overlap_universities": 5,
+    "overlap_universities": 6,
     "overlap_university_ids": [
       "dipacademy.ru",
       "madi.ru",
       "mai.ru",
       "mgutm.ru",
+      "miet.ru",
       "muctr.ru"
     ],
-    "overlap_snils": 5353,
+    "overlap_snils": 7505,
     "overlap_fio": 7,
-    "overlap_people_total": 5360,
-    "overlap_same_uni": 5225,
-    "overlap_diff_uni": 135
+    "overlap_people_total": 7512,
+    "overlap_same_uni": 7369,
+    "overlap_diff_uni": 143
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 108504,
-    "same_uni_year_groups": 27,
-    "same_uni_year_overlap_people": 10667,
-    "within_partner": 2294,
+    "same_uni_year_unique_sum": 121058,
+    "same_uni_year_groups": 33,
+    "same_uni_year_overlap_people": 14022,
+    "within_partner": 3497,
     "within_moscow": 5534,
-    "cross_slice": 2839,
-    "subset_files_count": 29,
-    "mislabeled_suspects_count": 7
+    "cross_slice": 4991,
+    "subset_files_count": 48,
+    "mislabeled_suspects_count": 9
   },
   "top_pairs": {
     "snils": [
@@ -130,6 +131,10 @@
       {
         "pair": "kazangmu.ru <-> rsmu.ru",
         "count": 80
+      },
+      {
+        "pair": "кгу <-> кгукурск",
+        "count": 67
       },
       {
         "pair": "kurskmed.com <-> vrngmu.ru",
@@ -160,12 +165,8 @@
         "count": 42
       },
       {
-        "pair": "kubsu.ru <-> uni-dubna.ru",
-        "count": 37
-      },
-      {
-        "pair": "ksma.ru <-> vrngmu.ru",
-        "count": 33
+        "pair": "rsmu.ru <-> башгму",
+        "count": 41
       }
     ],
     "fio": [
@@ -3727,16 +3728,17 @@
       ],
       "types": [
         "Бюджет",
-        "Дополнительный набор"
+        "Дополнительный набор",
+        "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 390,
-      "unique_people": 390,
-      "unique_snils": 390,
+      "records": 2161,
+      "unique_people": 1764,
+      "unique_snils": 1764,
       "unique_fio": 0,
       "source_url": "https://www.madi.ru",
       "folder_path": "data/partner_xlsx",
-      "size_str": "18.6 КБ",
+      "size_str": "79.7 КБ",
       "files": [
         {
           "name": "МАДИ_2022_объединённый.xlsx",
@@ -3747,6 +3749,17 @@
           "unique_people": 390,
           "ident": "СНИЛС",
           "source_url": "https://www.madi.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "МАДИ_Москва_2022_все.xlsx",
+          "rel_path": "data/partner_xlsx/МАДИ_Москва_2022_все.xlsx",
+          "size_bytes": 62551,
+          "size_str": "61.1 КБ",
+          "rows": 1771,
+          "unique_people": 1764,
+          "ident": "СНИЛС",
+          "source_url": "https://www.madi.ru",
           "is_dup": false
         }
       ]
@@ -3852,16 +3865,17 @@
       ],
       "types": [
         "Бюджет",
-        "Дополнительный набор"
+        "Дополнительный набор",
+        "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 245,
-      "unique_people": 245,
-      "unique_snils": 245,
+      "records": 1123,
+      "unique_people": 920,
+      "unique_snils": 920,
       "unique_fio": 0,
       "source_url": "https://www.madi.ru",
       "folder_path": "data/partner_xlsx",
-      "size_str": "13.9 КБ",
+      "size_str": "48.5 КБ",
       "files": [
         {
           "name": "МАДИ_2023_объединённый.xlsx",
@@ -3872,6 +3886,17 @@
           "unique_people": 245,
           "ident": "СНИЛС",
           "source_url": "https://www.madi.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "МАДИ_Москва_2023_все.xlsx",
+          "rel_path": "data/partner_xlsx/МАДИ_Москва_2023_все.xlsx",
+          "size_bytes": 35466,
+          "size_str": "34.6 КБ",
+          "rows": 878,
+          "unique_people": 874,
+          "ident": "СНИЛС",
+          "source_url": "https://www.madi.ru",
           "is_dup": false
         }
       ]
@@ -4003,13 +4028,13 @@
         "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 435,
-      "unique_people": 435,
-      "unique_snils": 435,
+      "records": 1579,
+      "unique_people": 1143,
+      "unique_snils": 1143,
       "unique_fio": 0,
       "source_url": "https://www.madi.ru",
       "folder_path": "data/partner_xlsx",
-      "size_str": "18.9 КБ",
+      "size_str": "63.3 КБ",
       "files": [
         {
           "name": "МАДИ_2024_объединённый.xlsx",
@@ -4020,6 +4045,17 @@
           "unique_people": 435,
           "ident": "СНИЛС",
           "source_url": "https://www.madi.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "МАДИ_Москва_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/МАДИ_Москва_2024_все.xlsx",
+          "size_bytes": 45402,
+          "size_str": "44.3 КБ",
+          "rows": 1144,
+          "unique_people": 1143,
+          "ident": "СНИЛС",
+          "source_url": "https://www.madi.ru",
           "is_dup": false
         }
       ]
@@ -7122,6 +7158,40 @@
       ]
     },
     {
+      "cid": "miet.ru",
+      "vuz_short": "МИЭТ",
+      "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Национальный исследовательский университет \"Московский институт электронной техники\"",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 761,
+      "unique_people": 761,
+      "unique_snils": 761,
+      "unique_fio": 0,
+      "source_url": "http://www.miet.ru",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "28.9 КБ",
+      "files": [
+        {
+          "name": "МИЭТ_Москва_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/МИЭТ_Москва_2024_все.xlsx",
+          "size_bytes": 29605,
+          "size_str": "28.9 КБ",
+          "rows": 761,
+          "unique_people": 761,
+          "ident": "СНИЛС",
+          "source_url": "http://www.miet.ru",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "mkgtu.ru",
       "vuz_short": "МКГТУ",
       "vuz_full": "Майкопский государственный технологический университет",
@@ -7293,14 +7363,25 @@
         "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 10,
-      "unique_people": 10,
-      "unique_snils": 10,
+      "records": 20,
+      "unique_people": 20,
+      "unique_snils": 20,
       "unique_fio": 0,
       "source_url": "https://mospolytech.ru/",
       "folder_path": "data/partner_xlsx",
-      "size_str": "5.8 КБ",
+      "size_str": "11.0 КБ",
       "files": [
+        {
+          "name": "МосПолитех_Москва_2023_все.xlsx",
+          "rel_path": "data/partner_xlsx/МосПолитех_Москва_2023_все.xlsx",
+          "size_bytes": 5390,
+          "size_str": "5.3 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "СНИЛС",
+          "source_url": "https://mospolytech.ru/",
+          "is_dup": false
+        },
         {
           "name": "Мосполитех_2023_объединённый.xlsx",
           "rel_path": "data/partner_xlsx/Мосполитех_2023_объединённый.xlsx",
@@ -7308,6 +7389,40 @@
           "size_str": "5.8 КБ",
           "rows": 10,
           "unique_people": 10,
+          "ident": "СНИЛС",
+          "source_url": "https://mospolytech.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mospolytech.ru",
+      "vuz_short": "Мосполитех",
+      "vuz_full": "Московский политехнический университет",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 838,
+      "unique_people": 838,
+      "unique_snils": 838,
+      "unique_fio": 0,
+      "source_url": "https://mospolytech.ru/",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "40.2 КБ",
+      "files": [
+        {
+          "name": "МосПолитех_Москва_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/МосПолитех_Москва_2024_все.xlsx",
+          "size_bytes": 41131,
+          "size_str": "40.2 КБ",
+          "rows": 838,
+          "unique_people": 838,
           "ident": "СНИЛС",
           "source_url": "https://mospolytech.ru/",
           "is_dup": false
@@ -9841,16 +9956,17 @@
         "Москва"
       ],
       "types": [
-        "Внебюджет"
+        "Внебюджет",
+        "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 38,
-      "unique_people": 38,
-      "unique_snils": 38,
+      "records": 243,
+      "unique_people": 204,
+      "unique_snils": 204,
       "unique_fio": 0,
       "source_url": "https://msal.ru/",
       "folder_path": "data/partner_xlsx",
-      "size_str": "6.4 КБ",
+      "size_str": "22.7 КБ",
       "files": [
         {
           "name": "МГЮА_2024_объединённый.xlsx",
@@ -9859,6 +9975,28 @@
           "size_str": "6.4 КБ",
           "rows": 38,
           "unique_people": 38,
+          "ident": "СНИЛС",
+          "source_url": "https://msal.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "МГЮА_Москва_2024_контракт.xlsx",
+          "rel_path": "data/partner_xlsx/МГЮА_Москва_2024_контракт.xlsx",
+          "size_bytes": 8611,
+          "size_str": "8.4 КБ",
+          "rows": 111,
+          "unique_people": 111,
+          "ident": "СНИЛС",
+          "source_url": "https://msal.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "МГЮА_Москва_2024_контракт_вар2.xlsx",
+          "rel_path": "data/partner_xlsx/МГЮА_Москва_2024_контракт_вар2.xlsx",
+          "size_bytes": 8121,
+          "size_str": "7.9 КБ",
+          "rows": 94,
+          "unique_people": 94,
           "ident": "СНИЛС",
           "source_url": "https://msal.ru/",
           "is_dup": false
@@ -10508,13 +10646,13 @@
         "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 31,
-      "unique_people": 31,
-      "unique_snils": 31,
+      "records": 123,
+      "unique_people": 110,
+      "unique_snils": 110,
       "unique_fio": 0,
       "source_url": "https://orgma.ru/",
       "folder_path": "data/partner_xlsx",
-      "size_str": "6.5 КБ",
+      "size_str": "14.2 КБ",
       "files": [
         {
           "name": "ОрГМУ_2025_объединённый.xlsx",
@@ -10523,6 +10661,62 @@
           "size_str": "6.5 КБ",
           "rows": 31,
           "unique_people": 31,
+          "ident": "СНИЛС",
+          "source_url": "https://orgma.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "ОрГМУ_Оренбург_2025_ординатура_целевая.xlsx",
+          "rel_path": "data/partner_xlsx/ОрГМУ_Оренбург_2025_ординатура_целевая.xlsx",
+          "size_bytes": 7885,
+          "size_str": "7.7 КБ",
+          "rows": 92,
+          "unique_people": 92,
+          "ident": "СНИЛС",
+          "source_url": "https://orgma.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "orgma.ru",
+      "vuz_short": "ОрГМУ",
+      "vuz_full": "Оренбургский государственный медицинский университет",
+      "year": "2026",
+      "slice": "partner",
+      "regions": [
+        "Оренбург"
+      ],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 205,
+      "unique_people": 205,
+      "unique_snils": 205,
+      "unique_fio": 0,
+      "source_url": "https://orgma.ru/",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "16.2 КБ",
+      "files": [
+        {
+          "name": "ОрГМУ_Оренбург_2026_ординатура_бюджет.xlsx",
+          "rel_path": "data/partner_xlsx/ОрГМУ_Оренбург_2026_ординатура_бюджет.xlsx",
+          "size_bytes": 7025,
+          "size_str": "6.9 КБ",
+          "rows": 62,
+          "unique_people": 62,
+          "ident": "СНИЛС",
+          "source_url": "https://orgma.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "ОрГМУ_Оренбург_2026_ординатура_целевая.xlsx",
+          "rel_path": "data/partner_xlsx/ОрГМУ_Оренбург_2026_ординатура_целевая.xlsx",
+          "size_bytes": 9514,
+          "size_str": "9.3 КБ",
+          "rows": 143,
+          "unique_people": 143,
           "ident": "СНИЛС",
           "source_url": "https://orgma.ru/",
           "is_dup": false
@@ -12050,16 +12244,17 @@
         "Смоленск"
       ],
       "types": [
-        "Дополнительный набор"
+        "Дополнительный набор",
+        "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 201,
-      "unique_people": 201,
-      "unique_snils": 201,
+      "records": 823,
+      "unique_people": 617,
+      "unique_snils": 617,
       "unique_fio": 0,
       "source_url": "https://www.smolgu.ru/",
       "folder_path": "data/partner_xlsx",
-      "size_str": "11.7 КБ",
+      "size_str": "38.2 КБ",
       "files": [
         {
           "name": "СмолГУ_2022_объединённый.xlsx",
@@ -12068,6 +12263,17 @@
           "size_str": "11.7 КБ",
           "rows": 201,
           "unique_people": 201,
+          "ident": "СНИЛС",
+          "source_url": "https://www.smolgu.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "СмолГУ_Смоленск_2022_все.xlsx",
+          "rel_path": "data/partner_xlsx/СмолГУ_Смоленск_2022_все.xlsx",
+          "size_bytes": 27146,
+          "size_str": "26.5 КБ",
+          "rows": 622,
+          "unique_people": 617,
           "ident": "СНИЛС",
           "source_url": "https://www.smolgu.ru/",
           "is_dup": false
@@ -12088,13 +12294,13 @@
         "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 132,
-      "unique_people": 132,
-      "unique_snils": 132,
+      "records": 610,
+      "unique_people": 477,
+      "unique_snils": 477,
       "unique_fio": 0,
       "source_url": "https://www.smolgu.ru/",
       "folder_path": "data/partner_xlsx",
-      "size_str": "9.6 КБ",
+      "size_str": "31.6 КБ",
       "files": [
         {
           "name": "СмолГУ_2023_объединённый.xlsx",
@@ -12103,6 +12309,17 @@
           "size_str": "9.6 КБ",
           "rows": 132,
           "unique_people": 132,
+          "ident": "СНИЛС",
+          "source_url": "https://www.smolgu.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "СмолГУ_Смоленск_2023_все.xlsx",
+          "rel_path": "data/partner_xlsx/СмолГУ_Смоленск_2023_все.xlsx",
+          "size_bytes": 22549,
+          "size_str": "22.0 КБ",
+          "rows": 478,
+          "unique_people": 477,
           "ident": "СНИЛС",
           "source_url": "https://www.smolgu.ru/",
           "is_dup": false
@@ -12123,13 +12340,13 @@
         "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 603,
-      "unique_people": 603,
-      "unique_snils": 603,
+      "records": 1924,
+      "unique_people": 1318,
+      "unique_snils": 1318,
       "unique_fio": 0,
       "source_url": "https://www.smolgu.ru/",
       "folder_path": "data/partner_xlsx",
-      "size_str": "24.9 КБ",
+      "size_str": "75.4 КБ",
       "files": [
         {
           "name": "СмолГУ_2024_объединённый.xlsx",
@@ -12138,6 +12355,17 @@
           "size_str": "24.9 КБ",
           "rows": 603,
           "unique_people": 603,
+          "ident": "СНИЛС",
+          "source_url": "https://www.smolgu.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "СмолГУ_Смоленск_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/СмолГУ_Смоленск_2024_все.xlsx",
+          "size_bytes": 51640,
+          "size_str": "50.4 КБ",
+          "rows": 1321,
+          "unique_people": 1307,
           "ident": "СНИЛС",
           "source_url": "https://www.smolgu.ru/",
           "is_dup": false
@@ -13740,6 +13968,412 @@
       ]
     },
     {
+      "cid": "башгму",
+      "vuz_short": "БашГМУ",
+      "vuz_full": "БашГМУ",
+      "year": "2023",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 1848,
+      "unique_people": 1826,
+      "unique_snils": 1826,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "66.9 КБ",
+      "files": [
+        {
+          "name": "БашГМУ_Уфа_2023_все.xlsx",
+          "rel_path": "data/partner_xlsx/БашГМУ_Уфа_2023_все.xlsx",
+          "size_bytes": 68513,
+          "size_str": "66.9 КБ",
+          "rows": 1848,
+          "unique_people": 1826,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "башгму",
+      "vuz_short": "БашГМУ",
+      "vuz_full": "БашГМУ",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 1206,
+      "unique_people": 1202,
+      "unique_snils": 1202,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "42.0 КБ",
+      "files": [
+        {
+          "name": "БашГМУ_Уфа_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/БашГМУ_Уфа_2024_все.xlsx",
+          "size_bytes": 42990,
+          "size_str": "42.0 КБ",
+          "rows": 1206,
+          "unique_people": 1202,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "вгту",
+      "vuz_short": "ВГТУ",
+      "vuz_full": "ВГТУ",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 2325,
+      "unique_people": 2322,
+      "unique_snils": 2322,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "86.5 КБ",
+      "files": [
+        {
+          "name": "ВГТУ_Воронеж_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/ВГТУ_Воронеж_2024_все.xlsx",
+          "size_bytes": 88611,
+          "size_str": "86.5 КБ",
+          "rows": 2325,
+          "unique_people": 2322,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "волгу",
+      "vuz_short": "ВолГУ",
+      "vuz_full": "ВолГУ",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 439,
+      "unique_people": 178,
+      "unique_snils": 178,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "19.6 КБ",
+      "files": [
+        {
+          "name": "ВолГУ_Волгоград_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/ВолГУ_Волгоград_2024_все.xlsx",
+          "size_bytes": 20078,
+          "size_str": "19.6 КБ",
+          "rows": 439,
+          "unique_people": 178,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "гумрф",
+      "vuz_short": "ГУМРФ",
+      "vuz_full": "ГУМРФ",
+      "year": "2022",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 36,
+      "unique_people": 18,
+      "unique_snils": 18,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "6.4 КБ",
+      "files": [
+        {
+          "name": "ГУМРФ_СПб_2022_все.xlsx",
+          "rel_path": "data/partner_xlsx/ГУМРФ_СПб_2022_все.xlsx",
+          "size_bytes": 6568,
+          "size_str": "6.4 КБ",
+          "rows": 36,
+          "unique_people": 18,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "гумрф",
+      "vuz_short": "ГУМРФ",
+      "vuz_full": "ГУМРФ",
+      "year": "2023",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 684,
+      "unique_people": 646,
+      "unique_snils": 646,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "29.6 КБ",
+      "files": [
+        {
+          "name": "ГУМРФ_СПб_2023_все.xlsx",
+          "rel_path": "data/partner_xlsx/ГУМРФ_СПб_2023_все.xlsx",
+          "size_bytes": 30300,
+          "size_str": "29.6 КБ",
+          "rows": 684,
+          "unique_people": 646,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "дгу",
+      "vuz_short": "ДГУ",
+      "vuz_full": "ДГУ",
+      "year": "2023",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 52,
+      "unique_people": 52,
+      "unique_snils": 52,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "11.4 КБ",
+      "files": [
+        {
+          "name": "ДГУ_Махачкала_2023_аспирантура_доп.xlsx",
+          "rel_path": "data/partner_xlsx/ДГУ_Махачкала_2023_аспирантура_доп.xlsx",
+          "size_bytes": 5566,
+          "size_str": "5.4 КБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        },
+        {
+          "name": "ДГУ_Махачкала_2023_аспирантура_контракт.xlsx",
+          "rel_path": "data/partner_xlsx/ДГУ_Махачкала_2023_аспирантура_контракт.xlsx",
+          "size_bytes": 6158,
+          "size_str": "6.0 КБ",
+          "rows": 35,
+          "unique_people": 35,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "дгу",
+      "vuz_short": "ДГУ",
+      "vuz_full": "ДГУ",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 38,
+      "unique_people": 38,
+      "unique_snils": 38,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "11.0 КБ",
+      "files": [
+        {
+          "name": "ДГУ_Махачкала_2024_аспирантура_бюджет.xlsx",
+          "rel_path": "data/partner_xlsx/ДГУ_Махачкала_2024_аспирантура_бюджет.xlsx",
+          "size_bytes": 5081,
+          "size_str": "5.0 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        },
+        {
+          "name": "ДГУ_Махачкала_2024_аспирантура_контракт.xlsx",
+          "rel_path": "data/partner_xlsx/ДГУ_Махачкала_2024_аспирантура_контракт.xlsx",
+          "size_bytes": 6162,
+          "size_str": "6.0 КБ",
+          "rows": 35,
+          "unique_people": 35,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "кгу",
+      "vuz_short": "КГУ",
+      "vuz_full": "КГУ",
+      "year": "2023",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 136,
+      "unique_people": 136,
+      "unique_snils": 136,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "12.7 КБ",
+      "files": [
+        {
+          "name": "КГУ_Курск_2023_все.xlsx",
+          "rel_path": "data/partner_xlsx/КГУ_Курск_2023_все.xlsx",
+          "size_bytes": 13054,
+          "size_str": "12.7 КБ",
+          "rows": 136,
+          "unique_people": 136,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "кгу",
+      "vuz_short": "КГУ",
+      "vuz_full": "КГУ",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 57,
+      "unique_people": 57,
+      "unique_snils": 57,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "7.5 КБ",
+      "files": [
+        {
+          "name": "КГУ_Курск_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/КГУ_Курск_2024_все.xlsx",
+          "size_bytes": 7655,
+          "size_str": "7.5 КБ",
+          "rows": 57,
+          "unique_people": 57,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "кгукурск",
+      "vuz_short": "КГУКурск",
+      "vuz_full": "КГУКурск",
+      "year": "2023",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 67,
+      "unique_people": 67,
+      "unique_snils": 67,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "7.7 КБ",
+      "files": [
+        {
+          "name": "КГУКурск_Курск_2023_целевая.xlsx",
+          "rel_path": "data/partner_xlsx/КГУКурск_Курск_2023_целевая.xlsx",
+          "size_bytes": 7914,
+          "size_str": "7.7 КБ",
+          "rows": 67,
+          "unique_people": 67,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "мау",
+      "vuz_short": "МАУ",
+      "vuz_full": "МАУ",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 249,
+      "unique_people": 248,
+      "unique_snils": 248,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "12.8 КБ",
+      "files": [
+        {
+          "name": "МАУ_Мурманск_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/МАУ_Мурманск_2024_все.xlsx",
+          "size_bytes": 13131,
+          "size_str": "12.8 КБ",
+          "rows": 249,
+          "unique_people": 248,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "мгавмиб",
       "vuz_short": "МГАВМиБ",
       "vuz_full": "МГАВМиБ",
@@ -13765,6 +14399,102 @@
           "size_str": "8.5 КБ",
           "rows": 111,
           "unique_people": 111,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "нгпу",
+      "vuz_short": "НГПУ",
+      "vuz_full": "НГПУ",
+      "year": "2022",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 1174,
+      "unique_people": 1168,
+      "unique_snils": 1168,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "42.3 КБ",
+      "files": [
+        {
+          "name": "НГПУ_Новосибирск_2022_все.xlsx",
+          "rel_path": "data/partner_xlsx/НГПУ_Новосибирск_2022_все.xlsx",
+          "size_bytes": 43349,
+          "size_str": "42.3 КБ",
+          "rows": 1174,
+          "unique_people": 1168,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "сибгму",
+      "vuz_short": "СибГМУ",
+      "vuz_full": "СибГМУ",
+      "year": "",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 16,
+      "unique_people": 16,
+      "unique_snils": 16,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "5.4 КБ",
+      "files": [
+        {
+          "name": "СибГМУ_Томск_аспирантура_все.xlsx",
+          "rel_path": "data/partner_xlsx/СибГМУ_Томск_аспирантура_все.xlsx",
+          "size_bytes": 5517,
+          "size_str": "5.4 КБ",
+          "rows": 16,
+          "unique_people": 16,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "юугму",
+      "vuz_short": "ЮУГМУ",
+      "vuz_full": "ЮУГМУ",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 441,
+      "unique_people": 440,
+      "unique_snils": 440,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "15.8 КБ",
+      "files": [
+        {
+          "name": "ЮУГМУ_Челябинск_2024_все.xlsx",
+          "rel_path": "data/partner_xlsx/ЮУГМУ_Челябинск_2024_все.xlsx",
+          "size_bytes": 16203,
+          "size_str": "15.8 КБ",
+          "rows": 441,
+          "unique_people": 440,
           "ident": "СНИЛС",
           "source_url": "",
           "is_dup": false
