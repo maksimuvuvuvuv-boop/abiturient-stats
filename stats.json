@@ -1,40 +1,40 @@
 {
-  "generated_at": "23.12.2026 16:06",
+  "generated_at": "23.12.2026 16:27",
   "totals": {
-    "files_unique": 833,
-    "universities": 100,
+    "files_unique": 837,
+    "universities": 102,
     "regions": 40,
-    "records": 115904,
+    "records": 122109,
     "fio_occ": 18491,
     "fio_init_occ": 7,
-    "snils_occ": 97393,
-    "unique_snils": 83403,
+    "snils_occ": 103598,
+    "unique_snils": 89606,
     "unique_fio_full": 13077,
     "unique_fio_init": 7,
     "unique_fio_total": 13084,
-    "unique_people": 96487,
+    "unique_people": 102690,
     "cross_uni_snils": 2510,
     "cross_uni_fio": 101,
     "cross_uni_people": 2611,
     "ocr_pages": 520,
     "ocr_pending_files": 0,
-    "files_total": 835,
+    "files_total": 839,
     "byte_dup_extra": 2
   },
   "slices": {
     "partner": {
-      "files_unique": 126,
-      "universities": 75,
+      "files_unique": 130,
+      "universities": 77,
       "regions": 40,
-      "records": 72991,
+      "records": 79196,
       "fio_occ": 1725,
       "fio_init_occ": 0,
-      "snils_occ": 71266,
-      "unique_snils": 65416,
+      "snils_occ": 77471,
+      "unique_snils": 71621,
       "unique_fio_full": 1656,
       "unique_fio_init": 0,
       "unique_fio_total": 1656,
-      "unique_people": 67072,
+      "unique_people": 73277,
       "cross_uni_snils": 2344,
       "cross_uni_fio": 68,
       "cross_uni_people": 2412,
@@ -89,19 +89,19 @@
       "mgutm.ru",
       "muctr.ru"
     ],
-    "overlap_snils": 5351,
+    "overlap_snils": 5353,
     "overlap_fio": 7,
-    "overlap_people_total": 5358,
-    "overlap_same_uni": 5223,
+    "overlap_people_total": 5360,
+    "overlap_same_uni": 5225,
     "overlap_diff_uni": 135
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 102301,
+    "same_uni_year_unique_sum": 108504,
     "same_uni_year_groups": 27,
-    "same_uni_year_overlap_people": 10665,
+    "same_uni_year_overlap_people": 10667,
     "within_partner": 2294,
     "within_moscow": 5534,
-    "cross_slice": 2837,
+    "cross_slice": 2839,
     "subset_files_count": 29,
     "mislabeled_suspects_count": 7
   },
@@ -4937,21 +4937,21 @@
         "Приказ о зачислении"
       ],
       "ident": "СНИЛС",
-      "records": 3681,
-      "unique_people": 3681,
-      "unique_snils": 3681,
+      "records": 4237,
+      "unique_people": 4237,
+      "unique_snils": 4237,
       "unique_fio": 0,
       "source_url": "http://www.mai.ru",
       "folder_path": "data/partner_xlsx",
-      "size_str": "146.5 КБ",
+      "size_str": "171.4 КБ",
       "files": [
         {
           "name": "МАИ_2022_объединённый.xlsx",
           "rel_path": "data/partner_xlsx/МАИ_2022_объединённый.xlsx",
-          "size_bytes": 150053,
-          "size_str": "146.5 КБ",
-          "rows": 3681,
-          "unique_people": 3681,
+          "size_bytes": 175510,
+          "size_str": "171.4 КБ",
+          "rows": 4237,
+          "unique_people": 4237,
           "ident": "СНИЛС",
           "source_url": "https://mai.ru/",
           "is_dup": false
@@ -5044,6 +5044,40 @@
           "unique_people": 17,
           "ident": "СНИЛС",
           "source_url": "https://mai.ru/upload/iblock/afb/405y6sdourffjub9cm0edsat6jnhzg16/BVI.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mai.ru",
+      "vuz_short": "МАИ",
+      "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Московский авиационный институт (национальный исследовательский университет)\"",
+      "year": "2023",
+      "slice": "partner",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 3039,
+      "unique_people": 3039,
+      "unique_snils": 3039,
+      "unique_fio": 0,
+      "source_url": "http://www.mai.ru",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "129.0 КБ",
+      "files": [
+        {
+          "name": "МАИ_2023_объединённый.xlsx",
+          "rel_path": "data/partner_xlsx/МАИ_2023_объединённый.xlsx",
+          "size_bytes": 132098,
+          "size_str": "129.0 КБ",
+          "rows": 3039,
+          "unique_people": 3039,
+          "ident": "СНИЛС",
+          "source_url": "http://www.mai.ru",
           "is_dup": false
         }
       ]
@@ -5167,6 +5201,40 @@
           "unique_people": 5,
           "ident": "СНИЛС",
           "source_url": "https://mai.ru/upload/iblock/397/pau0vb8jx8rb0uu5hv3a151v4hu1h0ux/140802.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mai.ru",
+      "vuz_short": "МАИ",
+      "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Московский авиационный институт (национальный исследовательский университет)\"",
+      "year": "2024",
+      "slice": "partner",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 2494,
+      "unique_people": 2494,
+      "unique_snils": 2494,
+      "unique_fio": 0,
+      "source_url": "http://www.mai.ru",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "95.5 КБ",
+      "files": [
+        {
+          "name": "МАИ_2024_объединённый.xlsx",
+          "rel_path": "data/partner_xlsx/МАИ_2024_объединённый.xlsx",
+          "size_bytes": 97818,
+          "size_str": "95.5 КБ",
+          "rows": 2494,
+          "unique_people": 2494,
+          "ident": "СНИЛС",
+          "source_url": "http://www.mai.ru",
           "is_dup": false
         }
       ]
@@ -13635,6 +13703,70 @@
           "unique_people": 4,
           "ident": "СНИЛС",
           "source_url": "https://ysmu.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "адыггу",
+      "vuz_short": "АдыгГУ",
+      "vuz_full": "АдыгГУ",
+      "year": "2022",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 5,
+      "unique_people": 5,
+      "unique_snils": 5,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "5.1 КБ",
+      "files": [
+        {
+          "name": "АдыгГУ_2022_объединённый.xlsx",
+          "rel_path": "data/partner_xlsx/АдыгГУ_2022_объединённый.xlsx",
+          "size_bytes": 5254,
+          "size_str": "5.1 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "СНИЛС",
+          "source_url": "",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "мгавмиб",
+      "vuz_short": "МГАВМиБ",
+      "vuz_full": "МГАВМиБ",
+      "year": "2022",
+      "slice": "partner",
+      "regions": [],
+      "types": [
+        "Список поступающих"
+      ],
+      "ident": "СНИЛС",
+      "records": 111,
+      "unique_people": 111,
+      "unique_snils": 111,
+      "unique_fio": 0,
+      "source_url": "",
+      "folder_path": "data/partner_xlsx",
+      "size_str": "8.5 КБ",
+      "files": [
+        {
+          "name": "МГАВМиБ_2022_объединённый.xlsx",
+          "rel_path": "data/partner_xlsx/МГАВМиБ_2022_объединённый.xlsx",
+          "size_bytes": 8729,
+          "size_str": "8.5 КБ",
+          "rows": 111,
+          "unique_people": 111,
+          "ident": "СНИЛС",
+          "source_url": "",
           "is_dup": false
         }
       ]
