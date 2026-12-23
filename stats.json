@@ -1,25 +1,25 @@
 {
-  "generated_at": "23.12.2026 16:01",
+  "generated_at": "23.12.2026 16:05",
   "totals": {
-    "files_unique": 126,
-    "universities": 75,
+    "files_unique": 396,
+    "universities": 87,
     "regions": 40,
-    "records": 72991,
-    "fio_occ": 1725,
-    "fio_init_occ": 0,
+    "records": 89760,
+    "fio_occ": 18487,
+    "fio_init_occ": 7,
     "snils_occ": 71266,
     "unique_snils": 65416,
-    "unique_fio_full": 1656,
-    "unique_fio_init": 0,
-    "unique_fio_total": 1656,
-    "unique_people": 67072,
+    "unique_fio_full": 13075,
+    "unique_fio_init": 7,
+    "unique_fio_total": 13082,
+    "unique_people": 78498,
     "cross_uni_snils": 2344,
-    "cross_uni_fio": 68,
-    "cross_uni_people": 2412,
-    "ocr_pages": 0,
+    "cross_uni_fio": 101,
+    "cross_uni_people": 2445,
+    "ocr_pages": 447,
     "ocr_pending_files": 0,
-    "files_total": 126,
-    "byte_dup_extra": 0
+    "files_total": 397,
+    "byte_dup_extra": 1
   },
   "slices": {
     "partner": {
@@ -42,22 +42,22 @@
       "ocr_pending_files": 0
     },
     "moscow": {
-      "files_unique": 0,
-      "universities": 0,
-      "regions": 0,
-      "records": 0,
-      "fio_occ": 0,
-      "fio_init_occ": 0,
+      "files_unique": 270,
+      "universities": 14,
+      "regions": 1,
+      "records": 16769,
+      "fio_occ": 16762,
+      "fio_init_occ": 7,
       "snils_occ": 0,
       "unique_snils": 0,
-      "unique_fio_full": 0,
-      "unique_fio_init": 0,
-      "unique_fio_total": 0,
-      "unique_people": 0,
+      "unique_fio_full": 11426,
+      "unique_fio_init": 7,
+      "unique_fio_total": 11433,
+      "unique_people": 11433,
       "cross_uni_snils": 0,
-      "cross_uni_fio": 0,
-      "cross_uni_people": 0,
-      "ocr_pages": 0,
+      "cross_uni_fio": 27,
+      "cross_uni_people": 27,
+      "ocr_pages": 447,
       "ocr_pending_files": 0
     },
     "custom": {
@@ -81,22 +81,25 @@
     }
   },
   "cross_slice": {
-    "overlap_universities": 0,
-    "overlap_university_ids": [],
+    "overlap_universities": 2,
+    "overlap_university_ids": [
+      "mai.ru",
+      "mgutm.ru"
+    ],
     "overlap_snils": 0,
-    "overlap_fio": 0,
-    "overlap_people_total": 0,
+    "overlap_fio": 7,
+    "overlap_people_total": 7,
     "overlap_same_uni": 0,
-    "overlap_diff_uni": 0
+    "overlap_diff_uni": 7
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 70190,
-    "same_uni_year_groups": 9,
-    "same_uni_year_overlap_people": 2479,
+    "same_uni_year_unique_sum": 81676,
+    "same_uni_year_groups": 14,
+    "same_uni_year_overlap_people": 7741,
     "within_partner": 2479,
-    "within_moscow": 0,
+    "within_moscow": 5262,
     "cross_slice": 0,
-    "subset_files_count": 8,
+    "subset_files_count": 12,
     "mislabeled_suspects_count": 7
   },
   "top_pairs": {
@@ -172,7 +175,55 @@
         "count": 26
       },
       {
-        "pair": "bashgmu.ru <-> igma.ru",
+        "pair": "mai.ru <-> mpgu.su",
+        "count": 8
+      },
+      {
+        "pair": "mai.ru <-> samsmu.ru",
+        "count": 5
+      },
+      {
+        "pair": "mai.ru <-> mgri.ru",
+        "count": 4
+      },
+      {
+        "pair": "guz.ru <-> mai.ru",
+        "count": 3
+      },
+      {
+        "pair": "linguanet.ru <-> mpgu.su",
+        "count": 2
+      },
+      {
+        "pair": "guz.ru <-> rpa-mu.ru",
+        "count": 1
+      },
+      {
+        "pair": "inpsycho.ru <-> mpgu.su",
+        "count": 1
+      },
+      {
+        "pair": "itpi-mf.ru <-> mai.ru",
+        "count": 1
+      },
+      {
+        "pair": "itpi-mf.ru <-> linguanet.ru",
+        "count": 1
+      },
+      {
+        "pair": "litinstitut.ru <-> mgutm.ru",
+        "count": 1
+      },
+      {
+        "pair": "litinstitut.ru <-> mai.ru",
+        "count": 1
+      },
+      {
+        "pair": "litinstitut.ru <-> samsmu.ru",
+        "count": 1
+      },
+      {
+        "pair": "linguanet.ru <-> mai.ru",
         "count": 1
       }
     ]
@@ -684,6 +735,283 @@
       ]
     },
     {
+      "cid": "guz.ru",
+      "vuz_short": "ГУЗ",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Государственный университет по землеустройству\"",
+      "year": "2024",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 485,
+      "unique_people": 485,
+      "unique_snils": 0,
+      "unique_fio": 485,
+      "source_url": "http://www.guz.ru",
+      "folder_path": "data/moscow_orders/FIO/guz.ru/2024",
+      "size_str": "9.09 МБ",
+      "files": [
+        {
+          "name": "Приказ 02 08 126 БАК ПГ Кон_e706f1.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02 08 126 БАК ПГ Кон_e706f1.pdf",
+          "size_bytes": 495683,
+          "size_str": "484.1 КБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16808/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02 08 151 ЗЕМ ОЧ БЮДЖ_724b76.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02 08 151 ЗЕМ ОЧ БЮДЖ_724b76.pdf",
+          "size_bytes": 97210,
+          "size_str": "94.9 КБ",
+          "rows": 18,
+          "unique_people": 18,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/17023/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 20 БАК Бюд Цел Арх_8b4272.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 20 БАК Бюд Цел Арх_8b4272.pdf",
+          "size_bytes": 62681,
+          "size_str": "61.2 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/17126/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 21 БАК Бюд ОП Зем_b2aea6.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 21 БАК Бюд ОП Зем_b2aea6.pdf",
+          "size_bytes": 63938,
+          "size_str": "62.4 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16702/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 23 БАК Бюд Цел Зем_77417f.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 23 БАК Бюд Цел Зем_77417f.pdf",
+          "size_bytes": 62749,
+          "size_str": "61.3 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16983/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 27 БАК Бюд Цел ГиДЗ_bba6f5.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 27 БАК Бюд Цел ГиДЗ_bba6f5.pdf",
+          "size_bytes": 79802,
+          "size_str": "77.9 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16918/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 29 БАК Бюд Цел КН_552d49.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 29 БАК Бюд Цел КН_552d49.pdf",
+          "size_bytes": 69773,
+          "size_str": "68.1 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16627/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 30 БАК Бюд Цел ГК_0d4e51.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 30 БАК Бюд Цел ГК_0d4e51.pdf",
+          "size_bytes": 72494,
+          "size_str": "70.8 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/17099/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 31 БАК Бюд ОП АРХ_671fbb.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 31 БАК Бюд ОП АРХ_671fbb.pdf",
+          "size_bytes": 61009,
+          "size_str": "59.6 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16720/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 45 БАК Бюд ГиДЗ_121c72.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 45 БАК Бюд ГиДЗ_121c72.pdf",
+          "size_bytes": 749425,
+          "size_str": "731.9 КБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16625/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 46 БАК Бюд УН очн_a9bf33.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 46 БАК Бюд УН очн_a9bf33.pdf",
+          "size_bytes": 82983,
+          "size_str": "81.0 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/17173/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 47 БАК Бюд ГК_ca033e.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 47 БАК Бюд ГК_ca033e.pdf",
+          "size_bytes": 114855,
+          "size_str": "112.2 КБ",
+          "rows": 39,
+          "unique_people": 39,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16937/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 48 БАК Бюд ЛА_cced51.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 48 БАК Бюд ЛА_cced51.pdf",
+          "size_bytes": 1390889,
+          "size_str": "1.33 МБ",
+          "rows": 45,
+          "unique_people": 45,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16877/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 49 БАК Бюд КН_5ab945.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 49 БАК Бюд КН_5ab945.pdf",
+          "size_bytes": 120517,
+          "size_str": "117.7 КБ",
+          "rows": 43,
+          "unique_people": 43,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16688/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 50 БАК Бюд Арх_4f8cc7.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 50 БАК Бюд Арх_4f8cc7.pdf",
+          "size_bytes": 991784,
+          "size_str": "968.5 КБ",
+          "rows": 23,
+          "unique_people": 23,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/17158/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 51 БАК Бюд УН ЗАО_1131e0.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 51 БАК Бюд УН ЗАО_1131e0.pdf",
+          "size_bytes": 674198,
+          "size_str": "658.4 КБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16931/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 52 БАК Бюд ЭИП_9dd1c5.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 52 БАК Бюд ЭИП_9dd1c5.pdf",
+          "size_bytes": 941437,
+          "size_str": "919.4 КБ",
+          "rows": 21,
+          "unique_people": 21,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16837/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 53 БАК Бюд ТБ_7b72df.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 53 БАК Бюд ТБ_7b72df.pdf",
+          "size_bytes": 713810,
+          "size_str": "697.1 КБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/17176/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 54 БАК Бюд ЛА ЗАО_ad6e47.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 54 БАК Бюд ЛА ЗАО_ad6e47.pdf",
+          "size_bytes": 106389,
+          "size_str": "103.9 КБ",
+          "rows": 25,
+          "unique_people": 25,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16954/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 55 БАК Бюд ЗЕМ_0e5df3.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 55 БАК Бюд ЗЕМ_0e5df3.pdf",
+          "size_bytes": 145421,
+          "size_str": "142.0 КБ",
+          "rows": 66,
+          "unique_people": 66,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16836/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 56 БАК Бюд ЗЕМ ЗАО_a69004.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 56 БАК Бюд ЗЕМ ЗАО_a69004.pdf",
+          "size_bytes": 1222389,
+          "size_str": "1.17 МБ",
+          "rows": 46,
+          "unique_people": 46,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16636/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 57 БАК Бюд ГК ЗАО_4e4919.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 57 БАК Бюд ГК ЗАО_4e4919.pdf",
+          "size_bytes": 1098590,
+          "size_str": "1.05 МБ",
+          "rows": 36,
+          "unique_people": 36,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16905/file/",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 02-08 58 БАК Бюд КН ЗАО_44b52e.pdf",
+          "rel_path": "data/moscow_orders/FIO/guz.ru/2024/Приказ 02-08 58 БАК Бюд КН ЗАО_44b52e.pdf",
+          "size_bytes": 111660,
+          "size_str": "109.0 КБ",
+          "rows": 38,
+          "unique_people": 38,
+          "ident": "ФИО",
+          "source_url": "https://www.guz.ru/docs/16680/file/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "herzen.spb.ru",
       "vuz_short": "РГПУ им. Герцена",
       "vuz_full": "РГПУ им. А.И. Герцена",
@@ -834,6 +1162,188 @@
       ]
     },
     {
+      "cid": "inpsycho.ru",
+      "vuz_short": "МИП",
+      "vuz_full": "Негосударственное образовательное частное учреждение высшего образования \"Московский институт психоанализа\"",
+      "year": "2020_2021",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 29,
+      "unique_people": 29,
+      "unique_snils": 0,
+      "unique_fio": 29,
+      "source_url": "http://www.inpsycho.ru",
+      "folder_path": "data/moscow_orders/FIO/inpsycho.ru/2020_2021",
+      "size_str": "1.74 МБ",
+      "files": [
+        {
+          "name": "1223_44.03.02_byudghet_6d68cf.pdf",
+          "rel_path": "data/moscow_orders/FIO/inpsycho.ru/2020_2021/1223_44.03.02_byudghet_6d68cf.pdf",
+          "size_bytes": 353401,
+          "size_str": "345.1 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://inpsycho.ru/abitur/files/1223_44.03.02_byudghet.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "1225_44.03.02_byudghet_47900e.pdf",
+          "rel_path": "data/moscow_orders/FIO/inpsycho.ru/2020_2021/1225_44.03.02_byudghet_47900e.pdf",
+          "size_bytes": 340313,
+          "size_str": "332.3 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "https://inpsycho.ru/abitur/files/1225_44.03.02_byudghet.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "1227_44.03.03_byudghet_5c3da0.pdf",
+          "rel_path": "data/moscow_orders/FIO/inpsycho.ru/2020_2021/1227_44.03.03_byudghet_5c3da0.pdf",
+          "size_bytes": 378269,
+          "size_str": "369.4 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://inpsycho.ru/abitur/files/1227_44.03.03_byudghet.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "1229_44.03.03_byudghet_244f86.pdf",
+          "rel_path": "data/moscow_orders/FIO/inpsycho.ru/2020_2021/1229_44.03.03_byudghet_244f86.pdf",
+          "size_bytes": 376425,
+          "size_str": "367.6 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://inpsycho.ru/abitur/files/1229_44.03.03_byudghet.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_o_zachislenii_37.05.01_pervaya_volna_byudghet_59bd07.pdf",
+          "rel_path": "data/moscow_orders/FIO/inpsycho.ru/2020_2021/Prikaz_o_zachislenii_37.05.01_pervaya_volna_byudghet_59bd07.pdf",
+          "size_bytes": 380312,
+          "size_str": "371.4 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://inpsycho.ru/abitur/files/Prikaz_o_zachislenii_37.05.01_pervaya_volna_byudghet_1013.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "inpsycho.ru",
+      "vuz_short": "МИП",
+      "vuz_full": "Негосударственное образовательное частное учреждение высшего образования \"Московский институт психоанализа\"",
+      "year": "2021_2022",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 17,
+      "unique_people": 17,
+      "unique_snils": 0,
+      "unique_fio": 17,
+      "source_url": "http://www.inpsycho.ru",
+      "folder_path": "data/moscow_orders/FIO/inpsycho.ru/2021_2022",
+      "size_str": "1.43 МБ",
+      "files": [
+        {
+          "name": "1503_byudghet_po_EGE_549085.pdf",
+          "rel_path": "data/moscow_orders/FIO/inpsycho.ru/2021_2022/1503_byudghet_po_EGE_549085.pdf",
+          "size_bytes": 404810,
+          "size_str": "395.3 КБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "ФИО",
+          "source_url": "https://inpsycho.ru/abitur/files/1503_byudghet_po_EGE.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "1504_bakalavriat_byudghet_po_vvi_d23427.pdf",
+          "rel_path": "data/moscow_orders/FIO/inpsycho.ru/2021_2022/1504_bakalavriat_byudghet_po_vvi_d23427.pdf",
+          "size_bytes": 334272,
+          "size_str": "326.4 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "https://inpsycho.ru/abitur/files/1504_bakalavriat_byudghet_po_vvi.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "1507_byudghet_kpk_f01c5d.pdf",
+          "rel_path": "data/moscow_orders/FIO/inpsycho.ru/2021_2022/1507_byudghet_kpk_f01c5d.pdf",
+          "size_bytes": 394105,
+          "size_str": "384.9 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://inpsycho.ru/abitur/files/1507_byudghet_kpk.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "1508_byudghet_PP_4fbd09.pdf",
+          "rel_path": "data/moscow_orders/FIO/inpsycho.ru/2021_2022/1508_byudghet_PP_4fbd09.pdf",
+          "size_bytes": 362876,
+          "size_str": "354.4 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://inpsycho.ru/abitur/files/1508_byudghet_PP.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "isi-vuz.ru",
+      "vuz_short": "ИСИ",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Институт современного искусства\"",
+      "year": "2021_2022",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 2,
+      "unique_people": 2,
+      "unique_snils": 0,
+      "unique_fio": 2,
+      "source_url": "http://www.isi-vuz.ru",
+      "folder_path": "data/moscow_orders/FIO/isi-vuz.ru/2021_2022",
+      "size_str": "778.8 КБ",
+      "files": [
+        {
+          "name": "EDP_1kurs_25f77f.pdf",
+          "rel_path": "data/moscow_orders/FIO/isi-vuz.ru/2021_2022/EDP_1kurs_25f77f.pdf",
+          "size_bytes": 797512,
+          "size_str": "778.8 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://isi-vuz.ru/abitur/files/EDP_1kurs.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "istu.edu",
       "vuz_short": "ИРНИТУ",
       "vuz_full": "Иркутский национальный исследовательский технический университет",
@@ -897,6 +1407,74 @@
           "unique_people": 1345,
           "ident": "СНИЛС",
           "source_url": "https://itmo.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "itpi-mf.ru",
+      "vuz_short": "ВШНИ (МФ)",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Российский университет традиционных художественных промыслов»",
+      "year": "2022",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 74,
+      "unique_people": 74,
+      "unique_snils": 0,
+      "unique_fio": 74,
+      "source_url": "http://www.itpi-mf.ru",
+      "folder_path": "data/moscow_orders/FIO/itpi-mf.ru/2022",
+      "size_str": "2.45 МБ",
+      "files": [
+        {
+          "name": "pr176v2022vo_40d379.pdf",
+          "rel_path": "data/moscow_orders/FIO/itpi-mf.ru/2022/pr176v2022vo_40d379.pdf",
+          "size_bytes": 1470616,
+          "size_str": "1.40 МБ",
+          "rows": 72,
+          "unique_people": 72,
+          "ident": "ФИО",
+          "source_url": "http://www.vshni.ru/priem/priem2022/pr176v2022vo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "pr176v2022vo_f8ff72.pdf",
+          "rel_path": "data/moscow_orders/FIO/itpi-mf.ru/2022/pr176v2022vo_f8ff72.pdf",
+          "size_bytes": 1470616,
+          "size_str": "1.40 МБ",
+          "rows": 72,
+          "unique_people": 72,
+          "ident": "ФИО",
+          "source_url": "https://itpi-mf.ru/DOC/doc_priem_VO_2022/pr176v2022vo.pdf",
+          "is_dup": true
+        },
+        {
+          "name": "pr51c2022spo_6fa91d.pdf",
+          "rel_path": "data/moscow_orders/FIO/itpi-mf.ru/2022/pr51c2022spo_6fa91d.pdf",
+          "size_bytes": 459018,
+          "size_str": "448.3 КБ",
+          "rows": 0,
+          "unique_people": 0,
+          "ident": "ФИО",
+          "source_url": "https://itpi-mf.ru/DOC/doc_priem_CPO_2022/pr51c2022spo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "pr55c2022spo_8b1f47.pdf",
+          "rel_path": "data/moscow_orders/FIO/itpi-mf.ru/2022/pr55c2022spo_8b1f47.pdf",
+          "size_bytes": 636663,
+          "size_str": "621.7 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://itpi-mf.ru/DOC/doc_priem_CPO_2022/pr55c2022spo.pdf",
           "is_dup": false
         }
       ]
@@ -1542,6 +2120,276 @@
       ]
     },
     {
+      "cid": "linguanet.ru",
+      "vuz_short": "МГЛУ",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Московский государственный лингвистический университет\"",
+      "year": "2021",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 419,
+      "unique_people": 419,
+      "unique_snils": 0,
+      "unique_fio": 419,
+      "source_url": "https://linguanet.ru",
+      "folder_path": "data/moscow_orders/FIO/www.linguanet.ru/2021",
+      "size_str": "2.36 МБ",
+      "files": [
+        {
+          "name": "192e60e9c80962d7f445ade188df64e3_ee022e.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/192e60e9c80962d7f445ade188df64e3_ee022e.pdf",
+          "size_bytes": 132490,
+          "size_str": "129.4 КБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/192/192e60e9c80962d7f445ade188df64e3.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "6047fd63755447f84dfa69c303084e19_b5f680.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/6047fd63755447f84dfa69c303084e19_b5f680.pdf",
+          "size_bytes": 145717,
+          "size_str": "142.3 КБ",
+          "rows": 16,
+          "unique_people": 16,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/604/6047fd63755447f84dfa69c303084e19.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "6ee959cfd1c6cc1a765f22e76174716b_59be4d.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/6ee959cfd1c6cc1a765f22e76174716b_59be4d.pdf",
+          "size_bytes": 133460,
+          "size_str": "130.3 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/6ee/6ee959cfd1c6cc1a765f22e76174716b.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "82884a33cf1d179e94424bc93202f989_d90ce0.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/82884a33cf1d179e94424bc93202f989_d90ce0.pdf",
+          "size_bytes": 102674,
+          "size_str": "100.3 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/828/82884a33cf1d179e94424bc93202f989.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "880cef07df27ca6f4f6b3b5b23312be5_2ec061.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/880cef07df27ca6f4f6b3b5b23312be5_2ec061.pdf",
+          "size_bytes": 253050,
+          "size_str": "247.1 КБ",
+          "rows": 65,
+          "unique_people": 65,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/880/880cef07df27ca6f4f6b3b5b23312be5.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "882b807ff61c3a8a055b8d89d3500199_16273f.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/882b807ff61c3a8a055b8d89d3500199_16273f.pdf",
+          "size_bytes": 142922,
+          "size_str": "139.6 КБ",
+          "rows": 14,
+          "unique_people": 14,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/882/882b807ff61c3a8a055b8d89d3500199.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "8a1bfabc90ce6a4b3f7fdcc2b77da0eb_c53470.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/8a1bfabc90ce6a4b3f7fdcc2b77da0eb_c53470.pdf",
+          "size_bytes": 113667,
+          "size_str": "111.0 КБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/8a1/8a1bfabc90ce6a4b3f7fdcc2b77da0eb.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "9040726d9c49a466180f8a39a9ec55e2_9a5dff.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/9040726d9c49a466180f8a39a9ec55e2_9a5dff.pdf",
+          "size_bytes": 167769,
+          "size_str": "163.8 КБ",
+          "rows": 26,
+          "unique_people": 26,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/904/9040726d9c49a466180f8a39a9ec55e2.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "9207da1686a92d928322eb4e23527a0f_bf9330.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/9207da1686a92d928322eb4e23527a0f_bf9330.pdf",
+          "size_bytes": 158276,
+          "size_str": "154.6 КБ",
+          "rows": 24,
+          "unique_people": 24,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/920/9207da1686a92d928322eb4e23527a0f.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "ab759ee8a9fc211a62e0ee260bc86bb6_7a48d8.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/ab759ee8a9fc211a62e0ee260bc86bb6_7a48d8.pdf",
+          "size_bytes": 551018,
+          "size_str": "538.1 КБ",
+          "rows": 188,
+          "unique_people": 188,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/ab7/ab759ee8a9fc211a62e0ee260bc86bb6.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "be61240abc9e6398f80b74e15f9d6c81_9105fe.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/be61240abc9e6398f80b74e15f9d6c81_9105fe.pdf",
+          "size_bytes": 145002,
+          "size_str": "141.6 КБ",
+          "rows": 16,
+          "unique_people": 16,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/be6/be61240abc9e6398f80b74e15f9d6c81.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "cb72d2272d721722fddaa3000939c344_7080e9.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/cb72d2272d721722fddaa3000939c344_7080e9.pdf",
+          "size_bytes": 137536,
+          "size_str": "134.3 КБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/cb7/cb72d2272d721722fddaa3000939c344.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "e59c06888a613bf15ade17c3d55fe5ae_eeff0e.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/e59c06888a613bf15ade17c3d55fe5ae_eeff0e.pdf",
+          "size_bytes": 139748,
+          "size_str": "136.5 КБ",
+          "rows": 14,
+          "unique_people": 14,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/e59/e59c06888a613bf15ade17c3d55fe5ae.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "e6c463d76e8c861b5b8268e541eb8c2c_b5d942.pdf",
+          "rel_path": "data/moscow_orders/FIO/www.linguanet.ru/2021/e6c463d76e8c861b5b8268e541eb8c2c_b5d942.pdf",
+          "size_bytes": 146726,
+          "size_str": "143.3 КБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "ФИО",
+          "source_url": "https://www.linguanet.ru/upload/medialibrary/e6c/e6c463d76e8c861b5b8268e541eb8c2c.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "litinstitut.ru",
+      "vuz_short": "Литинститут",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Литературный институт имени А.М. Горького\"",
+      "year": "2020",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 38,
+      "unique_people": 38,
+      "unique_snils": 0,
+      "unique_fio": 38,
+      "source_url": "http://www.litinstitut.ru",
+      "folder_path": "data/moscow_orders/FIO/litinstitut.ru/2020",
+      "size_str": "3.46 МБ",
+      "files": [
+        {
+          "name": "prikaz_2020_abitur_42zf2_ae078c.pdf",
+          "rel_path": "data/moscow_orders/FIO/litinstitut.ru/2020/prikaz_2020_abitur_42zf2_ae078c.pdf",
+          "size_bytes": 1179157,
+          "size_str": "1.12 МБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://litinstitut.ru/sites/default/files/docs/2020/prikaz_2020_abitur_42zf2.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "prikaz_2020_abitur_52of1_814258.pdf",
+          "rel_path": "data/moscow_orders/FIO/litinstitut.ru/2020/prikaz_2020_abitur_52of1_814258.pdf",
+          "size_bytes": 1640048,
+          "size_str": "1.56 МБ",
+          "rows": 24,
+          "unique_people": 24,
+          "ident": "ФИО",
+          "source_url": "https://litinstitut.ru/sites/default/files/docs/2020/prikaz_2020_abitur_52of1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "prikaz_2020_abitur_53of3_1f81c0.pdf",
+          "rel_path": "data/moscow_orders/FIO/litinstitut.ru/2020/prikaz_2020_abitur_53of3_1f81c0.pdf",
+          "size_bytes": 812012,
+          "size_str": "793.0 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "https://litinstitut.ru/sites/default/files/docs/2020/prikaz_2020_abitur_53of3.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "litinstitut.ru",
+      "vuz_short": "Литинститут",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Литературный институт имени А.М. Горького\"",
+      "year": "2021",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 72,
+      "unique_people": 72,
+      "unique_snils": 0,
+      "unique_fio": 72,
+      "source_url": "http://www.litinstitut.ru",
+      "folder_path": "data/moscow_orders/FIO/litinstitut.ru/2021",
+      "size_str": "2.29 МБ",
+      "files": [
+        {
+          "name": "prikaz_2021_abitur_53of_3c1278.pdf",
+          "rel_path": "data/moscow_orders/FIO/litinstitut.ru/2021/prikaz_2021_abitur_53of_3c1278.pdf",
+          "size_bytes": 2404376,
+          "size_str": "2.29 МБ",
+          "rows": 72,
+          "unique_people": 72,
+          "ident": "ФИО",
+          "source_url": "https://litinstitut.ru/sites/default/files/docs/2021/prikaz_2021_abitur_53of.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "madi.ru",
       "vuz_short": "МАДИ",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Московский автомобильно-дорожный государственный технический университет (МАДИ)\"",
@@ -1753,6 +2601,549 @@
       "cid": "mai.ru",
       "vuz_short": "МАИ",
       "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Московский авиационный институт (национальный исследовательский университет)\"",
+      "year": "2020",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 5583,
+      "unique_people": 2985,
+      "unique_snils": 0,
+      "unique_fio": 2985,
+      "source_url": "http://www.mai.ru",
+      "folder_path": "data/moscow_orders/FIO/mai.ru/2020",
+      "size_str": "6.08 МБ",
+      "files": [
+        {
+          "name": "100701_bach_int_f5eaac.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/100701_bach_int_f5eaac.pdf",
+          "size_bytes": 1024150,
+          "size_str": "1000.1 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/100701_bach_int.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "180802st_be1d6b.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/180802st_be1d6b.pdf",
+          "size_bytes": 180611,
+          "size_str": "176.4 КБ",
+          "rows": 36,
+          "unique_people": 36,
+          "ident": "ФИО",
+          "source_url": "http://mai.ru/upload/iblock/42d/180802st.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "240802_OZ_BachSp_ab9add.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/240802_OZ_BachSp_ab9add.pdf",
+          "size_bytes": 162184,
+          "size_str": "158.4 КБ",
+          "rows": 15,
+          "unique_people": 15,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/240802_OZ_BachSp.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "240805_O_Vzlet_6dc939.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/240805_O_Vzlet_6dc939.pdf",
+          "size_bytes": 169919,
+          "size_str": "165.9 КБ",
+          "rows": 28,
+          "unique_people": 28,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/240805_O_Vzlet.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "240806_OZ_Vzlet_d0c2f7.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/240806_OZ_Vzlet_d0c2f7.pdf",
+          "size_bytes": 158209,
+          "size_str": "154.5 КБ",
+          "rows": 12,
+          "unique_people": 12,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/240806_OZ_Vzlet.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "240807_O_Voshod_47184a.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/240807_O_Voshod_47184a.pdf",
+          "size_bytes": 170517,
+          "size_str": "166.5 КБ",
+          "rows": 26,
+          "unique_people": 26,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/240807_O_Voshod.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "240808_O_BachSp_4462ec.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/240808_O_BachSp_4462ec.pdf",
+          "size_bytes": 815664,
+          "size_str": "796.5 КБ",
+          "rows": 1678,
+          "unique_people": 1676,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/240808_O_BachSp.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "260806_O_Strela_c92700.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/260806_O_Strela_c92700.pdf",
+          "size_bytes": 163312,
+          "size_str": "159.5 КБ",
+          "rows": 15,
+          "unique_people": 15,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/260806_O_Strela.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "260807_OZ_Vzlet_c42595.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/260807_OZ_Vzlet_c42595.pdf",
+          "size_bytes": 153855,
+          "size_str": "150.2 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/260807_OZ_Vzlet.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "260809_OZ_ae9baf.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/260809_OZ_ae9baf.pdf",
+          "size_bytes": 156593,
+          "size_str": "152.9 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/260809_OZ.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "260810_O_Voshod_444a34.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/260810_O_Voshod_444a34.pdf",
+          "size_bytes": 160180,
+          "size_str": "156.4 КБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/260810_O_Voshod.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "260811_O_4203ad.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/260811_O_4203ad.pdf",
+          "size_bytes": 356170,
+          "size_str": "347.8 КБ",
+          "rows": 434,
+          "unique_people": 434,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/260811_O.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "260812_O_Vzlet_e3ed43.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/260812_O_Vzlet_e3ed43.pdf",
+          "size_bytes": 160057,
+          "size_str": "156.3 КБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/260812_O_Vzlet.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "260817_O_Voshod_e2f8ed.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/260817_O_Voshod_e2f8ed.pdf",
+          "size_bytes": 154723,
+          "size_str": "151.1 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/260817_O_Voshod.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "260821_O_c21b87.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/260821_O_c21b87.pdf",
+          "size_bytes": 179063,
+          "size_str": "174.9 КБ",
+          "rows": 29,
+          "unique_people": 29,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/260821_O.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "280803_raspredelenie_BS_3bc0ab.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/280803_raspredelenie_BS_3bc0ab.pdf",
+          "size_bytes": 661498,
+          "size_str": "646.0 КБ",
+          "rows": 2602,
+          "unique_people": 2598,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/280803_raspredelenie_BS.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "OZ_P_Vzlet_73d29c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/OZ_P_Vzlet_73d29c.pdf",
+          "size_bytes": 150989,
+          "size_str": "147.5 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/OZ_P_Vzlet.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "O_P_Strela_1f5093.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/O_P_Strela_1f5093.pdf",
+          "size_bytes": 174297,
+          "size_str": "170.2 КБ",
+          "rows": 48,
+          "unique_people": 48,
+          "ident": "ФИО",
+          "source_url": "http://files.mai.ru/site/priem/documents/orders/2020/O_P_Strela.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz-BVI-i-osobaya-kvota-ochnoe-22.08.2020-220804s_86f680.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/Prikaz-BVI-i-osobaya-kvota-ochnoe-22.08.2020-220804s_86f680.pdf",
+          "size_bytes": 205420,
+          "size_str": "200.6 КБ",
+          "rows": 77,
+          "unique_people": 77,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/5c2/Prikaz-BVI-i-osobaya-kvota-ochnoe-22.08.2020-220804st_-MAI.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz-Osobaya-kvota-ochnoe-22.08.2020-_-220801st-St_d037c2.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/Prikaz-Osobaya-kvota-ochnoe-22.08.2020-_-220801st-St_d037c2.pdf",
+          "size_bytes": 149382,
+          "size_str": "145.9 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/791/Prikaz-Osobaya-kvota-ochnoe-22.08.2020-_-220801st-Strela.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz-o-zachislenii-240803_st_24.08.2020_ochnoe_Str_35c96c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/Prikaz-o-zachislenii-240803_st_24.08.2020_ochnoe_Str_35c96c.pdf",
+          "size_bytes": 187812,
+          "size_str": "183.4 КБ",
+          "rows": 72,
+          "unique_people": 72,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/d3f/Prikaz-o-zachislenii-240803_st_24.08.2020_ochnoe_Strela.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz-tselevoe-ochno_zaochnoe-22.08.2020-220806st_M_252fa1.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/Prikaz-tselevoe-ochno_zaochnoe-22.08.2020-220806st_M_252fa1.pdf",
+          "size_bytes": 155870,
+          "size_str": "152.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/cd0/Prikaz-tselevoe-ochno_zaochnoe-22.08.2020-220806st_MAI.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz-tselevoe-ochnoe-22.08.2020-220803st_Strela_98ddd2.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/Prikaz-tselevoe-ochnoe-22.08.2020-220803st_Strela_98ddd2.pdf",
+          "size_bytes": 173205,
+          "size_str": "169.1 КБ",
+          "rows": 20,
+          "unique_people": 20,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/1f1/Prikaz-tselevoe-ochnoe-22.08.2020-220803st_Strela.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz-tselevoe-ochnoe-22.08.2020-220805st_MAI_67a1e2.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2020/Prikaz-tselevoe-ochnoe-22.08.2020-220805st_MAI_67a1e2.pdf",
+          "size_bytes": 356322,
+          "size_str": "348.0 КБ",
+          "rows": 447,
+          "unique_people": 447,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/a9b/Prikaz-tselevoe-ochnoe-22.08.2020-220805st_MAI.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mai.ru",
+      "vuz_short": "МАИ",
+      "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Московский авиационный институт (национальный исследовательский университет)\"",
+      "year": "2021",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 6596,
+      "unique_people": 3918,
+      "unique_snils": 0,
+      "unique_fio": 3918,
+      "source_url": "http://www.mai.ru",
+      "folder_path": "data/moscow_orders/FIO/mai.ru/2021",
+      "size_str": "5.30 МБ",
+      "files": [
+        {
+          "name": "060801-TSelevaya-kvota-MAI-Roskosmos_d10e57.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/060801-TSelevaya-kvota-MAI-Roskosmos_d10e57.pdf",
+          "size_bytes": 190980,
+          "size_str": "186.5 КБ",
+          "rows": 67,
+          "unique_people": 67,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/e9e/tdceiousq4fvl8uf87dxkz3h6ughuoqs/060801-TSelevaya-kvota-MAI-Roskosmos.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "060802-TSelevaya-kvota-MAI-Rosatom_7e102e.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/060802-TSelevaya-kvota-MAI-Rosatom_7e102e.pdf",
+          "size_bytes": 150492,
+          "size_str": "147.0 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/95d/bco2mw95jr1vfc2sfq9m53juviz1t1pe/060802-TSelevaya-kvota-MAI-Rosatom.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "060803-TSelevaya-kvota-obshchaya-MAI_a72efd.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/060803-TSelevaya-kvota-obshchaya-MAI_a72efd.pdf",
+          "size_bytes": 181849,
+          "size_str": "177.6 КБ",
+          "rows": 51,
+          "unique_people": 51,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/a2d/3o9e33u7lya6bykagkc39wtsybazmirt/060803-TSelevaya-kvota-obshchaya-MAI.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "060804-BVI_-Osobaya-kvota-MAI_6ea225.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/060804-BVI_-Osobaya-kvota-MAI_6ea225.pdf",
+          "size_bytes": 197377,
+          "size_str": "192.8 КБ",
+          "rows": 69,
+          "unique_people": 69,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/41d/2hkhawkht1tnkedhdy7ufn357dhgwjnu/060804-BVI_-Osobaya-kvota-MAI.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "060805-Osobaya-kvota-Strela_fc5073.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/060805-Osobaya-kvota-Strela_fc5073.pdf",
+          "size_bytes": 149483,
+          "size_str": "146.0 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/736/b5qkaez3su3qau7p813q41dhk6uving4/060805-Osobaya-kvota-Strela.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "060807-TSelevaya-kvota-Strela_f87587.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/060807-TSelevaya-kvota-Strela_f87587.pdf",
+          "size_bytes": 167500,
+          "size_str": "163.6 КБ",
+          "rows": 31,
+          "unique_people": 31,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/12a/ce1quju3ao41uzic7941wxeu3q1f0915/060807-TSelevaya-kvota-Strela.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "060808-TSelevaya-kvota-MAI-Minoborony_e2e8a4.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/060808-TSelevaya-kvota-MAI-Minoborony_e2e8a4.pdf",
+          "size_bytes": 470291,
+          "size_str": "459.3 КБ",
+          "rows": 60,
+          "unique_people": 60,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/cd1/e40amu5qla2yufak8263fzxmu3l34af7/060808-TSelevaya-kvota-MAI-Minoborony.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "060810-TSelevaya-kvota-MAI-FSSP_8afb14.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/060810-TSelevaya-kvota-MAI-FSSP_8afb14.pdf",
+          "size_bytes": 149001,
+          "size_str": "145.5 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/955/ydtzqib1jl31o69x32ydo01q3j0v6kol/060810-TSelevaya-kvota-MAI-FSSP.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "060811-TSelevaya-kvota-Stupinskiy-filial_5058cf.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/060811-TSelevaya-kvota-Stupinskiy-filial_5058cf.pdf",
+          "size_bytes": 149829,
+          "size_str": "146.3 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/fc6/c627w5nuecdq22o8qlvsyhx8gpn8miwg/060811-TSelevaya-kvota-Stupinskiy-filial.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "060812-TSelevaya-kvota-MAI-Minpromtorg_030500.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/060812-TSelevaya-kvota-MAI-Minpromtorg_030500.pdf",
+          "size_bytes": 251542,
+          "size_str": "245.6 КБ",
+          "rows": 212,
+          "unique_people": 212,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/429/9b0xrpgyre93b61omfdreabbz1j2oh82/060812-TSelevaya-kvota-MAI-Minpromtorg.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "060813-Osobaya-kvota-Stupinskiy-filial_04ec22.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/060813-Osobaya-kvota-Stupinskiy-filial_04ec22.pdf",
+          "size_bytes": 152300,
+          "size_str": "148.7 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/134/6d2hwuom3xo2c8s4c0u70mi2ilrxv7v9/060813-Osobaya-kvota-Stupinskiy-filial.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "170813-Vzlet-ochno_zaochnoe_2d8158.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/170813-Vzlet-ochno_zaochnoe_2d8158.pdf",
+          "size_bytes": 172091,
+          "size_str": "168.1 КБ",
+          "rows": 15,
+          "unique_people": 15,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/a42/4g7z70cx2fjas3eedqar0dh7nge3iju7/170813-Vzlet-ochno_zaochnoe.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "170814-Vlet-ochnoe_6779d9.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/170814-Vlet-ochnoe_6779d9.pdf",
+          "size_bytes": 181868,
+          "size_str": "177.6 КБ",
+          "rows": 29,
+          "unique_people": 29,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/20f/qa01tw4nxx46812s8v5zihgmqhlbeooq/170814-Vlet-ochnoe.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "170815-Strela_ochnoe_a84902.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/170815-Strela_ochnoe_a84902.pdf",
+          "size_bytes": 209584,
+          "size_str": "204.7 КБ",
+          "rows": 98,
+          "unique_people": 98,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/23f/h554ya6l3oo90ajroi5rug8y8ndw3mzl/170815-Strela_ochnoe.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "170816-Voskhod_ochnoe_02f77e.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/170816-Voskhod_ochnoe_02f77e.pdf",
+          "size_bytes": 188908,
+          "size_str": "184.5 КБ",
+          "rows": 35,
+          "unique_people": 35,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/e1d/856tmg6n2v50low1sk93vcro11omvesv/170816-Voskhod_ochnoe.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "170818-MAI_ochnoe_bcb473.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/170818-MAI_ochnoe_bcb473.pdf",
+          "size_bytes": 1005420,
+          "size_str": "981.9 КБ",
+          "rows": 2293,
+          "unique_people": 2292,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/3bc/dj5spz73xmqfxaqb10tpq75z94x3wf8j/170818-MAI_ochnoe.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "270817_Zachislenie_MAI_cd3d60.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/270817_Zachislenie_MAI_cd3d60.pdf",
+          "size_bytes": 193720,
+          "size_str": "189.2 КБ",
+          "rows": 28,
+          "unique_people": 28,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/8af/1b8mhhds0n55uoj2ol90ds1w3821dz9c/270817_Zachislenie_MAI.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "290904-Zaochnoe-Stupinskiy-filial_d81905.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/290904-Zaochnoe-Stupinskiy-filial_d81905.pdf",
+          "size_bytes": 172241,
+          "size_str": "168.2 КБ",
+          "rows": 18,
+          "unique_people": 18,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/6c7/c6911rksfc5kd6es9j4gbxot0agfmfr5/290904-Zaochnoe-Stupinskiy-filial.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "290914-Zaochnoe-Strela-Inostrannye-grazhdane_a78231.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/290914-Zaochnoe-Strela-Inostrannye-grazhdane_a78231.pdf",
+          "size_bytes": 169690,
+          "size_str": "165.7 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/06c/uvf9fsr3ygzbw34979vkowmw31tp33nt/290914-Zaochnoe-Strela-Inostrannye-grazhdane.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "300912-Zaochnoe-Strela_092655.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/300912-Zaochnoe-Strela_092655.pdf",
+          "size_bytes": 181951,
+          "size_str": "177.7 КБ",
+          "rows": 39,
+          "unique_people": 39,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/eac/9z3tg8m2akdkrgr5eps0a9bikqx4b4jj/300912-Zaochnoe-Strela.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "raspredelenie-1-kursa-21_22_27a962.pdf",
+          "rel_path": "data/moscow_orders/FIO/mai.ru/2021/raspredelenie-1-kursa-21_22_27a962.pdf",
+          "size_bytes": 874798,
+          "size_str": "854.3 КБ",
+          "rows": 3536,
+          "unique_people": 3531,
+          "ident": "ФИО",
+          "source_url": "https://mai.ru/upload/iblock/547/lvdec54je8pqy44lkj7jqe8vgtsi4m5k/raspredelenie-1-kursa-21_22.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mai.ru",
+      "vuz_short": "МАИ",
+      "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Московский авиационный институт (национальный исследовательский университет)\"",
       "year": "2022",
       "slice": "partner",
       "regions": [
@@ -1779,6 +3170,373 @@
           "unique_people": 3681,
           "ident": "СНИЛС",
           "source_url": "https://mai.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mgri.ru",
+      "vuz_short": "МГРИ",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Российский государственный геологоразведочный университет имени Серго Орджоникидзе»",
+      "year": "2025",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 509,
+      "unique_people": 508,
+      "unique_snils": 0,
+      "unique_fio": 508,
+      "source_url": "http://www.mgri.ru",
+      "folder_path": "data/moscow_orders/FIO/mgri.ru/2025",
+      "size_str": "4.44 МБ",
+      "files": [
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_1b3cdb.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_1b3cdb.pdf",
+          "size_bytes": 324595,
+          "size_str": "317.0 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/viu/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1044_ot_03.08.2025_Prik_BAK_OTDK_ochn_25.pdf_(40367)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_26b21c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_26b21c.pdf",
+          "size_bytes": 320956,
+          "size_str": "313.4 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/zir/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1040_ot_03.08.2025_Prik_BAK_C_ochno_25.pdf_ne_(40374)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_27e11a.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_27e11a.pdf",
+          "size_bytes": 319646,
+          "size_str": "312.2 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/rir/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1043_ot_03.08.2025_Prik_BAK_OTDK_BVI_ochn_25._(40371)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_37ad7c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_37ad7c.pdf",
+          "size_bytes": 320167,
+          "size_str": "312.7 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/air/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1038_ot_03.08.2025_Prik_BAK_OTDK_ochn-zaochn_2_(40393)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_75e4b8.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_75e4b8.pdf",
+          "size_bytes": 320173,
+          "size_str": "312.7 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/eir/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1039_ot_03.08.2025_Prik_BAK_OP_ochno_25.pdf_z_(40359)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_76f7e5.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_76f7e5.pdf",
+          "size_bytes": 326033,
+          "size_str": "318.4 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/aiy/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1042_ot_03.08.2025_Prik_SPC_C_DK_ochno_25.pdf_(40379)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_80d43c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_80d43c.pdf",
+          "size_bytes": 328397,
+          "size_str": "320.7 КБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/aih/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1046_ot_03.08.2025_Prik_BAK_OP_ochno_25.pdf_0_(40357)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_820e62.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_820e62.pdf",
+          "size_bytes": 330851,
+          "size_str": "323.1 КБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/riw/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1045_ot_03.08.2025_Prik_BAK_OTDK_ochn_25.pdf_(40382)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_82c313.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_82c313.pdf",
+          "size_bytes": 323311,
+          "size_str": "315.7 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/vio/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1037_ot_03.08.2025_Prik_BAK_OP_ochno_25.pdf_0_(40355)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_84e965.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_84e965.pdf",
+          "size_bytes": 322007,
+          "size_str": "314.5 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/mem/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1048_ot_03.08.2025_Prik_BAK_OTDK_zaochn_25.pd_(40392)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_c9299d.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_c9299d.pdf",
+          "size_bytes": 334348,
+          "size_str": "326.5 КБ",
+          "rows": 34,
+          "unique_people": 34,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/aih/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1058_ot_07.08.2025_Prik_Byudghet_25.pdf_No_1058_(40489)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_d3888f.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_d3888f.pdf",
+          "size_bytes": 363069,
+          "size_str": "354.6 КБ",
+          "rows": 148,
+          "unique_people": 148,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/riw/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1056_ot_07.08.2025_Prik_Byudghet_25.pdf_SPC_07_(40474)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_d87521.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_d87521.pdf",
+          "size_bytes": 397929,
+          "size_str": "388.6 КБ",
+          "rows": 283,
+          "unique_people": 283,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/zit/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1055_ot_07.08.2025_Prik_Byudghet_25.pdf_BAK_No1_(40466)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_f5f975.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2025/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_f5f975.pdf",
+          "size_bytes": 321169,
+          "size_str": "313.6 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/zin/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15-1047_ot_03.08.2025_Prik_BAK_OTDK_BVI_ochn_25._(40386)_.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mgri.ru",
+      "vuz_short": "МГРИ",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Российский государственный геологоразведочный университет имени Серго Орджоникидзе»",
+      "year": "2026",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 597,
+      "unique_people": 597,
+      "unique_snils": 0,
+      "unique_fio": 597,
+      "source_url": "http://www.mgri.ru",
+      "folder_path": "data/moscow_orders/FIO/mgri.ru/2026",
+      "size_str": "4.58 МБ",
+      "files": [
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_1d4e59.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_1d4e59.pdf",
+          "size_bytes": 317599,
+          "size_str": "310.2 КБ",
+          "rows": 19,
+          "unique_people": 19,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/eiv/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1203_ot_03.08.2026_Prik_BAK_OTDK_ochn_26_(65320v1)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_59f83c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_59f83c.pdf",
+          "size_bytes": 312654,
+          "size_str": "305.3 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/ziq/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1202_ot_03.08.2026_Prik_SPC_OP_ochno_26._ot_(65315v1)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_79cb9b.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_79cb9b.pdf",
+          "size_bytes": 304655,
+          "size_str": "297.5 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/auf/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1210_ot_03.08.2026_Prik_Byudghet_26_BVI_ochno_(65371v1)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_7c7da2.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_7c7da2.pdf",
+          "size_bytes": 306435,
+          "size_str": "299.3 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/ain/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1209_ot_03.08.2026_Prik_SPC_OTDK_BVI_zaochn_(65365v2)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_8cdc21.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_8cdc21.pdf",
+          "size_bytes": 324087,
+          "size_str": "316.5 КБ",
+          "rows": 46,
+          "unique_people": 46,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/tru/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1222_ot_07.08.2026_Prik_Byudghet_SPC_zaoch.26_(65639v2)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_9185eb.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_9185eb.pdf",
+          "size_bytes": 311770,
+          "size_str": "304.5 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/vib/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1208_ot_03.08.2026_Prik_SPC_OTDK_zaochno_26_(65358v3)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_938e43.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_938e43.pdf",
+          "size_bytes": 306195,
+          "size_str": "299.0 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/riw/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1206_ot_03.08.2026_Prik_SPC_OTDK_BVI_ochn_2_(65333v1)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_b07b25.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_b07b25.pdf",
+          "size_bytes": 307624,
+          "size_str": "300.4 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/vis/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1205_ot_03.08.2026_Prik_BAK_OTDK_BVI_ochn_2_(65330v1)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_b6abaf.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_b6abaf.pdf",
+          "size_bytes": 358139,
+          "size_str": "349.7 КБ",
+          "rows": 176,
+          "unique_people": 176,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/zit/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1221_ot_07.08.2026_Prik_Byudghet_26_SPC_(65627v2)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_c33bf2.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_c33bf2.pdf",
+          "size_bytes": 315837,
+          "size_str": "308.4 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/vit/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1204_ot_03.08.2026_Prik_SPC_OTDK_ochn_26_(65327v2)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_c8bc1d.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_c8bc1d.pdf",
+          "size_bytes": 313661,
+          "size_str": "306.3 КБ",
+          "rows": 0,
+          "unique_people": 0,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/zif/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1212_ot_03.08.2026_Prik_BAK_C_DK_ochno_26_(65408v1)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_d853af.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_d853af.pdf",
+          "size_bytes": 306346,
+          "size_str": "299.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/mem/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1207_ot_03.08.2026_Prik_SPC_OP_zaochno_26_(65341v3)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_ec4de9.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_ec4de9.pdf",
+          "size_bytes": 315784,
+          "size_str": "308.4 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/eig/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1213_ot_03.08.2026_Prik_SPC_C_DK_ochno_26_(65423v1)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_f1fce4.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_f1fce4.pdf",
+          "size_bytes": 315318,
+          "size_str": "307.9 КБ",
+          "rows": 14,
+          "unique_people": 14,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/rio/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1201_ot_03.08.2026_Prik_BAK_OP_ochno_26._ot_(65312v1)_.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_fbce03.pdf",
+          "rel_path": "data/moscow_orders/FIO/mgri.ru/2026/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No0_fbce03.pdf",
+          "size_bytes": 390583,
+          "size_str": "381.4 КБ",
+          "rows": 308,
+          "unique_people": 308,
+          "ident": "ФИО",
+          "source_url": "https://mgri.ru/abitur/files/zip/Prikaz_po_lichnomu_sostavu_obuchayuschixsya_MGRI_No01-15_1220_ot_07.08.2026_Prik_Byudghet_26._BAK_ot_(65616v2)_.pdf",
           "is_dup": false
         }
       ]
@@ -1825,6 +3583,228 @@
           "unique_people": 222,
           "ident": "СНИЛС",
           "source_url": "https://mgutm.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mgutm.ru",
+      "vuz_short": "МГУТУ",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Московский государственный университет технологий и управления имени К.Г. Разумовского (Первый казачий университет)»",
+      "year": "2026",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 225,
+      "unique_people": 225,
+      "unique_snils": 0,
+      "unique_fio": 225,
+      "source_url": "http://mgutm.ru",
+      "folder_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026",
+      "size_str": "3.51 МБ",
+      "files": [
+        {
+          "name": "3581-bitu-ofo_a07646.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3581-bitu-ofo_a07646.pdf",
+          "size_bytes": 174670,
+          "size_str": "170.6 КБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3581-bitu-ofo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3582-bitu-ozfo_311a74.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3582-bitu-ozfo_311a74.pdf",
+          "size_bytes": 230922,
+          "size_str": "225.5 КБ",
+          "rows": 19,
+          "unique_people": 19,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3582-bitu-ozfo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3583-bitu-zfo_2921de.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3583-bitu-zfo_2921de.pdf",
+          "size_bytes": 200240,
+          "size_str": "195.5 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3583-bitu-zfo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3584-skitu-ofo_9b7fa7.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3584-skitu-ofo_9b7fa7.pdf",
+          "size_bytes": 231067,
+          "size_str": "225.7 КБ",
+          "rows": 24,
+          "unique_people": 24,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3584-skitu-ofo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3585-skitu-ozfo_d72ffe.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3585-skitu-ozfo_d72ffe.pdf",
+          "size_bytes": 205660,
+          "size_str": "200.8 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3585-skitu-ozfo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3586-skitu-zfo_d56e5c.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3586-skitu-zfo_d56e5c.pdf",
+          "size_bytes": 193953,
+          "size_str": "189.4 КБ",
+          "rows": 12,
+          "unique_people": 12,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3586-skitu-zfo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3587-skiptib-zfo_d486a3.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3587-skiptib-zfo_d486a3.pdf",
+          "size_bytes": 163100,
+          "size_str": "159.3 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3587-skiptib-zfo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3588-lkitiu-ofo_351837.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3588-lkitiu-ofo_351837.pdf",
+          "size_bytes": 179353,
+          "size_str": "175.1 КБ",
+          "rows": 6,
+          "unique_people": 6,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3588-lkitiu-ofo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3589-lkitiu-ozfo_dddc95.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3589-lkitiu-ozfo_dddc95.pdf",
+          "size_bytes": 199627,
+          "size_str": "194.9 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3589-lkitiu-ozfo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3590-lkitiu-zfo_db48e9.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3590-lkitiu-zfo_db48e9.pdf",
+          "size_bytes": 171814,
+          "size_str": "167.8 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3590-lkitiu-zfo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3591-kkgipib-ofo_bb3b67.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3591-kkgipib-ofo_bb3b67.pdf",
+          "size_bytes": 252655,
+          "size_str": "246.7 КБ",
+          "rows": 14,
+          "unique_people": 14,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3591-kkgipib-ofo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3592-kkgipib-zfo_8db624.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3592-kkgipib-zfo_8db624.pdf",
+          "size_bytes": 169813,
+          "size_str": "165.8 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3592-kkgipib-zfo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3593-pkit-ofo_80b788.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3593-pkit-ofo_80b788.pdf",
+          "size_bytes": 282474,
+          "size_str": "275.9 КБ",
+          "rows": 41,
+          "unique_people": 41,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3593-pkit-ofo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3594-pkit-ozfo_7eaf63.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3594-pkit-ozfo_7eaf63.pdf",
+          "size_bytes": 205082,
+          "size_str": "200.3 КБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3594-pkit-ozfo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3595-pkit-zfo_b3a5c4.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3595-pkit-zfo_b3a5c4.pdf",
+          "size_bytes": 165121,
+          "size_str": "161.3 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3595-pkit-zfo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3596-pkiupt-ofo_1f78ca.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3596-pkiupt-ofo_1f78ca.pdf",
+          "size_bytes": 204513,
+          "size_str": "199.7 КБ",
+          "rows": 18,
+          "unique_people": 18,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3596-pkiupt-ofo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3597-pkiupt-ozfo_af3bd5.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3597-pkiupt-ozfo_af3bd5.pdf",
+          "size_bytes": 187115,
+          "size_str": "182.7 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3597-pkiupt-ozfo.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "3598-pkiupt-zfo_40eae5.pdf",
+          "rel_path": "data/moscow_orders/FIO/priem.mgutm.ru/2026/3598-pkiupt-zfo_40eae5.pdf",
+          "size_bytes": 262000,
+          "size_str": "255.9 КБ",
+          "rows": 28,
+          "unique_people": 28,
+          "ident": "ФИО",
+          "source_url": "https://priem.mgutm.ru/wp-content/uploads/2026/08/3598-pkiupt-zfo.pdf",
           "is_dup": false
         }
       ]
@@ -1928,6 +3908,1242 @@
           "unique_people": 10,
           "ident": "СНИЛС",
           "source_url": "https://mospolytech.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mpgu.su",
+      "vuz_short": "МПГУ",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Московский педагогический государственный университет\"",
+      "year": "2020",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 378,
+      "unique_people": 374,
+      "unique_snils": 0,
+      "unique_fio": 374,
+      "source_url": "http://www.mpgu.su",
+      "folder_path": "data/moscow_orders/FIO/mpgu.su/2020",
+      "size_str": "39.28 МБ",
+      "files": [
+        {
+          "name": "1036Ф-22.08.2020-г_a00482.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/1036Ф-22.08.2020-г_a00482.pdf",
+          "size_bytes": 798482,
+          "size_str": "779.8 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/1036Ф-22.08.2020-г..pdf",
+          "is_dup": false
+        },
+        {
+          "name": "1037ф-от-22.08.2020-г_38e969.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/1037ф-от-22.08.2020-г_38e969.pdf",
+          "size_bytes": 1020305,
+          "size_str": "996.4 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/1037ф-от-22.08.2020-г..pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4554б-на-очную-форму.-Географич_507970.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4554б-на-очную-форму.-Географич_507970.pdf",
+          "size_bytes": 2296966,
+          "size_str": "2.19 МБ",
+          "rows": 17,
+          "unique_people": 13,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4554б-на-очную-форму.-Географический-факультет.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4555б-на-очно-заочную-форму.-Фа_ed09db.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4555б-на-очно-заочную-форму.-Фа_ed09db.pdf",
+          "size_bytes": 655384,
+          "size_str": "640.0 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4555б-на-очно-заочную-форму.-Факультет-дошкольной-педагогики-и-психологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4556б-на-очную-форму.-Факультет_144cb8.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4556б-на-очную-форму.-Факультет_144cb8.pdf",
+          "size_bytes": 885540,
+          "size_str": "864.8 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4556б-на-очную-форму.-Факультет-дошкольной-педагогики-и-психологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4557б-на-очную-форму.-Институт-_4ff4b6.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4557б-на-очную-форму.-Институт-_4ff4b6.pdf",
+          "size_bytes": 1377333,
+          "size_str": "1.31 МБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4557б-на-очную-форму.-Институт-международного-образования.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4558б-на-очную-форму.-Институт-_119642.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4558б-на-очную-форму.-Институт-_119642.pdf",
+          "size_bytes": 997193,
+          "size_str": "973.8 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4558б-на-очную-форму.-Институт-физики-технологии-и-информационных-систем.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4559б-на-очно-заочную-форму.-Ин_f6d638.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4559б-на-очно-заочную-форму.-Ин_f6d638.pdf",
+          "size_bytes": 470487,
+          "size_str": "459.5 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4559б-на-очно-заочную-форму.-Институт-детства.Дефектологический-факультет.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4560б-на-очную-форму.-Институт-_aa2d17.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4560б-на-очную-форму.-Институт-_aa2d17.pdf",
+          "size_bytes": 1290233,
+          "size_str": "1.23 МБ",
+          "rows": 15,
+          "unique_people": 15,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4560б-на-очную-форму.-Институт-детства.Дефектологический-факультет.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4561б-на-очную-форму.-Институт-_f1b040.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4561б-на-очную-форму.-Институт-_f1b040.pdf",
+          "size_bytes": 1225838,
+          "size_str": "1.17 МБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4561б-на-очную-форму.-Институт-изящных-искусств.Художественно-графический-факультет.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4562б-на-очную-форму.-Институт-_2e7ab5.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4562б-на-очную-форму.-Институт-_2e7ab5.pdf",
+          "size_bytes": 1446454,
+          "size_str": "1.38 МБ",
+          "rows": 14,
+          "unique_people": 14,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4562б-на-очную-форму.-Институт-математики-и-информатики.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4563б-на-очно-заочную-форму.-Ин_2a35ab.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4563б-на-очно-заочную-форму.-Ин_2a35ab.pdf",
+          "size_bytes": 456593,
+          "size_str": "445.9 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4563б-на-очно-заочную-форму.-Институт-биологии-и-химии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4565б-на-очную-форму.-Институт-_06319f.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4565б-на-очную-форму.-Институт-_06319f.pdf",
+          "size_bytes": 1859587,
+          "size_str": "1.77 МБ",
+          "rows": 19,
+          "unique_people": 19,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4565б-на-очную-форму.-Институт-истории-и-политики.Исторический-факультет.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4567б-на-очную-форму.-Институт-_8c2304.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4567б-на-очную-форму.-Институт-_8c2304.pdf",
+          "size_bytes": 3952009,
+          "size_str": "3.77 МБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4567б-на-очную-форму.-Институт-детства.Факультет-начального-образования-2.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4569б-на-очную-форму.-Факультет_6ceed9.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4569б-на-очную-форму.-Факультет_6ceed9.pdf",
+          "size_bytes": 1258005,
+          "size_str": "1.20 МБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4569б-на-очную-форму.-Факультет-педагогики-и-психологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4571б-на-очную-форму.-Институт-_61e071.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4571б-на-очную-форму.-Институт-_61e071.pdf",
+          "size_bytes": 797978,
+          "size_str": "779.3 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4571б-на-очную-форму.-Институт-журналистики-коммуникаций-и-медиаобразования.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4576б-на-очно-заочную-форму.-Ин_65a560.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4576б-на-очно-заочную-форму.-Ин_65a560.pdf",
+          "size_bytes": 464440,
+          "size_str": "453.6 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4576б-на-очно-заочную-форму.-Институт-иностранных-языков.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4660б-на-очно-заочную-форму.-Ин_7f7bde.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4660б-на-очно-заочную-форму.-Ин_7f7bde.pdf",
+          "size_bytes": 1098247,
+          "size_str": "1.05 МБ",
+          "rows": 16,
+          "unique_people": 16,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4660б-на-очно-заочную-форму.-Институт-биологии-и-химии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4667б-на-очную-форму.-Институт-_d523f0.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4667б-на-очную-форму.-Институт-_d523f0.pdf",
+          "size_bytes": 2768137,
+          "size_str": "2.64 МБ",
+          "rows": 36,
+          "unique_people": 36,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4667б-на-очную-форму.-Институт-изящных-искусств.Факультет-музыкального-искусства.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4675б-на-очную-форму.-Институт-_c4fe51.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4675б-на-очную-форму.-Институт-_c4fe51.pdf",
+          "size_bytes": 2045218,
+          "size_str": "1.95 МБ",
+          "rows": 39,
+          "unique_people": 39,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4675б-на-очную-форму.-Институт-социально-гуманитарного-образования.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4679б-на-очно-заочную-форму.-Ин_d4060e.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4679б-на-очно-заочную-форму.-Ин_d4060e.pdf",
+          "size_bytes": 942014,
+          "size_str": "919.9 КБ",
+          "rows": 12,
+          "unique_people": 12,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4679б-на-очно-заочную-форму.-Институт-филологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4682б-на-очную-форму.-Факультет_3fb785.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4682б-на-очную-форму.-Факультет_3fb785.pdf",
+          "size_bytes": 3807116,
+          "size_str": "3.63 МБ",
+          "rows": 53,
+          "unique_people": 53,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4682б-на-очную-форму.-Факультет-дошкольной-педагогики-и-психологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4788б-на-очную-форму.-Институт-_a30299.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4788б-на-очную-форму.-Институт-_a30299.pdf",
+          "size_bytes": 1268661,
+          "size_str": "1.21 МБ",
+          "rows": 13,
+          "unique_people": 13,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4788б-на-очную-форму.-Институт-биологии-и-химии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4795б-на-очную-форму.-Институт-_79e03a.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4795б-на-очную-форму.-Институт-_79e03a.pdf",
+          "size_bytes": 956564,
+          "size_str": "934.1 КБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4795б-на-очную-форму.-Институт-изящных-искусств.Художественно-графический-факультет.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4796б-на-очно-заочную-форму.-Ин_5ebbc4.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4796б-на-очно-заочную-форму.-Ин_5ebbc4.pdf",
+          "size_bytes": 672367,
+          "size_str": "656.6 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4796б-на-очно-заочную-форму.-Институт-иностранных-языков.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4802б-на-очную-форму.-Институт-_9008b9.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4802б-на-очную-форму.-Институт-_9008b9.pdf",
+          "size_bytes": 929421,
+          "size_str": "907.6 КБ",
+          "rows": 12,
+          "unique_people": 12,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4802б-на-очную-форму.-Институт-социально-гуманитарного-образования.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4807б-на-очную-форму.-Институт-_22f8e5.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4807б-на-очную-форму.-Институт-_22f8e5.pdf",
+          "size_bytes": 1496543,
+          "size_str": "1.43 МБ",
+          "rows": 15,
+          "unique_people": 15,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4807б-на-очную-форму.-Институт-филологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№4811б-на-очную-форму.-Факультет_14557a.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№4811б-на-очную-форму.-Факультет_14557a.pdf",
+          "size_bytes": 1282505,
+          "size_str": "1.22 МБ",
+          "rows": 16,
+          "unique_people": 16,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/08/Приказ-о-зачислении-№4811б-на-очную-форму.-Факультет-педагогики-и-психологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5945б-на-заочную-форму.-Факульт_d45537.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№5945б-на-заочную-форму.-Факульт_d45537.pdf",
+          "size_bytes": 452861,
+          "size_str": "442.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/09/Приказ-о-зачислении-№5945б-на-заочную-форму.-Факультет-дошкольной-педагогики-и-психологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5951б-на-заочную-форму.-Институ_eb5caf.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№5951б-на-заочную-форму.-Институ_eb5caf.pdf",
+          "size_bytes": 1415062,
+          "size_str": "1.35 МБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/09/Приказ-о-зачислении-№5951б-на-заочную-форму.-Институт-иностранных-языков.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5957б-на-заочную-форму.-Факульт_951e3c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2020/Приказ-о-зачислении-№5957б-на-заочную-форму.-Факульт_951e3c.pdf",
+          "size_bytes": 795880,
+          "size_str": "777.2 КБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2020/09/Приказ-о-зачислении-№5957б-на-заочную-форму.-Факультет-педагогики-и-психологии.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mpgu.su",
+      "vuz_short": "МПГУ",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Московский педагогический государственный университет\"",
+      "year": "2021",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 1363,
+      "unique_people": 1362,
+      "unique_snils": 0,
+      "unique_fio": 1362,
+      "source_url": "http://www.mpgu.su",
+      "folder_path": "data/moscow_orders/FIO/mpgu.su/2021",
+      "size_str": "126.18 МБ",
+      "files": [
+        {
+          "name": "5087_1_8fa9ff.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5087_1_8fa9ff.pdf",
+          "size_bytes": 634408,
+          "size_str": "619.5 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5087_1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5088_1_1cc827.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5088_1_1cc827.pdf",
+          "size_bytes": 638316,
+          "size_str": "623.4 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5088_1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5091-1_d45848.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5091-1_d45848.pdf",
+          "size_bytes": 988250,
+          "size_str": "965.1 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5091-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5099-1_3c0586.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5099-1_3c0586.pdf",
+          "size_bytes": 588896,
+          "size_str": "575.1 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5099-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5109_1_89bc9e.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5109_1_89bc9e.pdf",
+          "size_bytes": 977717,
+          "size_str": "954.8 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5109_1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5252-1_6a78dc.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5252-1_6a78dc.pdf",
+          "size_bytes": 1424998,
+          "size_str": "1.36 МБ",
+          "rows": 14,
+          "unique_people": 14,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5252-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5253-1_49e88d.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5253-1_49e88d.pdf",
+          "size_bytes": 1687011,
+          "size_str": "1.61 МБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5253-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5256-1_6b554f.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5256-1_6b554f.pdf",
+          "size_bytes": 1345280,
+          "size_str": "1.28 МБ",
+          "rows": 14,
+          "unique_people": 14,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5256-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5257_1_f753dd.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5257_1_f753dd.pdf",
+          "size_bytes": 1754876,
+          "size_str": "1.67 МБ",
+          "rows": 16,
+          "unique_people": 16,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5257_1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5259-1_6061f6.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5259-1_6061f6.pdf",
+          "size_bytes": 3352087,
+          "size_str": "3.20 МБ",
+          "rows": 36,
+          "unique_people": 36,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5259-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5260-1_9eba36.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5260-1_9eba36.pdf",
+          "size_bytes": 1293850,
+          "size_str": "1.23 МБ",
+          "rows": 15,
+          "unique_people": 15,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5260-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5262-1_7e5a29.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5262-1_7e5a29.pdf",
+          "size_bytes": 1347071,
+          "size_str": "1.28 МБ",
+          "rows": 15,
+          "unique_people": 15,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5262-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5267-1_40d0e0.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5267-1_40d0e0.pdf",
+          "size_bytes": 2858634,
+          "size_str": "2.73 МБ",
+          "rows": 40,
+          "unique_people": 40,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5267-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5268-1_0f0cfa.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5268-1_0f0cfa.pdf",
+          "size_bytes": 3389296,
+          "size_str": "3.23 МБ",
+          "rows": 41,
+          "unique_people": 41,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5268-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5269_1_47f3a6.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5269_1_47f3a6.pdf",
+          "size_bytes": 4999636,
+          "size_str": "4.77 МБ",
+          "rows": 68,
+          "unique_people": 68,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5269_1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5270_1_40c968.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5270_1_40c968.pdf",
+          "size_bytes": 5349580,
+          "size_str": "5.10 МБ",
+          "rows": 61,
+          "unique_people": 61,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5270_1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5271-1_dbd1c7.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5271-1_dbd1c7.pdf",
+          "size_bytes": 1411582,
+          "size_str": "1.35 МБ",
+          "rows": 16,
+          "unique_people": 16,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5271-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "5274-1_be9461.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/5274-1_be9461.pdf",
+          "size_bytes": 2552533,
+          "size_str": "2.43 МБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/5274-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "6831_1_85549b.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/6831_1_85549b.pdf",
+          "size_bytes": 906606,
+          "size_str": "885.4 КБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/6831_1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "6832-1_52daba.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/6832-1_52daba.pdf",
+          "size_bytes": 776468,
+          "size_str": "758.3 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/6832-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "6840-1_d82d6c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/6840-1_d82d6c.pdf",
+          "size_bytes": 826440,
+          "size_str": "807.1 КБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/6840-1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "6843_1_ae1366.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/6843_1_ae1366.pdf",
+          "size_bytes": 688240,
+          "size_str": "672.1 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/6843_1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "6845_1_6cca52.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/6845_1_6cca52.pdf",
+          "size_bytes": 750804,
+          "size_str": "733.2 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/6845_1.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении № 5089б на очную форму. Институт_5a4a53.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении № 5089б на очную форму. Институт_5a4a53.pdf",
+          "size_bytes": 1107032,
+          "size_str": "1.06 МБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/50891.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении № 5096б на очную форму. Институт_09df75.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении № 5096б на очную форму. Институт_09df75.pdf",
+          "size_bytes": 1252430,
+          "size_str": "1.19 МБ",
+          "rows": 6,
+          "unique_people": 6,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/50961.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении № 5098б на очную форму. Институт_bb9684.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении № 5098б на очную форму. Институт_bb9684.pdf",
+          "size_bytes": 1273207,
+          "size_str": "1.21 МБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/50981.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении №5250б на очную форму. Географич_55765f.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении №5250б на очную форму. Географич_55765f.pdf",
+          "size_bytes": 4293532,
+          "size_str": "4.09 МБ",
+          "rows": 63,
+          "unique_people": 63,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/52501.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении №5251б на очную форму. Институт_910509.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении №5251б на очную форму. Институт_910509.pdf",
+          "size_bytes": 4372475,
+          "size_str": "4.17 МБ",
+          "rows": 58,
+          "unique_people": 58,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/52511.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении №5254б на очную форму. Институт_f7be43.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении №5254б на очную форму. Институт_f7be43.pdf",
+          "size_bytes": 3940592,
+          "size_str": "3.76 МБ",
+          "rows": 61,
+          "unique_people": 61,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/52541.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении №5263б на очную форму. Институт_b0bf3f.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении №5263б на очную форму. Институт_b0bf3f.pdf",
+          "size_bytes": 3992330,
+          "size_str": "3.81 МБ",
+          "rows": 52,
+          "unique_people": 52,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/52631.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении №5264б на очную форму. Институт_3fdc87.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении №5264б на очную форму. Институт_3fdc87.pdf",
+          "size_bytes": 5916857,
+          "size_str": "5.64 МБ",
+          "rows": 75,
+          "unique_people": 75,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/52641.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении №5265б на очную форму. Институт_2f640d.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении №5265б на очную форму. Институт_2f640d.pdf",
+          "size_bytes": 5026772,
+          "size_str": "4.79 МБ",
+          "rows": 62,
+          "unique_people": 62,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/52651.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении №5266б на очную форму. Институт_1ebf1f.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении №5266б на очную форму. Институт_1ebf1f.pdf",
+          "size_bytes": 4438779,
+          "size_str": "4.23 МБ",
+          "rows": 59,
+          "unique_people": 59,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/52661.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении №5273б на очную форму. Факультет_0e24c3.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении №5273б на очную форму. Факультет_0e24c3.pdf",
+          "size_bytes": 4801174,
+          "size_str": "4.58 МБ",
+          "rows": 60,
+          "unique_people": 60,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/52731.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении №6828б на заочную форму. Институ_ce93aa.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении №6828б на заочную форму. Институ_ce93aa.pdf",
+          "size_bytes": 704073,
+          "size_str": "687.6 КБ",
+          "rows": 6,
+          "unique_people": 6,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/68281.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении №6836б на заочную форму. Институ_269f7c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении №6836б на заочную форму. Институ_269f7c.pdf",
+          "size_bytes": 706838,
+          "size_str": "690.3 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/68361.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении №6849б на заочную форму. Факульт_424978.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ о зачислении №6849б на заочную форму. Факульт_424978.pdf",
+          "size_bytes": 714979,
+          "size_str": "698.2 КБ",
+          "rows": 6,
+          "unique_people": 6,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/68491.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5100б-на-очную-форму.-Институт_207c67.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5100б-на-очную-форму.-Институт_207c67.pdf",
+          "size_bytes": 1257040,
+          "size_str": "1.20 МБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5100б-на-очную-форму.-Институт-математики-и-информатики.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5101б-на-очную-форму.-Институт_3c0edc.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5101б-на-очную-форму.-Институт_3c0edc.pdf",
+          "size_bytes": 1602224,
+          "size_str": "1.53 МБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5101б-на-очную-форму.-Институт-математики-и-информатики.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5102б-на-очную-форму.-Институт_2f4a80.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5102б-на-очную-форму.-Институт_2f4a80.pdf",
+          "size_bytes": 1611393,
+          "size_str": "1.54 МБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5102б-на-очную-форму.-Институт-международного-образования.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5103б-на-очную-форму.-Институт_eb3043.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5103б-на-очную-форму.-Институт_eb3043.pdf",
+          "size_bytes": 1665966,
+          "size_str": "1.59 МБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5103б-на-очную-форму.-Институт-международного-образования.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5105б-на-очную-форму.-Институт_0187c9.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5105б-на-очную-форму.-Институт_0187c9.pdf",
+          "size_bytes": 1189765,
+          "size_str": "1.13 МБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5105б-на-очную-форму.-Институт-педагогики-и-психологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5106б-на-очную-форму.-Институт_a8fc0a.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5106б-на-очную-форму.-Институт_a8fc0a.pdf",
+          "size_bytes": 1283856,
+          "size_str": "1.22 МБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5106б-на-очную-форму.-Институт-педагогики-и-психологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5107б-на-очно-заочную-форму.-И_b4a1ee.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5107б-на-очно-заочную-форму.-И_b4a1ee.pdf",
+          "size_bytes": 624765,
+          "size_str": "610.1 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5107б-на-очно-заочную-форму.-Институт-педагогики-и-психологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5110б-на-очную-форму.-Институт_52a1e8.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5110б-на-очную-форму.-Институт_52a1e8.pdf",
+          "size_bytes": 977543,
+          "size_str": "954.6 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5110б-на-очную-форму.-Институт-физической-культуры-спорта-и-здоровья.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5111б-на-очную-форму.-Институт_8714f4.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5111б-на-очную-форму.-Институт_8714f4.pdf",
+          "size_bytes": 1652061,
+          "size_str": "1.58 МБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5111б-на-очную-форму.-Институт-физической-культуры-спорта-и-здоровья.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5112б-на-очную-форму.-Институт_a275bc.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5112б-на-очную-форму.-Институт_a275bc.pdf",
+          "size_bytes": 1545214,
+          "size_str": "1.47 МБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5112б-на-очную-форму.-Институт-филологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5113б-на-очную-форму.-Институт_6e939b.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5113б-на-очную-форму.-Институт_6e939b.pdf",
+          "size_bytes": 1522547,
+          "size_str": "1.45 МБ",
+          "rows": 6,
+          "unique_people": 6,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5113б-на-очную-форму.-Институт-филологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5114б-на-очно-заочную-форму.-И_86f65f.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5114б-на-очно-заочную-форму.-И_86f65f.pdf",
+          "size_bytes": 581594,
+          "size_str": "568.0 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5114б-на-очно-заочную-форму.-Институт-филологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-5115б-на-очную-форму.-Факульте_28d289.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-5115б-на-очную-форму.-Факульте_28d289.pdf",
+          "size_bytes": 1030177,
+          "size_str": "1006.0 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-5115б-на-очную-форму.-Факультет-дошкольной-педагогики-и-психологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-818ф-на-очную-форму.-Покровски_11578a.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-818ф-на-очную-форму.-Покровски_11578a.pdf",
+          "size_bytes": 244466,
+          "size_str": "238.7 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-818ф-на-очную-форму.-Покровский-филиал.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-819ф-на-очную-форму-обучения.-_bae78e.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-819ф-на-очную-форму-обучения.-_bae78e.pdf",
+          "size_bytes": 412484,
+          "size_str": "402.8 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-819ф-на-очную-форму-обучения.-Ставропольский-филиал.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-820ф-на-очную-форму-обучения.-_ea3c08.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-820ф-на-очную-форму-обучения.-_ea3c08.pdf",
+          "size_bytes": 391042,
+          "size_str": "381.9 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-820ф-на-очную-форму-обучения.-Ставропольский-филиал.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-822ф-на-очную-форму-обучения.-_e10d37.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-822ф-на-очную-форму-обучения.-_e10d37.pdf",
+          "size_bytes": 1542621,
+          "size_str": "1.47 МБ",
+          "rows": 41,
+          "unique_people": 41,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-822ф-на-очную-форму-обучения.-Ставропольский-филиал.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-824ф-на-очную-форму-обучения.-_540f6e.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-824ф-на-очную-форму-обучения.-_540f6e.pdf",
+          "size_bytes": 1065204,
+          "size_str": "1.02 МБ",
+          "rows": 24,
+          "unique_people": 24,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№-824ф-на-очную-форму-обучения.-Покровский-филиал.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-949ф-на-заочную-форму-обучения_bb936e.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-949ф-на-заочную-форму-обучения_bb936e.pdf",
+          "size_bytes": 372757,
+          "size_str": "364.0 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/Приказ-о-зачислении-№-949ф-на-заочную-форму-обучения.-Анапский-филиал-квота.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-950ф-на-заочную-форму-обучения_897b13.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-950ф-на-заочную-форму-обучения_897b13.pdf",
+          "size_bytes": 1435987,
+          "size_str": "1.37 МБ",
+          "rows": 36,
+          "unique_people": 36,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/Приказ-о-зачислении-№-950ф-на-заочную-форму-обучения.-Анапский-филиал.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-951ф-на-заочную-форму-обучения_d4a800.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-951ф-на-заочную-форму-обучения_d4a800.pdf",
+          "size_bytes": 1546477,
+          "size_str": "1.47 МБ",
+          "rows": 46,
+          "unique_people": 46,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/Приказ-о-зачислении-№-951ф-на-заочную-форму-обучения.-Ставропольский-филиал.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№-952ф-на-заочную-форму-обучения_81c29c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№-952ф-на-заочную-форму-обучения_81c29c.pdf",
+          "size_bytes": 2076679,
+          "size_str": "1.98 МБ",
+          "rows": 42,
+          "unique_people": 42,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/Приказ-о-зачислении-№-952ф-на-заочную-форму-обучения.-Дербентский-филиал.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5077б-на-очную-форму.-Географич_e0923e.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5077б-на-очную-форму.-Географич_e0923e.pdf",
+          "size_bytes": 995443,
+          "size_str": "972.1 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5077б-на-очную-форму.-Географический-факультет.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5078б-на-очную-форму.-Географич_398cc5.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5078б-на-очную-форму.-Географич_398cc5.pdf",
+          "size_bytes": 1001177,
+          "size_str": "977.7 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5078б-на-очную-форму.-Географический-факультет.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5079б-на-очную-форму.-Институт-_e2d7f4.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5079б-на-очную-форму.-Институт-_e2d7f4.pdf",
+          "size_bytes": 975953,
+          "size_str": "953.1 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5079б-на-очную-форму.-Институт-биологии-и-химии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5080б-на-очную-форму.-Институт-_e37e0c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5080б-на-очную-форму.-Институт-_e37e0c.pdf",
+          "size_bytes": 1050650,
+          "size_str": "1.00 МБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5080б-на-очную-форму.-Институт-биологии-и-химии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5082б-на-очную-форму.-Институт-_ea248c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5082б-на-очную-форму.-Институт-_ea248c.pdf",
+          "size_bytes": 865851,
+          "size_str": "845.6 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5082б-на-очную-форму.-Институт-детства.Дефектологический-факультет.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5083б-на-очную-форму.-Институт-_581bdf.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5083б-на-очную-форму.-Институт-_581bdf.pdf",
+          "size_bytes": 973024,
+          "size_str": "950.2 КБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5083б-на-очную-форму.-Институт-детства.Дефектологический-факультет.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5084б-на-очную-форму.-Институт-_603f2c.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5084б-на-очную-форму.-Институт-_603f2c.pdf",
+          "size_bytes": 1722297,
+          "size_str": "1.64 МБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5084б-на-очную-форму.-Институт-детства.Факультет-начального-образования.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5086б-на-очную-форму.-Институт-_dc258e.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5086б-на-очную-форму.-Институт-_dc258e.pdf",
+          "size_bytes": 1704584,
+          "size_str": "1.63 МБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5086б-на-очную-форму.-Институт-детства.Факультет-начального-образования.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5092б-на-очную-форму.-Институт-_2e7430.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5092б-на-очную-форму.-Институт-_2e7430.pdf",
+          "size_bytes": 910817,
+          "size_str": "889.5 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5092б-на-очную-форму.-Институт-иностранных-языков.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5093б-на-очно-заочную-форму.-Ин_b044f9.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5093б-на-очно-заочную-форму.-Ин_b044f9.pdf",
+          "size_bytes": 625768,
+          "size_str": "611.1 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5093б-на-очно-заочную-форму.-Институт-иностранных-языков.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5094б-на-очную-форму.-Институт-_3e6f4b.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5094б-на-очную-форму.-Институт-_3e6f4b.pdf",
+          "size_bytes": 1923529,
+          "size_str": "1.83 МБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5094б-на-очную-форму.-Институт-иностранных-языков.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5095б-на-очную-форму.-Институт-_5201df.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5095б-на-очную-форму.-Институт-_5201df.pdf",
+          "size_bytes": 1901968,
+          "size_str": "1.81 МБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5095б-на-очную-форму.-Институт-иностранных-языков.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5104б-на-очную-форму.-Институт-_c3df25.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5104б-на-очную-форму.-Институт-_c3df25.pdf",
+          "size_bytes": 570772,
+          "size_str": "557.4 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5104б-на-очную-форму.-Институт-международного-образования.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№5272б-на-очную-форму.-Институт-_cc5aad.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№5272б-на-очную-форму.-Институт-_cc5aad.pdf",
+          "size_bytes": 4474976,
+          "size_str": "4.27 МБ",
+          "rows": 56,
+          "unique_people": 56,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/08/Приказ-о-зачислении-№5272б-на-очную-форму.-Институт-филологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№6826б-на-заочную-форму.-Географ_1a9c77.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№6826б-на-заочную-форму.-Географ_1a9c77.pdf",
+          "size_bytes": 700135,
+          "size_str": "683.7 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/Приказ-о-зачислении-№6826б-на-заочную-форму.-Географический-факультет.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№6834б-на-заочную-форму.-Институ_d503dc.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№6834б-на-заочную-форму.-Институ_d503dc.pdf",
+          "size_bytes": 702615,
+          "size_str": "686.1 КБ",
+          "rows": 3,
+          "unique_people": 3,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/Приказ-о-зачислении-№6834б-на-заочную-форму.-Институт-иностранных-языков.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№6838б-на-заочную-форму.-Институ_25decf.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№6838б-на-заочную-форму.-Институ_25decf.pdf",
+          "size_bytes": 1189953,
+          "size_str": "1.13 МБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/Приказ-о-зачислении-№6838б-на-заочную-форму.-Институт-педагогики-и-психологии.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ-о-зачислении-№6847б-на-заочную-форму.-Институ_42c0b3.pdf",
+          "rel_path": "data/moscow_orders/FIO/mpgu.su/2021/Приказ-о-зачислении-№6847б-на-заочную-форму.-Институ_42c0b3.pdf",
+          "size_bytes": 1307105,
+          "size_str": "1.25 МБ",
+          "rows": 19,
+          "unique_people": 19,
+          "ident": "ФИО",
+          "source_url": "https://mpgu.su/wp-content/uploads/2021/09/Приказ-о-зачислении-№6847б-на-заочную-форму.-Институт-филологии.pdf",
           "is_dup": false
         }
       ]
@@ -2345,6 +5561,76 @@
       ]
     },
     {
+      "cid": "raa.ru",
+      "vuz_short": "РААН",
+      "vuz_full": "Автономная некоммерческая организация высшего образования «Российский университет адвокатуры и нотариата имени Г.Б. Мирзоева»",
+      "year": "2025_2026",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "source_url": "http://www.raa.ru",
+      "folder_path": "data/moscow_orders/FIO/raa.ru/2025_2026",
+      "size_str": "1.47 МБ",
+      "files": [
+        {
+          "name": "135SPO(1)_a13f71.pdf",
+          "rel_path": "data/moscow_orders/FIO/raa.ru/2025_2026/135SPO(1)_a13f71.pdf",
+          "size_bytes": 1540497,
+          "size_str": "1.47 МБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://raa.ru/abitur/files/vih/135SPO(1).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rgsai.ru",
+      "vuz_short": "РГСАИ",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Российская государственная специализированная академия искусств\"",
+      "year": "2026",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 6,
+      "unique_people": 6,
+      "unique_snils": 0,
+      "unique_fio": 6,
+      "source_url": "http://www.rgsai.ru",
+      "folder_path": "data/moscow_orders/FIO/rgsai.ru/2026",
+      "size_str": "641.6 КБ",
+      "files": [
+        {
+          "name": "k96o53k3xtatympihr9dkt1ov1d4xlvz_3c9a0f.pdf",
+          "rel_path": "data/moscow_orders/FIO/rgsai.ru/2026/k96o53k3xtatympihr9dkt1ov1d4xlvz_3c9a0f.pdf",
+          "size_bytes": 656963,
+          "size_str": "641.6 КБ",
+          "rows": 6,
+          "unique_people": 6,
+          "ident": "ФИО",
+          "source_url": "https://rgsai.ru/upload/medialibrary/fe0/k96o53k3xtatympihr9dkt1ov1d4xlvz.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "rgup.ru",
       "vuz_short": "РГУП",
       "vuz_full": "Российский государственный университет правосудия",
@@ -2411,6 +5697,234 @@
           "unique_people": 613,
           "ident": "СНИЛС",
           "source_url": "https://rostgmu.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rpa-mu.ru",
+      "vuz_short": "ВГУЮ (РПА)",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Всероссийский государственный университет юстиции (РПА Минюста России)»",
+      "year": "2020_2026",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 32,
+      "unique_people": 32,
+      "unique_snils": 0,
+      "unique_fio": 32,
+      "source_url": "http://rpa-mu.ru",
+      "folder_path": "data/moscow_orders/FIO/rpa-mu.ru/2020_2026",
+      "size_str": "1.08 МБ",
+      "files": [
+        {
+          "name": "Приказ о зачислении от 20.08.2026 (11 класс)_e3f6dc.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/2020_2026/Приказ о зачислении от 20.08.2026 (11 класс)_e3f6dc.pdf",
+          "size_bytes": 564504,
+          "size_str": "551.3 КБ",
+          "rows": 15,
+          "unique_people": 15,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2020.08.2026%20(11%20класс).pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении от 20.08.2026 (9 класс)_e3a081.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/2020_2026/Приказ о зачислении от 20.08.2026 (9 класс)_e3a081.pdf",
+          "size_bytes": 565685,
+          "size_str": "552.4 КБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2020.08.2026%20(9%20класс).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rpa-mu.ru",
+      "vuz_short": "ВГУЮ (РПА)",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Всероссийский государственный университет юстиции (РПА Минюста России)»",
+      "year": "2021_2026",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 36,
+      "unique_people": 36,
+      "unique_snils": 0,
+      "unique_fio": 36,
+      "source_url": "http://rpa-mu.ru",
+      "folder_path": "data/moscow_orders/FIO/rpa-mu.ru/2021_2026",
+      "size_str": "726.9 КБ",
+      "files": [
+        {
+          "name": "Приказ о зачислении от 21.07.2026_29c73b.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/2021_2026/Приказ о зачислении от 21.07.2026_29c73b.pdf",
+          "size_bytes": 744376,
+          "size_str": "726.9 КБ",
+          "rows": 36,
+          "unique_people": 36,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2021.07.2026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rpa-mu.ru",
+      "vuz_short": "ВГУЮ (РПА)",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Всероссийский государственный университет юстиции (РПА Минюста России)»",
+      "year": "2026",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 277,
+      "unique_people": 276,
+      "unique_snils": 0,
+      "unique_fio": 276,
+      "source_url": "http://rpa-mu.ru",
+      "folder_path": "data/moscow_orders/FIO/rpa-mu.ru/2026",
+      "size_str": "4.86 МБ",
+      "files": [
+        {
+          "name": "Приказ о зачислении от 11.08.2026 (11 класс)_150514.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/2026/Приказ о зачислении от 11.08.2026 (11 класс)_150514.pdf",
+          "size_bytes": 737963,
+          "size_str": "720.7 КБ",
+          "rows": 19,
+          "unique_people": 19,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2011.08.2026%20(11%20класс).pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении от 11.08.2026 (9 класс)_3d3874.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/2026/Приказ о зачислении от 11.08.2026 (9 класс)_3d3874.pdf",
+          "size_bytes": 753401,
+          "size_str": "735.7 КБ",
+          "rows": 64,
+          "unique_people": 64,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2011.08.2026%20(9%20класс).pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении от 14.07.2026_052fed.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/2026/Приказ о зачислении от 14.07.2026_052fed.pdf",
+          "size_bytes": 577285,
+          "size_str": "563.8 КБ",
+          "rows": 45,
+          "unique_people": 45,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2014.07.2026.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении от 17.08.2026 (9 класс)_4738f1.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/2026/Приказ о зачислении от 17.08.2026 (9 класс)_4738f1.pdf",
+          "size_bytes": 572785,
+          "size_str": "559.4 КБ",
+          "rows": 34,
+          "unique_people": 34,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2017.08.2026%20(9%20класс).pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении от 19.08.2026 (9 класс)_8542cc.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/2026/Приказ о зачислении от 19.08.2026 (9 класс)_8542cc.pdf",
+          "size_bytes": 574606,
+          "size_str": "561.1 КБ",
+          "rows": 44,
+          "unique_people": 44,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2019.08.2026%20(9%20класс).pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении от 26.08.2026 (11 класс)_162dea.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/2026/Приказ о зачислении от 26.08.2026 (11 класс)_162dea.pdf",
+          "size_bytes": 564376,
+          "size_str": "551.1 КБ",
+          "rows": 12,
+          "unique_people": 12,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2026.08.2026%20(11%20класс).pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении от 26.08.2026 (9 класс)_c80dd3.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/2026/Приказ о зачислении от 26.08.2026 (9 класс)_c80dd3.pdf",
+          "size_bytes": 573535,
+          "size_str": "560.1 КБ",
+          "rows": 25,
+          "unique_people": 25,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2026.08.2026%20(9%20класс).pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ о зачислении от 30.07.2026_1acc89.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/2026/Приказ о зачислении от 30.07.2026_1acc89.pdf",
+          "size_bytes": 744281,
+          "size_str": "726.8 КБ",
+          "rows": 34,
+          "unique_people": 34,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2030.07.2026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rpa-mu.ru",
+      "vuz_short": "ВГУЮ (РПА)",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Всероссийский государственный университет юстиции (РПА Минюста России)»",
+      "year": "unknown_year",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 11,
+      "unique_people": 11,
+      "unique_snils": 0,
+      "unique_fio": 11,
+      "source_url": "http://rpa-mu.ru",
+      "folder_path": "data/moscow_orders/FIO/rpa-mu.ru/unknown_year",
+      "size_str": "552.5 КБ",
+      "files": [
+        {
+          "name": "Приказ о зачислении от 31.08.226 (9 класс)_64a987.pdf",
+          "rel_path": "data/moscow_orders/FIO/rpa-mu.ru/unknown_year/Приказ о зачислении от 31.08.226 (9 класс)_64a987.pdf",
+          "size_bytes": 565801,
+          "size_str": "552.5 КБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2031.08.226%20(9%20класс).pdf",
           "is_dup": false
         }
       ]
@@ -2658,6 +6172,52 @@
           "unique_people": 190,
           "ident": "СНИЛС",
           "source_url": "https://sfu-kras.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "shepkinskoe.ru",
+      "vuz_short": "ВТУ им. Щепкина",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Высшее театральное училище (институт) им.М.С.Щепкина при Государственном академическом Малом театре России\"",
+      "year": "2021",
+      "slice": "moscow",
+      "regions": [
+        "Москва"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Бюджет"
+      ],
+      "ident": "ФИО",
+      "records": 19,
+      "unique_people": 19,
+      "unique_snils": 0,
+      "unique_fio": 19,
+      "source_url": "http://shepkinskoe.ru",
+      "folder_path": "data/moscow_orders/FIO/shepkinskoe.ru/2021",
+      "size_str": "1.13 МБ",
+      "files": [
+        {
+          "name": "Приказ 173-ок от 20210806 (целевой)_317550.pdf",
+          "rel_path": "data/moscow_orders/FIO/shepkinskoe.ru/2021/Приказ 173-ок от 20210806 (целевой)_317550.pdf",
+          "size_bytes": 595856,
+          "size_str": "581.9 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://shepkinskoe.ru/news/20210805/Приказ%20173-ок%20от%2020210806%20(целевой).pdf",
+          "is_dup": false
+        },
+        {
+          "name": "Приказ 175-ок от 17 августа 2021 (общий конкурс)_9ea0e3.pdf",
+          "rel_path": "data/moscow_orders/FIO/shepkinskoe.ru/2021/Приказ 175-ок от 17 августа 2021 (общий конкурс)_9ea0e3.pdf",
+          "size_bytes": 588870,
+          "size_str": "575.1 КБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "ФИО",
+          "source_url": "https://shepkinskoe.ru/news/20210817/Приказ%20175-ок%20от%2017%20августа%202021%20(общий%20конкурс).pdf",
           "is_dup": false
         }
       ]
