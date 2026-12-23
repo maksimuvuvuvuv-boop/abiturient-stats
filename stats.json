@@ -1,43 +1,43 @@
 {
-  "generated_at": "23.12.2026 18:20",
+  "generated_at": "23.12.2026 18:24",
   "totals": {
-    "files_unique": 1127,
-    "universities": 197,
-    "regions": 91,
-    "records": 332178,
-    "fio_occ": 44025,
+    "files_unique": 1197,
+    "universities": 228,
+    "regions": 103,
+    "records": 338990,
+    "fio_occ": 48498,
     "fio_init_occ": 7,
-    "snils_occ": 288133,
-    "unique_snils": 190617,
-    "unique_fio_full": 37825,
+    "snils_occ": 290472,
+    "unique_snils": 192803,
+    "unique_fio_full": 42210,
     "unique_fio_init": 7,
-    "unique_fio_total": 37832,
-    "unique_people": 228449,
-    "cross_uni_snils": 7151,
-    "cross_uni_fio": 213,
-    "cross_uni_people": 7364,
+    "unique_fio_total": 42217,
+    "unique_people": 235020,
+    "cross_uni_snils": 7199,
+    "cross_uni_fio": 241,
+    "cross_uni_people": 7440,
     "ocr_pages": 520,
     "ocr_pending_files": 0,
-    "files_total": 1129,
+    "files_total": 1199,
     "byte_dup_extra": 2
   },
   "slices": {
     "russia": {
-      "files_unique": 164,
-      "universities": 83,
-      "regions": 62,
-      "records": 59598,
-      "fio_occ": 25534,
+      "files_unique": 234,
+      "universities": 118,
+      "regions": 77,
+      "records": 66410,
+      "fio_occ": 30007,
       "fio_init_occ": 0,
-      "snils_occ": 34064,
-      "unique_snils": 33297,
-      "unique_fio_full": 24820,
+      "snils_occ": 36403,
+      "unique_snils": 35524,
+      "unique_fio_full": 29218,
       "unique_fio_init": 0,
-      "unique_fio_total": 24820,
-      "unique_people": 58117,
-      "cross_uni_snils": 55,
-      "cross_uni_fio": 59,
-      "cross_uni_people": 114,
+      "unique_fio_total": 29218,
+      "unique_people": 64742,
+      "cross_uni_snils": 67,
+      "cross_uni_fio": 74,
+      "cross_uni_people": 141,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
@@ -121,13 +121,13 @@
     "overlap_diff_uni": 911
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 242688,
-    "same_uni_year_groups": 72,
-    "same_uni_year_overlap_people": 52679,
+    "same_uni_year_unique_sum": 249443,
+    "same_uni_year_groups": 73,
+    "same_uni_year_overlap_people": 52736,
     "within_partner": 22586,
     "within_moscow": 5265,
     "cross_slice": 24772,
-    "subset_files_count": 338,
+    "subset_files_count": 339,
     "mislabeled_suspects_count": 61
   },
   "top_pairs": {
@@ -231,6 +231,14 @@
         "count": 3
       },
       {
+        "pair": "mai.ru <-> omsk-osma.ru",
+        "count": 3
+      },
+      {
+        "pair": "mpgu.su <-> omsk-osma.ru",
+        "count": 3
+      },
+      {
         "pair": "mrsu.ru <-> smolgu.ru",
         "count": 3
       },
@@ -244,14 +252,6 @@
       },
       {
         "pair": "mai.ru <-> tgpi.ru",
-        "count": 2
-      },
-      {
-        "pair": "cchgeu.ru <-> mai.ru",
-        "count": 2
-      },
-      {
-        "pair": "chuvsu.ru <-> mpgu.su",
         "count": 2
       }
     ]
@@ -565,6 +565,40 @@
       ]
     },
     {
+      "cid": "aeli22.ru",
+      "vuz_short": "Алтайский экономико-юридический институт",
+      "vuz_full": "Алтайский экономико-юридический институт",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Barnaul"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 95,
+      "unique_people": 95,
+      "unique_snils": 0,
+      "unique_fio": 95,
+      "source_url": "https://aeli22.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "9.5 КБ",
+      "files": [
+        {
+          "name": "aeli22.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/aeli22.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 9730,
+          "size_str": "9.5 КБ",
+          "rows": 95,
+          "unique_people": 95,
+          "ident": "ФИО",
+          "source_url": "http://aeli22.ru/spisok_abiturientov.html",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "almazovcentre.ru",
       "vuz_short": "Алмазова",
       "vuz_full": "НМИЦ им. В.А. Алмазова",
@@ -790,6 +824,74 @@
           "unique_people": 456,
           "ident": "СНИЛС",
           "source_url": "https://asu.edu.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "aucu.ru",
+      "vuz_short": "Астраханский инженерно-строительный инстит",
+      "vuz_full": "Астраханский инженерно-строительный институт",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Astrakhan"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 531,
+      "unique_people": 531,
+      "unique_snils": 531,
+      "unique_fio": 0,
+      "source_url": "https://aucu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "23.1 КБ",
+      "files": [
+        {
+          "name": "aucu.ru_2022_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/aucu.ru_2022_competitive_list.xlsx",
+          "size_bytes": 23688,
+          "size_str": "23.1 КБ",
+          "rows": 531,
+          "unique_people": 531,
+          "ident": "СНИЛС",
+          "source_url": "https://aucu.ru/images/files/priemka/2022/konk_spis_030822_18.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "aucu.ru",
+      "vuz_short": "Астраханский инженерно-строительный инстит",
+      "vuz_full": "Астраханский инженерно-строительный институт",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Astrakhan"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 527,
+      "unique_people": 527,
+      "unique_snils": 527,
+      "unique_fio": 0,
+      "source_url": "https://aucu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "23.0 КБ",
+      "files": [
+        {
+          "name": "aucu.ru_2024_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/aucu.ru_2024_competitive_list.xlsx",
+          "size_bytes": 23568,
+          "size_str": "23.0 КБ",
+          "rows": 527,
+          "unique_people": 527,
+          "ident": "СНИЛС",
+          "source_url": "https://aucu.ru/images/files/priemka/2024/konk_spis_bak_03082024_1458.pdf",
           "is_dup": false
         }
       ]
@@ -1201,6 +1303,40 @@
       ]
     },
     {
+      "cid": "bolgar.academy",
+      "vuz_short": "Болгарская исламская академия",
+      "vuz_full": "Мусульманская религиозная организация духовная образовательная организация высшего образования \"Болгарская исламская академия\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Республика Татарстан"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 10,
+      "unique_people": 10,
+      "unique_snils": 0,
+      "unique_fio": 10,
+      "source_url": "https://bolgar.academy/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.8 КБ",
+      "files": [
+        {
+          "name": "bolgar.academy_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/bolgar.academy_2026_order.xlsx",
+          "size_bytes": 5937,
+          "size_str": "5.8 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://bolgar.academy/wp-content/uploads/2026/08/prikaz-13-sd-ot-19.08.2026-o-zachislenii-psirpro-doktorantura.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "brgu.ru",
       "vuz_short": "Брянский государственный университет имени",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Брянский государственный университет имени академика И.Г. Петровского»",
@@ -1264,6 +1400,74 @@
           "unique_people": 258,
           "ident": "ФИО",
           "source_url": "https://abitur.bspu.ru/wp-content/uploads/2026/08/prikaz-o-zachislenii-na-ochnuju-formu-obuchenija-kommercija-11kl-1.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "buepl.ru",
+      "vuz_short": "Балтийский институт экологии, политики и п",
+      "vuz_full": "Балтийский институт экологии, политики и права",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [
+        "St Petersburg"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 22,
+      "unique_people": 22,
+      "unique_snils": 22,
+      "unique_fio": 0,
+      "source_url": "https://buepl.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.0 КБ",
+      "files": [
+        {
+          "name": "buepl.ru_2023_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/buepl.ru_2023_competitive_list.xlsx",
+          "size_bytes": 6191,
+          "size_str": "6.0 КБ",
+          "rows": 22,
+          "unique_people": 22,
+          "ident": "СНИЛС",
+          "source_url": "https://buepl.ru/images/docs/Export/PDF/spiski_podannych_zayvleniy_2023_act_o.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "buepl.ru",
+      "vuz_short": "Балтийский институт экологии, политики и п",
+      "vuz_full": "Балтийский институт экологии, политики и права",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "St Petersburg"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 19,
+      "unique_people": 19,
+      "unique_snils": 19,
+      "unique_fio": 0,
+      "source_url": "https://buepl.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.9 КБ",
+      "files": [
+        {
+          "name": "buepl.ru_2024_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/buepl.ru_2024_competitive_list.xlsx",
+          "size_bytes": 6069,
+          "size_str": "5.9 КБ",
+          "rows": 19,
+          "unique_people": 19,
+          "ident": "СНИЛС",
+          "source_url": "https://buepl.ru/images/docs/Export/PDF/spiski_podannych_zayvleniy_2024_act_o.pdf",
           "is_dup": false
         }
       ]
@@ -1729,6 +1933,40 @@
           "unique_people": 3890,
           "ident": "СНИЛС + ФИО",
           "source_url": "https://www.chesu.ru/abitur/files/aih/Prikaz_No266_03-22_o_zachislenii_na_OCHNO-ZAOCHNUYU_formu_po_osoboi_kvote_(BYUDGHET)s.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "chgifkis.ru",
+      "vuz_short": "Чурапчинский государственный институт физи",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Чурапчинский государственный институт физической культуры и спорта\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Республика Саха (Якутия)"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 97,
+      "unique_people": 97,
+      "unique_snils": 97,
+      "unique_fio": 0,
+      "source_url": "https://chgifkis.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "8.7 КБ",
+      "files": [
+        {
+          "name": "chgifkis.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/chgifkis.ru_2026_order.xlsx",
+          "size_bytes": 8950,
+          "size_str": "8.7 КБ",
+          "rows": 97,
+          "unique_people": 97,
+          "ident": "СНИЛС",
+          "source_url": "https://chgifkis.ru/images/PK2026/31/PK-26-29.pdf",
           "is_dup": false
         }
       ]
@@ -2253,6 +2491,108 @@
           "unique_people": 102,
           "ident": "ФИО",
           "source_url": "https://back.dstu.ru/documents/spisok_pps_dlya_sayta_po_dogovoram_dsturu_55955d2cbf7f2a712500b5afe20da791.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "dv-art.ru",
+      "vuz_short": "Дальневосточный государственный институт и",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Дальневосточный государственный институт искусств»",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "Приморский край"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 11,
+      "unique_people": 11,
+      "unique_snils": 0,
+      "unique_fio": 11,
+      "source_url": "https://dv-art.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.9 КБ",
+      "files": [
+        {
+          "name": "dv-art.ru_2021_order.xlsx",
+          "rel_path": "data/russia_xlsx/dv-art.ru_2021_order.xlsx",
+          "size_bytes": 5999,
+          "size_str": "5.9 КБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://dv-art.ru/applicants/admission-campaign/arkhiv-pk/admission-campaign-2021/files/05_prikaz_o_zachislenii_no_219_bak_b_zfo_2021.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "dv-art.ru",
+      "vuz_short": "Дальневосточный государственный институт и",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Дальневосточный государственный институт искусств»",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Приморский край"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 88,
+      "unique_people": 88,
+      "unique_snils": 88,
+      "unique_fio": 0,
+      "source_url": "https://dv-art.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "8.5 КБ",
+      "files": [
+        {
+          "name": "dv-art.ru_2024_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/dv-art.ru_2024_competitive_list.xlsx",
+          "size_bytes": 8669,
+          "size_str": "8.5 КБ",
+          "rows": 88,
+          "unique_people": 88,
+          "ident": "СНИЛС",
+          "source_url": "https://dv-art.ru/applicants/admission-campaign/arkhiv-pk/admission-campaign-2024/vo/files/pk-2024-rsrvi-mf-bak-ofo-zfo-kcp-20240802.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "dv-art.ru",
+      "vuz_short": "Дальневосточный государственный институт и",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Дальневосточный государственный институт искусств»",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Приморский край"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 101,
+      "unique_people": 101,
+      "unique_snils": 101,
+      "unique_fio": 0,
+      "source_url": "https://dv-art.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "9.0 КБ",
+      "files": [
+        {
+          "name": "dv-art.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/dv-art.ru_2026_competitive_list.xlsx",
+          "size_bytes": 9190,
+          "size_str": "9.0 КБ",
+          "rows": 101,
+          "unique_people": 101,
+          "ident": "СНИЛС",
+          "source_url": "https://dv-art.ru/upload/medialibrary/0df/8ykpsrxim49jdlo83vh6q2xa0a7uoku1.pdf",
           "is_dup": false
         }
       ]
@@ -3910,6 +4250,176 @@
       ]
     },
     {
+      "cid": "idnk.ru",
+      "vuz_short": "ИНСТИТУТ ДРУЖБЫ НАРОДОВ КАВКАЗА",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"ИНСТИТУТ ДРУЖБЫ НАРОДОВ КАВКАЗА\"",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "Ставропольский край"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 79,
+      "unique_people": 79,
+      "unique_snils": 0,
+      "unique_fio": 79,
+      "source_url": "https://idnk.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "9.2 КБ",
+      "files": [
+        {
+          "name": "idnk.ru_2020_order.xlsx",
+          "rel_path": "data/russia_xlsx/idnk.ru_2020_order.xlsx",
+          "size_bytes": 9378,
+          "size_str": "9.2 КБ",
+          "rows": 79,
+          "unique_people": 79,
+          "ident": "ФИО",
+          "source_url": "https://idnk.ru/abitur/files/12_2019.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "idnk.ru",
+      "vuz_short": "ИНСТИТУТ ДРУЖБЫ НАРОДОВ КАВКАЗА",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"ИНСТИТУТ ДРУЖБЫ НАРОДОВ КАВКАЗА\"",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "Ставропольский край"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 100,
+      "unique_people": 100,
+      "unique_snils": 0,
+      "unique_fio": 100,
+      "source_url": "https://idnk.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "10.2 КБ",
+      "files": [
+        {
+          "name": "idnk.ru_2021_order.xlsx",
+          "rel_path": "data/russia_xlsx/idnk.ru_2021_order.xlsx",
+          "size_bytes": 10410,
+          "size_str": "10.2 КБ",
+          "rows": 100,
+          "unique_people": 100,
+          "ident": "ФИО",
+          "source_url": "https://idnk.ru/abitur/files/PRIKAZ_No_73_Bak_Zaochka_(VI).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "idnk.ru",
+      "vuz_short": "ИНСТИТУТ ДРУЖБЫ НАРОДОВ КАВКАЗА",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"ИНСТИТУТ ДРУЖБЫ НАРОДОВ КАВКАЗА\"",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [
+        "Ставропольский край"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 8,
+      "unique_people": 8,
+      "unique_snils": 0,
+      "unique_fio": 8,
+      "source_url": "https://idnk.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.7 КБ",
+      "files": [
+        {
+          "name": "idnk.ru_2023_order.xlsx",
+          "rel_path": "data/russia_xlsx/idnk.ru_2023_order.xlsx",
+          "size_bytes": 5813,
+          "size_str": "5.7 КБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://idnk.ru/abitur/files/Prikaz_o_zachislenii_bakalavrov_(zaochnoe_otdelenie)_VI_No_36.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "idnk.ru",
+      "vuz_short": "ИНСТИТУТ ДРУЖБЫ НАРОДОВ КАВКАЗА",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"ИНСТИТУТ ДРУЖБЫ НАРОДОВ КАВКАЗА\"",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Ставропольский край"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 81,
+      "unique_people": 81,
+      "unique_snils": 0,
+      "unique_fio": 81,
+      "source_url": "https://idnk.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "9.2 КБ",
+      "files": [
+        {
+          "name": "idnk.ru_2024_order.xlsx",
+          "rel_path": "data/russia_xlsx/idnk.ru_2024_order.xlsx",
+          "size_bytes": 9426,
+          "size_str": "9.2 КБ",
+          "rows": 81,
+          "unique_people": 81,
+          "ident": "ФИО",
+          "source_url": "https://idnk.ru/abitur/files/Prikaz_o_zachislenii_bakalavrov_(ochno-zaochnaya_forma)_EGE_No_77.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "idnk.ru",
+      "vuz_short": "ИНСТИТУТ ДРУЖБЫ НАРОДОВ КАВКАЗА",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"ИНСТИТУТ ДРУЖБЫ НАРОДОВ КАВКАЗА\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Ставропольский край"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 83,
+      "unique_people": 83,
+      "unique_snils": 0,
+      "unique_fio": 83,
+      "source_url": "https://idnk.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "9.3 КБ",
+      "files": [
+        {
+          "name": "idnk.ru_2025_order.xlsx",
+          "rel_path": "data/russia_xlsx/idnk.ru_2025_order.xlsx",
+          "size_bytes": 9510,
+          "size_str": "9.3 КБ",
+          "rows": 83,
+          "unique_people": 83,
+          "ident": "ФИО",
+          "source_url": "https://idnk.ru/abitur/files/aih/Prikaz_o_zachislenii_bakalavrov_(ochnoe_otdelenie)_VI_No157(1).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "igma.ru",
       "vuz_short": "ИГМА",
       "vuz_full": "Ижевская государственная медицинская академия",
@@ -3939,6 +4449,40 @@
           "unique_people": 146,
           "ident": "ФИО",
           "source_url": "https://igma.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ims-ural.ru",
+      "vuz_short": "Институт международных связей",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"Институт международных связей\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Свердловская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 18,
+      "unique_people": 18,
+      "unique_snils": 18,
+      "unique_fio": 0,
+      "source_url": "https://ims-ural.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.9 КБ",
+      "files": [
+        {
+          "name": "ims-ural.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/ims-ural.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 6007,
+          "size_str": "5.9 КБ",
+          "rows": 18,
+          "unique_people": 18,
+          "ident": "СНИЛС",
+          "source_url": "https://ims-ural.ru/abitur/spiski-zachislennyh-abiturientov",
           "is_dup": false
         }
       ]
@@ -4195,6 +4739,40 @@
       ]
     },
     {
+      "cid": "isgz.ru",
+      "vuz_short": "Институт социальных и гуманитарных наук",
+      "vuz_full": "Институт социальных и гуманитарных наук",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Kazan’"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 56,
+      "unique_people": 56,
+      "unique_snils": 0,
+      "unique_fio": 56,
+      "source_url": "https://isgz.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "8.4 КБ",
+      "files": [
+        {
+          "name": "isgz.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/isgz.ru_2026_order.xlsx",
+          "size_bytes": 8580,
+          "size_str": "8.4 КБ",
+          "rows": 56,
+          "unique_people": 56,
+          "ident": "ФИО",
+          "source_url": "https://isgz.ru/abitur/files/air/Prikaz_o_zachislenii_na_1_kurs_2026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "isi-vuz.ru",
       "vuz_short": "ИСИ",
       "vuz_full": "Автономная некоммерческая организация высшего образования \"Институт современного искусства\"",
@@ -4293,6 +4871,102 @@
           "unique_people": 180,
           "ident": "СНИЛС",
           "source_url": "https://www.istu.edu/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "istu.ru",
+      "vuz_short": "Izhevsk State Technical University",
+      "vuz_full": "Izhevsk State Technical University",
+      "year": "",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 6,
+      "unique_people": 6,
+      "unique_snils": 0,
+      "unique_fio": 6,
+      "source_url": "https://istu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.6 КБ",
+      "files": [
+        {
+          "name": "istu.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/istu.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 5688,
+          "size_str": "5.6 КБ",
+          "rows": 6,
+          "unique_people": 6,
+          "ident": "ФИО",
+          "source_url": "https://istu.ru/storage/documents/unir/Протокол заседания конкурсной комиссии (2).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "istu.ru",
+      "vuz_short": "Izhevsk State Technical University",
+      "vuz_full": "Izhevsk State Technical University",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "source_url": "https://istu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.2 КБ",
+      "files": [
+        {
+          "name": "istu.ru_2023_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/istu.ru_2023_competitive_list.xlsx",
+          "size_bytes": 5358,
+          "size_str": "5.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://istu.ru/storage/documents/unir/01-2023/Протокол.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "istu.ru",
+      "vuz_short": "Izhevsk State Technical University",
+      "vuz_full": "Izhevsk State Technical University",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 9,
+      "unique_people": 9,
+      "unique_snils": 0,
+      "unique_fio": 9,
+      "source_url": "https://istu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.8 КБ",
+      "files": [
+        {
+          "name": "istu.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/istu.ru_2026_competitive_list.xlsx",
+          "size_bytes": 5894,
+          "size_str": "5.8 КБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "ФИО",
+          "source_url": "https://istu.ru/storage/documents/unir/2026-09/28-09/Выписка из протокола-1.pdf",
           "is_dup": false
         }
       ]
@@ -4868,6 +5542,40 @@
       ]
     },
     {
+      "cid": "kazanriu.ru",
+      "vuz_short": "Российский исламский институт",
+      "vuz_full": "Частное учреждение высшего образования \"Российский исламский институт\"",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Республика Татарстан"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 11,
+      "unique_people": 11,
+      "unique_snils": 0,
+      "unique_fio": 11,
+      "source_url": "https://kazanriu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.8 КБ",
+      "files": [
+        {
+          "name": "kazanriu.ru_2022_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kazanriu.ru_2022_competitive_list.xlsx",
+          "size_bytes": 5970,
+          "size_str": "5.8 КБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://kazanriu.ru/wp-content/uploads/2022/10/spisok-pps-kafedra-sist.-teologii.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "kazgau.ru",
       "vuz_short": "Казанский государственный аграрный универс",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Казанский государственный аграрный университет\"",
@@ -5238,6 +5946,108 @@
           "unique_people": 70,
           "ident": "ФИО",
           "source_url": "https://www.kgau.ru/schoolboy/reiting_pro_agro_2026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "kgii.ru",
+      "vuz_short": "Сибирский государственный институт искусст",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Сибирский государственный институт искусств имени Дмитрия Хворостовского\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Красноярский край"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 133,
+      "unique_people": 133,
+      "unique_snils": 0,
+      "unique_fio": 133,
+      "source_url": "https://kgii.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "11.3 КБ",
+      "files": [
+        {
+          "name": "kgii.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kgii.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 11596,
+          "size_str": "11.3 КБ",
+          "rows": 133,
+          "unique_people": 133,
+          "ident": "ФИО",
+          "source_url": "https://kgii.ru/images/stories/docs/meropriyatiya/konkursy/Grany_dance/polozhenie__enisei__klavir.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "kgii.ru",
+      "vuz_short": "Сибирский государственный институт искусст",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Сибирский государственный институт искусств имени Дмитрия Хворостовского\"",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Красноярский край"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 31,
+      "unique_people": 31,
+      "unique_snils": 0,
+      "unique_fio": 31,
+      "source_url": "https://kgii.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.9 КБ",
+      "files": [
+        {
+          "name": "kgii.ru_2024_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kgii.ru_2024_competitive_list.xlsx",
+          "size_bytes": 7048,
+          "size_str": "6.9 КБ",
+          "rows": 31,
+          "unique_people": 31,
+          "ident": "ФИО",
+          "source_url": "https://kgii.ru/images/stories/docs/meropriyatiya/konkursy/2024/polozh_kritik.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "kgii.ru",
+      "vuz_short": "Сибирский государственный институт искусст",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Сибирский государственный институт искусств имени Дмитрия Хворостовского\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Красноярский край"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 190,
+      "unique_people": 190,
+      "unique_snils": 0,
+      "unique_fio": 190,
+      "source_url": "https://kgii.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "13.9 КБ",
+      "files": [
+        {
+          "name": "kgii.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kgii.ru_2026_competitive_list.xlsx",
+          "size_bytes": 14188,
+          "size_str": "13.9 КБ",
+          "rows": 190,
+          "unique_people": 190,
+          "ident": "ФИО",
+          "source_url": "https://kgii.ru/images/stories/docs/meropriyatiya/konkursy/2026/polozhenie_Sementovski_2026.pdf",
           "is_dup": false
         }
       ]
@@ -5736,6 +6546,142 @@
       "cid": "kursksu.ru",
       "vuz_short": "КурскГУ",
       "vuz_full": "Курский государственный университет",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Курск"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "source_url": "https://kursksu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.2 КБ",
+      "files": [
+        {
+          "name": "kursksu.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kursksu.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 5364,
+          "size_str": "5.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://cloud.kursksu.ru/kursksu.ru/pages/2019/September/11/7HN7sZNS.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "kursksu.ru",
+      "vuz_short": "КурскГУ",
+      "vuz_full": "Курский государственный университет",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "Курск"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "source_url": "https://kursksu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.2 КБ",
+      "files": [
+        {
+          "name": "kursksu.ru_2020_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kursksu.ru_2020_competitive_list.xlsx",
+          "size_bytes": 5360,
+          "size_str": "5.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://cloud.kursksu.ru/kursksu.ru/pages/2020/September/7/NiG4YTh2.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "kursksu.ru",
+      "vuz_short": "КурскГУ",
+      "vuz_full": "Курский государственный университет",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "Курск"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "source_url": "https://kursksu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.2 КБ",
+      "files": [
+        {
+          "name": "kursksu.ru_2021_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kursksu.ru_2021_competitive_list.xlsx",
+          "size_bytes": 5357,
+          "size_str": "5.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://cloud.kursksu.ru/kursksu.ru/pages/2021/August/31/2Ntt3n5d.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "kursksu.ru",
+      "vuz_short": "КурскГУ",
+      "vuz_full": "Курский государственный университет",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Курск"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "source_url": "https://kursksu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.2 КБ",
+      "files": [
+        {
+          "name": "kursksu.ru_2022_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kursksu.ru_2022_competitive_list.xlsx",
+          "size_bytes": 5357,
+          "size_str": "5.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://cloud.kursksu.ru/kursksu.ru/pages/2022/December/5/4DenK2Ai.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "kursksu.ru",
+      "vuz_short": "КурскГУ",
+      "vuz_full": "Курский государственный университет",
       "year": "2023",
       "slice": "partner",
       "regions": [
@@ -5762,6 +6708,40 @@
           "unique_people": 12,
           "ident": "СНИЛС",
           "source_url": "https://kursksu.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "kursksu.ru",
+      "vuz_short": "КурскГУ",
+      "vuz_full": "Курский государственный университет",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [
+        "Курск"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "source_url": "https://kursksu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.2 КБ",
+      "files": [
+        {
+          "name": "kursksu.ru_2023_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kursksu.ru_2023_competitive_list.xlsx",
+          "size_bytes": 5358,
+          "size_str": "5.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://cloud.kursksu.ru/kursksu.ru/pages/2023/January/31/nH3Hht78.docx",
           "is_dup": false
         }
       ]
@@ -8522,6 +9502,74 @@
           "unique_people": 21,
           "ident": "СНИЛС",
           "source_url": "http://www.mfua.ru",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mgafk.ru",
+      "vuz_short": "Московская государственная академия физиче",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Московская государственная академия физической культуры\"",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Московская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 2,
+      "unique_people": 2,
+      "unique_snils": 0,
+      "unique_fio": 2,
+      "source_url": "https://mgafk.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "mgafk.ru_2022_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mgafk.ru_2022_competitive_list.xlsx",
+          "size_bytes": 5432,
+          "size_str": "5.3 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://mgafk.ru/novie_postupleniya/download/spisokliteraturidekabr2022.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "mgafk.ru",
+      "vuz_short": "Московская государственная академия физиче",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Московская государственная академия физической культуры\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Московская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 30,
+      "unique_people": 30,
+      "unique_snils": 0,
+      "unique_fio": 30,
+      "source_url": "https://mgafk.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.7 КБ",
+      "files": [
+        {
+          "name": "mgafk.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/mgafk.ru_2026_competitive_list.xlsx",
+          "size_bytes": 6904,
+          "size_str": "6.7 КБ",
+          "rows": 30,
+          "unique_people": 30,
+          "ident": "ФИО",
+          "source_url": "https://mgafk.ru/konkurs-pps/download/spisokrabotnikovsokonchaniemkonkursav2026_2027.pdf",
           "is_dup": false
         }
       ]
@@ -13148,6 +14196,40 @@
       ]
     },
     {
+      "cid": "mtkspb.ru",
+      "vuz_short": "Санкт-Петербургский технический институт м",
+      "vuz_full": "Санкт-Петербургский технический институт медицинских",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "St Petersburg"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 41,
+      "unique_people": 41,
+      "unique_snils": 0,
+      "unique_fio": 41,
+      "source_url": "https://mtkspb.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.5 КБ",
+      "files": [
+        {
+          "name": "mtkspb.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/mtkspb.ru_2026_order.xlsx",
+          "size_bytes": 7719,
+          "size_str": "7.5 КБ",
+          "rows": 41,
+          "unique_people": 41,
+          "ident": "ФИО",
+          "source_url": "https://mtkspb.ru/public/abitur/prikazy-o-zachislenii/158-26-ст%20Зачисл..pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "muctr.ru",
       "vuz_short": "РХТУ",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Российский химико-технологический университет имени Д.И.Менделеева\"",
@@ -14118,6 +15200,38 @@
       ]
     },
     {
+      "cid": "omsk-osma.ru",
+      "vuz_short": "Omsk State Medicical Academy",
+      "vuz_full": "Omsk State Medicical Academy",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1597,
+      "unique_people": 1597,
+      "unique_snils": 0,
+      "unique_fio": 1597,
+      "source_url": "https://omsk-osma.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "78.7 КБ",
+      "files": [
+        {
+          "name": "omsk-osma.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/omsk-osma.ru_2026_competitive_list.xlsx",
+          "size_bytes": 80592,
+          "size_str": "78.7 КБ",
+          "rows": 1597,
+          "unique_people": 1597,
+          "ident": "ФИО",
+          "source_url": "https://omsk-osma.ru/files/10488/exams/spisok_110826_10.00.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "orgma.ru",
       "vuz_short": "ОрГМУ",
       "vuz_full": "Оренбургский государственный медицинский университет",
@@ -14339,6 +15453,40 @@
           "unique_people": 127,
           "ident": "ФИО",
           "source_url": "https://priem.pgups.ru/storage/orders/category/13/1787551691/_____________164-________24_08_2026________________________________________________________1787551691_oFcEPmSZ.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "polaruniversity.ru",
+      "vuz_short": "Заполярный государственный университет им.",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Заполярный государственный университет им. Н.М. Федоровского\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Красноярский край"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 23,
+      "unique_people": 23,
+      "unique_snils": 0,
+      "unique_fio": 23,
+      "source_url": "https://polaruniversity.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.4 КБ",
+      "files": [
+        {
+          "name": "polaruniversity.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/polaruniversity.ru_2026_order.xlsx",
+          "size_bytes": 6533,
+          "size_str": "6.4 КБ",
+          "rows": 23,
+          "unique_people": 23,
+          "ident": "ФИО",
+          "source_url": "https://polaruniversity.ru/vikon/abitur/files/viq/08-300(1).pdf",
           "is_dup": false
         }
       ]
@@ -14582,6 +15730,40 @@
       ]
     },
     {
+      "cid": "psysocwork.ru",
+      "vuz_short": "Санкт-Петербургское государственное автоно",
+      "vuz_full": "Санкт-Петербургское государственное автономное образовательное учреждение высшего образования \"Санкт-Петербургский государственный институт психологии и социальной работы\"",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "г.Санкт-Петербург"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 260,
+      "unique_people": 260,
+      "unique_snils": 260,
+      "unique_fio": 0,
+      "source_url": "https://psysocwork.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "14.2 КБ",
+      "files": [
+        {
+          "name": "psysocwork.ru_2022_order.xlsx",
+          "rel_path": "data/russia_xlsx/psysocwork.ru_2022_order.xlsx",
+          "size_bytes": 14534,
+          "size_str": "14.2 КБ",
+          "rows": 260,
+          "unique_people": 260,
+          "ident": "СНИЛС",
+          "source_url": "https://psysocwork.ru/wp-content/uploads/2022/08/Prikaz-393.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "raa.ru",
       "vuz_short": "РААН",
       "vuz_full": "Автономная некоммерческая организация высшего образования «Российский университет адвокатуры и нотариата имени Г.Б. Мирзоева»",
@@ -14792,6 +15974,40 @@
           "unique_people": 1,
           "ident": "ФИО",
           "source_url": "https://raa.ru/abitur/files/vih/135SPO(1).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rachmaninov.ru",
+      "vuz_short": "Тамбовское областное государственное бюдже",
+      "vuz_full": "Тамбовское областное государственное бюджетное образовательное учреждение высшего образования \"Тамбовский государственный музыкально-педагогический институт им. С.В.Рахманинова\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Тамбовская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 12,
+      "unique_people": 12,
+      "unique_snils": 0,
+      "unique_fio": 12,
+      "source_url": "https://rachmaninov.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.9 КБ",
+      "files": [
+        {
+          "name": "rachmaninov.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/rachmaninov.ru_2026_competitive_list.xlsx",
+          "size_bytes": 6086,
+          "size_str": "5.9 КБ",
+          "rows": 12,
+          "unique_people": 12,
+          "ident": "ФИО",
+          "source_url": "https://rachmaninov.ru/assets/uploads/konk/2026/itogi-xorovoj-konkurs-2026.pdf",
           "is_dup": false
         }
       ]
@@ -15437,6 +16653,142 @@
           "unique_people": 389,
           "ident": "СНИЛС",
           "source_url": "https://rhga.ru/upload/iblock/049/38n7ipx4r0ij45j8imk3xjkg0o2q5q2b.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rosi-edu.ru",
+      "vuz_short": "Региональный открытый социальный институт",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"Региональный открытый социальный институт\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Курская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 31,
+      "unique_people": 31,
+      "unique_snils": 0,
+      "unique_fio": 31,
+      "source_url": "https://rosi-edu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.7 КБ",
+      "files": [
+        {
+          "name": "rosi-edu.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/rosi-edu.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 6888,
+          "size_str": "6.7 КБ",
+          "rows": 31,
+          "unique_people": 31,
+          "ident": "ФИО",
+          "source_url": "https://rosi-edu.ru/pps_konkurs/03_spisok_2018.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rosi-edu.ru",
+      "vuz_short": "Региональный открытый социальный институт",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"Региональный открытый социальный институт\"",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "Курская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 39,
+      "unique_people": 39,
+      "unique_snils": 0,
+      "unique_fio": 39,
+      "source_url": "https://rosi-edu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.1 КБ",
+      "files": [
+        {
+          "name": "rosi-edu.ru_2020_order.xlsx",
+          "rel_path": "data/russia_xlsx/rosi-edu.ru_2020_order.xlsx",
+          "size_bytes": 7249,
+          "size_str": "7.1 КБ",
+          "rows": 39,
+          "unique_people": 39,
+          "ident": "ФИО",
+          "source_url": "http://rosi-edu.ru/abitur/files/200829_69_prikaz_od.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rosi-edu.ru",
+      "vuz_short": "Региональный открытый социальный институт",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"Региональный открытый социальный институт\"",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Курская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 19,
+      "unique_people": 19,
+      "unique_snils": 0,
+      "unique_fio": 19,
+      "source_url": "https://rosi-edu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.2 КБ",
+      "files": [
+        {
+          "name": "rosi-edu.ru_2022_order.xlsx",
+          "rel_path": "data/russia_xlsx/rosi-edu.ru_2022_order.xlsx",
+          "size_bytes": 6335,
+          "size_str": "6.2 КБ",
+          "rows": 19,
+          "unique_people": 19,
+          "ident": "ФИО",
+          "source_url": "http://rosi-edu.ru/abitur/files/Prikaz_54_o_zachislenii_byudghet_24.09.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rosi-edu.ru",
+      "vuz_short": "Региональный открытый социальный институт",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"Региональный открытый социальный институт\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Курская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 47,
+      "unique_people": 47,
+      "unique_snils": 0,
+      "unique_fio": 47,
+      "source_url": "https://rosi-edu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.5 КБ",
+      "files": [
+        {
+          "name": "rosi-edu.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/rosi-edu.ru_2026_order.xlsx",
+          "size_bytes": 7681,
+          "size_str": "7.5 КБ",
+          "rows": 47,
+          "unique_people": 47,
+          "ident": "ФИО",
+          "source_url": "https://rosi-edu.ru/abiturient/pk-2026/Приказ 63.pdf",
           "is_dup": false
         }
       ]
@@ -16443,6 +17795,40 @@
       ]
     },
     {
+      "cid": "sano.ru",
+      "vuz_short": "образовательная организация высшего образо",
+      "vuz_full": "Автономная некоммерческая образовательная организация высшего образования «Сибирский институт бизнеса и информационных технологий»",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Омская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 17,
+      "unique_people": 17,
+      "unique_snils": 0,
+      "unique_fio": 17,
+      "source_url": "https://sibit.sano.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.1 КБ",
+      "files": [
+        {
+          "name": "sibit.sano.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/sibit.sano.ru_2026_competitive_list.xlsx",
+          "size_bytes": 6232,
+          "size_str": "6.1 КБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "ФИО",
+          "source_url": "https://sibit.sano.ru/assets/files/docs4/26-02-2024/Список 2025-2026.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "sarcons.ru",
       "vuz_short": "Саратовская государственная консерватория",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Саратовская государственная консерватория имени Л.В. Собинова»",
@@ -16570,6 +17956,40 @@
           "unique_people": 5069,
           "ident": "СНИЛС",
           "source_url": "https://www.sevsu.ru/univers/abiturientu/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "sevsu.ru",
+      "vuz_short": "СевГУ",
+      "vuz_full": "Севастопольский государственный университет",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Севастополь"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 56,
+      "unique_people": 56,
+      "unique_snils": 0,
+      "unique_fio": 56,
+      "source_url": "https://www.sevsu.ru/univers/abiturientu/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.9 КБ",
+      "files": [
+        {
+          "name": "sevsu.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/sevsu.ru_2026_competitive_list.xlsx",
+          "size_bytes": 8104,
+          "size_str": "7.9 КБ",
+          "rows": 56,
+          "unique_people": 56,
+          "ident": "ФИО",
+          "source_url": "https://www.sevsu.ru/upload/iblock/0ae/ae3g2bm15ex0bbzg6zf9sojakm4zj1xu/СПИСОК%20ППС%20на%20сайт.docx",
           "is_dup": false
         }
       ]
@@ -16822,6 +18242,154 @@
           "unique_people": 104,
           "ident": "ФИО",
           "source_url": "https://sibsport.ru/images/FilesOther/PRESSLYGHBA/rating_vipusk_2026/rating_AFK_26.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "skgii.ru",
+      "vuz_short": "Северо-Кавказский государственный институт",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Северо-Кавказский государственный институт искусств\"",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "Кабардино-Балкарская Республика"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 15,
+      "unique_people": 15,
+      "unique_snils": 0,
+      "unique_fio": 15,
+      "source_url": "https://skgii.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.1 КБ",
+      "files": [
+        {
+          "name": "skgii.ru_2021_order.xlsx",
+          "rel_path": "data/russia_xlsx/skgii.ru_2021_order.xlsx",
+          "size_bytes": 6274,
+          "size_str": "6.1 КБ",
+          "rows": 15,
+          "unique_people": 15,
+          "ident": "ФИО",
+          "source_url": "https://skgii.ru/abitur/files/Prikaz_60-au_na_kontraktnye_mesta_po_zaochnoy_forme_obucheniya.PDF",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "skgii.ru",
+      "vuz_short": "Северо-Кавказский государственный институт",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Северо-Кавказский государственный институт искусств\"",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Кабардино-Балкарская Республика"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 39,
+      "unique_people": 39,
+      "unique_snils": 0,
+      "unique_fio": 39,
+      "source_url": "https://skgii.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.2 КБ",
+      "files": [
+        {
+          "name": "skgii.ru_2024_order.xlsx",
+          "rel_path": "data/russia_xlsx/skgii.ru_2024_order.xlsx",
+          "size_bytes": 7353,
+          "size_str": "7.2 КБ",
+          "rows": 39,
+          "unique_people": 39,
+          "ident": "ФИО",
+          "source_url": "https://skgii.ru/abitur/files/o.o_byudghet.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "skgii.ru",
+      "vuz_short": "Северо-Кавказский государственный институт",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Северо-Кавказский государственный институт искусств\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Кабардино-Балкарская Республика"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "records": 53,
+      "unique_people": 53,
+      "unique_snils": 46,
+      "unique_fio": 7,
+      "source_url": "https://skgii.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "12.5 КБ",
+      "files": [
+        {
+          "name": "skgii.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/skgii.ru_2025_competitive_list.xlsx",
+          "size_bytes": 7037,
+          "size_str": "6.9 КБ",
+          "rows": 46,
+          "unique_people": 46,
+          "ident": "СНИЛС",
+          "source_url": "https://skgii.ru/abitur/files/eio/SPISOK_Specialitet.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "skgii.ru_2025_order.xlsx",
+          "rel_path": "data/russia_xlsx/skgii.ru_2025_order.xlsx",
+          "size_bytes": 5728,
+          "size_str": "5.6 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://skgii.ru/abitur/files/eip/Prikaz_o_zachislenii_p.o._No91-U.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "sksi.ru",
+      "vuz_short": "Северо-Кавказский социальный институт",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Северо-Кавказский социальный институт\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Ставропольский край"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 15,
+      "unique_people": 15,
+      "unique_snils": 0,
+      "unique_fio": 15,
+      "source_url": "https://sksi.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.0 КБ",
+      "files": [
+        {
+          "name": "sksi.ru_unknown_order.xlsx",
+          "rel_path": "data/russia_xlsx/sksi.ru_unknown_order.xlsx",
+          "size_bytes": 6176,
+          "size_str": "6.0 КБ",
+          "rows": 15,
+          "unique_people": 15,
+          "ident": "ФИО",
+          "source_url": "https://docs.sksi.ru/documents/Abitur/SPO/prikaz_zfo.pdf",
           "is_dup": false
         }
       ]
@@ -17197,6 +18765,40 @@
           "unique_people": 9,
           "ident": "СНИЛС",
           "source_url": "https://abiturient.smolgu.ru/upload/iblock/653/6al1jayzs4yn8n3jpw9p30jy93pl6xi5/Приказ о зачислении от 28 сентября (специалитет, заочная форма, внебюджет).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "solgpi.ru",
+      "vuz_short": "Solikamsk State Pedagogical Institute",
+      "vuz_full": "Solikamsk State Pedagogical Institute",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "Solikamsk"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 14,
+      "unique_people": 14,
+      "unique_snils": 0,
+      "unique_fio": 14,
+      "source_url": "https://solgpi.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.9 КБ",
+      "files": [
+        {
+          "name": "solgpi.ru_2021_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/solgpi.ru_2021_competitive_list.xlsx",
+          "size_bytes": 6057,
+          "size_str": "5.9 КБ",
+          "rows": 14,
+          "unique_people": 14,
+          "ident": "ФИО",
+          "source_url": "https://solgpi.ru/pdf/rezultat_konkurs_09_12_2021.pdf",
           "is_dup": false
         }
       ]
@@ -17634,6 +19236,40 @@
       ]
     },
     {
+      "cid": "spbreaviz.ru",
+      "vuz_short": "REAVIZ Private University",
+      "vuz_full": "REAVIZ Private University",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "St Petersburg"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 23,
+      "unique_people": 23,
+      "unique_snils": 0,
+      "unique_fio": 23,
+      "source_url": "https://spbreaviz.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.4 КБ",
+      "files": [
+        {
+          "name": "spbreaviz.ru_2021_order.xlsx",
+          "rel_path": "data/russia_xlsx/spbreaviz.ru_2021_order.xlsx",
+          "size_bytes": 6570,
+          "size_str": "6.4 КБ",
+          "rows": 23,
+          "unique_people": 23,
+          "ident": "ФИО",
+          "source_url": "https://spbreaviz.ru/sveden/files/Prikaz_1.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "spcpu.ru",
       "vuz_short": "ПФА",
       "vuz_full": "Санкт-Петербургская химико-фармацевтическая академия",
@@ -17847,6 +19483,38 @@
           "unique_people": 111,
           "ident": "ФИО",
           "source_url": "https://spmi.ru/sites/default/files/imci_images/univer/document/2026/spisok-professorsko-prepodavatelskogo-sostava-u-kotorykh-srok-trudovogo-dogovora-istekaet-v-2026-2027-uchebnom-godu.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ssaa.ru",
+      "vuz_short": "Samara State Agricultural Academy",
+      "vuz_full": "Samara State Agricultural Academy",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 23,
+      "unique_people": 23,
+      "unique_snils": 0,
+      "unique_fio": 23,
+      "source_url": "https://ssaa.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.4 КБ",
+      "files": [
+        {
+          "name": "ssaa.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/ssaa.ru_2026_competitive_list.xlsx",
+          "size_bytes": 6505,
+          "size_str": "6.4 КБ",
+          "rows": 23,
+          "unique_people": 23,
+          "ident": "ФИО",
+          "source_url": "http://ssaa.ru/structur/ucheniy_sovet/spisok_2026-2027_164_OD.pdf",
           "is_dup": false
         }
       ]
@@ -18367,6 +20035,52 @@
       "cid": "tambov-rosnou.ru",
       "vuz_short": "РОСНОУ",
       "vuz_full": "Российский новый университет",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Тамбов"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 120,
+      "unique_people": 120,
+      "unique_snils": 120,
+      "unique_fio": 0,
+      "source_url": "https://tambov-rosnou.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "14.6 КБ",
+      "files": [
+        {
+          "name": "tambov-rosnou.ru_2022_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/tambov-rosnou.ru_2022_competitive_list.xlsx",
+          "size_bytes": 5706,
+          "size_str": "5.6 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "СНИЛС",
+          "source_url": "https://tambov-rosnou.ru/images/pdf/Doki/1.1.4sveden_zachisl_budget_2022.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "tambov-rosnou.ru_2022_order.xlsx",
+          "rel_path": "data/russia_xlsx/tambov-rosnou.ru_2022_order.xlsx",
+          "size_bytes": 9295,
+          "size_str": "9.1 КБ",
+          "rows": 110,
+          "unique_people": 110,
+          "ident": "СНИЛС",
+          "source_url": "https://tambov-rosnou.ru/images/pdf/Doki/1.1.3zveden_zachisl_27082022.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "tambov-rosnou.ru",
+      "vuz_short": "РОСНОУ",
+      "vuz_full": "Российский новый университет",
       "year": "2024",
       "slice": "partner",
       "regions": [
@@ -18529,6 +20243,154 @@
           "unique_people": 184,
           "ident": "ФИО",
           "source_url": "https://foto.tgpi.ru/priem/docs/prikaz/2021/prikaz_424_4kf_19_08_2021.pdf?2",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "theatrins-yar.ru",
+      "vuz_short": "Ярославский государственный театральный ин",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Ярославский государственный театральный институт имени Фирса Шишигина\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Ярославская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "source_url": "https://theatrins-yar.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "theatrins-yar.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/theatrins-yar.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 5382,
+          "size_str": "5.3 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://theatrins-yar.ru/abitur/files/yad/Poryadok_proxoghdeniya_tvorcheskogo_konkursa_teatrovedenie(1).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "theatrins-yar.ru",
+      "vuz_short": "Ярославский государственный театральный ин",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Ярославский государственный театральный институт имени Фирса Шишигина\"",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Ярославская область"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 275,
+      "unique_people": 218,
+      "unique_snils": 218,
+      "unique_fio": 0,
+      "source_url": "https://theatrins-yar.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "20.2 КБ",
+      "files": [
+        {
+          "name": "theatrins-yar.ru_2024_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/theatrins-yar.ru_2024_competitive_list.xlsx",
+          "size_bytes": 7447,
+          "size_str": "7.3 КБ",
+          "rows": 57,
+          "unique_people": 57,
+          "ident": "СНИЛС",
+          "source_url": "https://theatrins-yar.ru/upload/files/list58/01.08.2024._SAYT_RANZhIROVANNYiE_SPISKI_OChNOE.xlsx",
+          "is_dup": false
+        },
+        {
+          "name": "theatrins-yar.ru_2024_order.xlsx",
+          "rel_path": "data/russia_xlsx/theatrins-yar.ru_2024_order.xlsx",
+          "size_bytes": 13272,
+          "size_str": "13.0 КБ",
+          "rows": 218,
+          "unique_people": 218,
+          "ident": "СНИЛС",
+          "source_url": "https://theatrins-yar.ru/abitur/files/ail/Informaciya_o_zachislenii_PLATNO_DRAMA(2).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "theatrins-yar.ru",
+      "vuz_short": "Ярославский государственный театральный ин",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Ярославский государственный театральный институт имени Фирса Шишигина\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Ярославская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 37,
+      "unique_people": 37,
+      "unique_snils": 37,
+      "unique_fio": 0,
+      "source_url": "https://theatrins-yar.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.6 КБ",
+      "files": [
+        {
+          "name": "theatrins-yar.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/theatrins-yar.ru_2025_competitive_list.xlsx",
+          "size_bytes": 6730,
+          "size_str": "6.6 КБ",
+          "rows": 37,
+          "unique_people": 37,
+          "ident": "СНИЛС",
+          "source_url": "https://theatrins-yar.ru/upload/files/list58/na_sayt_RANZhIROVANNYiE_SPISKI_ZAOChNOE.xlsx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "theatrins-yar.ru",
+      "vuz_short": "Ярославский государственный театральный ин",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Ярославский государственный театральный институт имени Фирса Шишигина\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Ярославская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 10,
+      "unique_people": 10,
+      "unique_snils": 0,
+      "unique_fio": 10,
+      "source_url": "https://theatrins-yar.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.8 КБ",
+      "files": [
+        {
+          "name": "theatrins-yar.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/theatrins-yar.ru_2026_order.xlsx",
+          "size_bytes": 5952,
+          "size_str": "5.8 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://theatrins-yar.ru/upload/files/list124/Informaciya_o_zachislenii_PLATNO_KUKLY_3_.pdf",
           "is_dup": false
         }
       ]
@@ -19198,6 +21060,40 @@
       ]
     },
     {
+      "cid": "tvgmu.ru",
+      "vuz_short": "ТвГМУ",
+      "vuz_full": "Тверской государственный медицинский университет",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Тверь"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 51,
+      "unique_people": 51,
+      "unique_snils": 0,
+      "unique_fio": 51,
+      "source_url": "https://tvgmu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.6 КБ",
+      "files": [
+        {
+          "name": "tvgmu.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/tvgmu.ru_2026_competitive_list.xlsx",
+          "size_bytes": 7782,
+          "size_str": "7.6 КБ",
+          "rows": 51,
+          "unique_people": 51,
+          "ident": "ФИО",
+          "source_url": "https://tvgmu.ru/upload/d04/7bq5zca3xv1zstj2jcqshf7xtmthgdrh.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "tyumsmu.ru",
       "vuz_short": "ТюмГМУ",
       "vuz_full": "Тюменский государственный медицинский университет",
@@ -19261,6 +21157,40 @@
           "unique_people": 194,
           "ident": "СНИЛС",
           "source_url": "https://tyumsmu.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ufaart.ru",
+      "vuz_short": "Уфимский государственный институт искусств",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Уфимский государственный институт искусств имени Загира Исмагилова\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Республика Башкортостан"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 26,
+      "unique_people": 26,
+      "unique_snils": 26,
+      "unique_fio": 0,
+      "source_url": "https://ufaart.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.2 КБ",
+      "files": [
+        {
+          "name": "ufaart.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/ufaart.ru_2026_competitive_list.xlsx",
+          "size_bytes": 6327,
+          "size_str": "6.2 КБ",
+          "rows": 26,
+          "unique_people": 26,
+          "ident": "СНИЛС",
+          "source_url": "https://ufaart.ru/docs/priem/2026/spiski/asp-result.pdf",
           "is_dup": false
         }
       ]
@@ -19850,6 +21780,244 @@
       ]
     },
     {
+      "cid": "uyrgii.ru",
+      "vuz_short": "Южно-Уральский государственный институт ис",
+      "vuz_full": "Южно-Уральский государственный институт искусств им. П.И. Чайковского",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Chelyabinsk"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 35,
+      "unique_people": 35,
+      "unique_snils": 0,
+      "unique_fio": 35,
+      "source_url": "https://uyrgii.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.1 КБ",
+      "files": [
+        {
+          "name": "uyrgii.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/uyrgii.ru_2026_competitive_list.xlsx",
+          "size_bytes": 7221,
+          "size_str": "7.1 КБ",
+          "rows": 35,
+          "unique_people": 35,
+          "ident": "ФИО",
+          "source_url": "https://old.uyrgii.ru/sites/default/files/newsfiles/itogi_mezhdunarodnogo_festivalya-konkursa_gitarnogo_iskusstva_imeni_viktora_kozlova.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "vegu.ru",
+      "vuz_short": "Восточная экономико-юридическая гуманитарн",
+      "vuz_full": "Частное образовательное учреждение высшего образования «Восточная экономико-юридическая гуманитарная академия»",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "Республика Башкортостан"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 91,
+      "unique_people": 91,
+      "unique_snils": 0,
+      "unique_fio": 91,
+      "source_url": "https://vegu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "10.8 КБ",
+      "files": [
+        {
+          "name": "vegu.ru_2020_order.xlsx",
+          "rel_path": "data/russia_xlsx/vegu.ru_2020_order.xlsx",
+          "size_bytes": 11042,
+          "size_str": "10.8 КБ",
+          "rows": 91,
+          "unique_people": 91,
+          "ident": "ФИО",
+          "source_url": "https://vegu.ru/applicants/orders/files/Приказ 2664с от 29 сентября 2020 г о зачислении в состав обучающихся на места по договорам об оказании платных образовательных услуг.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "vegu.ru",
+      "vuz_short": "Восточная экономико-юридическая гуманитарн",
+      "vuz_full": "Частное образовательное учреждение высшего образования «Восточная экономико-юридическая гуманитарная академия»",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "Республика Башкортостан"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 277,
+      "unique_people": 277,
+      "unique_snils": 0,
+      "unique_fio": 277,
+      "source_url": "https://vegu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "21.5 КБ",
+      "files": [
+        {
+          "name": "vegu.ru_2021_order.xlsx",
+          "rel_path": "data/russia_xlsx/vegu.ru_2021_order.xlsx",
+          "size_bytes": 22027,
+          "size_str": "21.5 КБ",
+          "rows": 277,
+          "unique_people": 277,
+          "ident": "ФИО",
+          "source_url": "https://vegu.ru/applicants/orders/files/Приказ 1024-с от 30 марта 2021 г о зачислении в состав обучающихся на места по договорам об оказании платных образовательных услуг.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "vegu.ru",
+      "vuz_short": "Восточная экономико-юридическая гуманитарн",
+      "vuz_full": "Частное образовательное учреждение высшего образования «Восточная экономико-юридическая гуманитарная академия»",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Республика Башкортостан"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 42,
+      "unique_people": 42,
+      "unique_snils": 0,
+      "unique_fio": 42,
+      "source_url": "https://vegu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "8.0 КБ",
+      "files": [
+        {
+          "name": "vegu.ru_2022_order.xlsx",
+          "rel_path": "data/russia_xlsx/vegu.ru_2022_order.xlsx",
+          "size_bytes": 8211,
+          "size_str": "8.0 КБ",
+          "rows": 42,
+          "unique_people": 42,
+          "ident": "ФИО",
+          "source_url": "https://vegu.ru/applicants/orders/files/Приказ 188-с от 28 января 2022 года о зачислении в состав обучающихся на места по договорам об оказании платных образовательных услуг.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "vegu.ru",
+      "vuz_short": "Восточная экономико-юридическая гуманитарн",
+      "vuz_full": "Частное образовательное учреждение высшего образования «Восточная экономико-юридическая гуманитарная академия»",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Республика Башкортостан"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 233,
+      "unique_people": 233,
+      "unique_snils": 0,
+      "unique_fio": 233,
+      "source_url": "https://vegu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "17.3 КБ",
+      "files": [
+        {
+          "name": "vegu.ru_2024_order.xlsx",
+          "rel_path": "data/russia_xlsx/vegu.ru_2024_order.xlsx",
+          "size_bytes": 17737,
+          "size_str": "17.3 КБ",
+          "rows": 233,
+          "unique_people": 233,
+          "ident": "ФИО",
+          "source_url": "https://vegu.ru/upload/2024/New%20Folder/Приказ%202511с%20от%2029%20ноября%202024%20года%20о%20зачислении%20на%20платные%20места.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "vegu.ru",
+      "vuz_short": "Восточная экономико-юридическая гуманитарн",
+      "vuz_full": "Частное образовательное учреждение высшего образования «Восточная экономико-юридическая гуманитарная академия»",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Республика Башкортостан"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 2,
+      "unique_people": 2,
+      "unique_snils": 0,
+      "unique_fio": 2,
+      "source_url": "https://vegu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.4 КБ",
+      "files": [
+        {
+          "name": "vegu.ru_2025_order.xlsx",
+          "rel_path": "data/russia_xlsx/vegu.ru_2025_order.xlsx",
+          "size_bytes": 5562,
+          "size_str": "5.4 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://vegu.ru/anniversary/Приказ%201621-с%20от%2025%20июля%202022%20года%20о%20зачислении%20в%20состав%20обучающихся%20на%20места%20по%20договорам%20об%20оказании%20платных%20образовательных%20услуг.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "vegu.ru",
+      "vuz_short": "Восточная экономико-юридическая гуманитарн",
+      "vuz_full": "Частное образовательное учреждение высшего образования «Восточная экономико-юридическая гуманитарная академия»",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Республика Башкортостан"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 543,
+      "unique_people": 543,
+      "unique_snils": 0,
+      "unique_fio": 543,
+      "source_url": "https://vegu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "33.3 КБ",
+      "files": [
+        {
+          "name": "vegu.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/vegu.ru_2026_competitive_list.xlsx",
+          "size_bytes": 34139,
+          "size_str": "33.3 КБ",
+          "rows": 543,
+          "unique_people": 543,
+          "ident": "ФИО",
+          "source_url": "https://vegu.ru/enrollee/priem_18/progress_reception/range2018-2019.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "vgltu.ru",
       "vuz_short": "Воронежский государственный лесотехнически",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Воронежский государственный лесотехнический университет имени Г.Ф. Морозова»",
@@ -20027,6 +22195,108 @@
           "unique_people": 1,
           "ident": "ФИО",
           "source_url": "https://vgltu.ru/files/FILES_UMI/Sotrudnikam/KonZamNew/protokol_4_zasedaniya_konkursnoj_komissii_ot_31_08_2023g.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "viu-online.ru",
+      "vuz_short": "Владикавказский институт управления",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"Владикавказский институт управления\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Республика Северная Осетия-Алания"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 53,
+      "unique_people": 53,
+      "unique_snils": 0,
+      "unique_fio": 53,
+      "source_url": "https://viu-online.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.7 КБ",
+      "files": [
+        {
+          "name": "viu-online.ru_unknown_order.xlsx",
+          "rel_path": "data/russia_xlsx/viu-online.ru_unknown_order.xlsx",
+          "size_bytes": 7927,
+          "size_str": "7.7 КБ",
+          "rows": 53,
+          "unique_people": 53,
+          "ident": "ФИО",
+          "source_url": "https://viu-online.ru/abitur/files/zit/Prikaz_52-s(2).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "viu-online.ru",
+      "vuz_short": "Владикавказский институт управления",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"Владикавказский институт управления\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Республика Северная Осетия-Алания"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 167,
+      "unique_people": 167,
+      "unique_snils": 167,
+      "unique_fio": 0,
+      "source_url": "https://viu-online.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "11.0 КБ",
+      "files": [
+        {
+          "name": "viu-online.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/viu-online.ru_2025_competitive_list.xlsx",
+          "size_bytes": 11242,
+          "size_str": "11.0 КБ",
+          "rows": 167,
+          "unique_people": 167,
+          "ident": "СНИЛС",
+          "source_url": "https://viu-online.ru/abitur/files/aix/Spiski_postupayuschix_bak.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "viu-online.ru",
+      "vuz_short": "Владикавказский институт управления",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"Владикавказский институт управления\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Республика Северная Осетия-Алания"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 176,
+      "unique_people": 176,
+      "unique_snils": 0,
+      "unique_fio": 176,
+      "source_url": "https://viu-online.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "13.4 КБ",
+      "files": [
+        {
+          "name": "viu-online.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/viu-online.ru_2026_order.xlsx",
+          "size_bytes": 13676,
+          "size_str": "13.4 КБ",
+          "rows": 176,
+          "unique_people": 176,
+          "ident": "ФИО",
+          "source_url": "https://viu-online.ru/abitur/files/eic/Prikaz_No_65-s_ot_30.09.2026g._o_zachislenii_na_ochno-zaochnuyu_formu_obucheniya_po_programme_bakalavriata.pdf",
           "is_dup": false
         }
       ]
@@ -20427,6 +22697,40 @@
           "unique_people": 1471,
           "ident": "СНИЛС",
           "source_url": "https://www.vsu.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "xn--80acgfbsl1azdqr.xn--p1ai",
+      "vuz_short": "Муниципальное бюджетное образовательное уч",
+      "vuz_full": "Муниципальное бюджетное образовательное учреждение высшего образования \"Екатеринбургская академия современного искусства\" (институт)",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Свердловская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 5,
+      "unique_people": 5,
+      "unique_snils": 5,
+      "unique_fio": 0,
+      "source_url": "https://xn--80ajk9a.xn--80acgfbsl1azdqr.xn--p1ai/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.5 КБ",
+      "files": [
+        {
+          "name": "xn--80ajk9a.xn--80acgfbsl1azdqr.xn--p1ai_2022_order.xlsx",
+          "rel_path": "data/russia_xlsx/xn--80ajk9a.xn--80acgfbsl1azdqr.xn--p1ai_2022_order.xlsx",
+          "size_bytes": 5667,
+          "size_str": "5.5 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "СНИЛС",
+          "source_url": "https://xn--80ajk9a.xn--80acgfbsl1azdqr.xn--p1ai/files/Поступление/Приемная_кампания/2022/Приказы_о_зачислении/2022.07.30_Сведения_о_зачислении_ЗАОЧНОЕ_Особое_право.pdf",
           "is_dup": false
         }
       ]
