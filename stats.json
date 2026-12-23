@@ -1,24 +1,24 @@
 {
-  "generated_at": "23.12.2026 20:01",
+  "generated_at": "23.12.2026 20:28",
   "totals": {
-    "files_unique": 1275,
+    "files_unique": 1276,
     "universities": 255,
     "regions": 104,
-    "records": 358089,
+    "records": 359152,
     "fio_occ": 51475,
     "fio_init_occ": 7,
-    "snils_occ": 306594,
-    "unique_snils": 204736,
+    "snils_occ": 307657,
+    "unique_snils": 204764,
     "unique_fio_full": 45126,
     "unique_fio_init": 7,
     "unique_fio_total": 45133,
-    "unique_people": 249869,
-    "cross_uni_snils": 7294,
+    "unique_people": 249897,
+    "cross_uni_snils": 7296,
     "cross_uni_fio": 269,
-    "cross_uni_people": 7563,
+    "cross_uni_people": 7565,
     "ocr_pages": 520,
     "ocr_pending_files": 0,
-    "files_total": 1277,
+    "files_total": 1278,
     "byte_dup_extra": 2
   },
   "slices": {
@@ -42,21 +42,21 @@
       "ocr_pending_files": 0
     },
     "partner": {
-      "files_unique": 282,
+      "files_unique": 283,
       "universities": 120,
       "regions": 41,
-      "records": 242695,
+      "records": 243758,
       "fio_occ": 1725,
       "fio_init_occ": 0,
-      "snils_occ": 240970,
-      "unique_snils": 170831,
+      "snils_occ": 242033,
+      "unique_snils": 170859,
       "unique_fio_full": 1656,
       "unique_fio_init": 0,
       "unique_fio_total": 1656,
-      "unique_people": 172487,
-      "cross_uni_snils": 4720,
+      "unique_people": 172515,
+      "cross_uni_snils": 4722,
       "cross_uni_fio": 68,
-      "cross_uni_people": 4788,
+      "cross_uni_people": 4790,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
@@ -123,10 +123,10 @@
     "overlap_diff_uni": 933
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 264672,
+    "same_uni_year_unique_sum": 264702,
     "same_uni_year_groups": 78,
-    "same_uni_year_overlap_people": 56592,
-    "within_partner": 26407,
+    "same_uni_year_overlap_people": 56752,
+    "within_partner": 26567,
     "within_moscow": 5263,
     "cross_slice": 24804,
     "subset_files_count": 353,
@@ -140,7 +140,7 @@
       },
       {
         "pair": "herzen.spb.ru <-> spbgik.ru",
-        "count": 854
+        "count": 856
       },
       {
         "pair": "chesu.ru <-> kubsu.ru",
@@ -20791,13 +20791,13 @@
         "Список поступающих"
       ],
       "ident": "СНИЛС",
-      "records": 6737,
-      "unique_people": 3243,
-      "unique_snils": 3243,
+      "records": 7800,
+      "unique_people": 3273,
+      "unique_snils": 3273,
       "unique_fio": 0,
       "source_url": "https://www.spbgik.ru/",
       "folder_path": "data/partner_xlsx",
-      "size_str": "221.6 КБ",
+      "size_str": "250.0 КБ",
       "files": [
         {
           "name": "СПбГИК_2024_объединённый.xlsx",
@@ -20808,6 +20808,17 @@
           "unique_people": 1245,
           "ident": "СНИЛС",
           "source_url": "https://spbgik.ru/",
+          "is_dup": false
+        },
+        {
+          "name": "СПбГИК_СПб_2024_wayback_все.xlsx",
+          "rel_path": "data/partner_xlsx/СПбГИК_СПб_2024_wayback_все.xlsx",
+          "size_bytes": 29123,
+          "size_str": "28.4 КБ",
+          "rows": 1063,
+          "unique_people": 1063,
+          "ident": "СНИЛС",
+          "source_url": "https://www.spbgik.ru/",
           "is_dup": false
         },
         {
