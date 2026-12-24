@@ -1,5 +1,5 @@
 {
-  "generated_at": "24.12.2026 20:10",
+  "generated_at": "24.12.2026 20:14",
   "totals": {
     "files_unique": 824,
     "universities": 321,
@@ -40945,7 +40945,7 @@
         {
           "name": "РостГМУ_Ростов_2022_все.xlsx",
           "rel_path": "data/partner_xlsx/РостГМУ_Ростов_2022_все.xlsx",
-          "size_bytes": 472990,
+          "size_bytes": 472991,
           "size_str": "461.9 КБ",
           "rows": 16498,
           "unique_people": 4217,
@@ -40994,7 +40994,7 @@
         {
           "name": "РостГМУ_2024_объединённый.xlsx",
           "rel_path": "data/partner_xlsx/РостГМУ_2024_объединённый.xlsx",
-          "size_bytes": 43596,
+          "size_bytes": 43595,
           "size_str": "42.6 КБ",
           "rows": 613,
           "unique_people": 613,
