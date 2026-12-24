@@ -1,5 +1,5 @@
 {
-  "generated_at": "24.12.2026 21:08",
+  "generated_at": "24.12.2026 21:17",
   "totals": {
     "files_unique": 824,
     "universities": 321,
@@ -34,8 +34,8 @@
     "byte_dup_extra": 0
   },
   "telegram": {
-    "unique_tg_accounts": 1427,
-    "unique_tg_accounts_all": 1427,
+    "unique_tg_accounts": 1299,
+    "unique_tg_accounts_all": 1299,
     "people_with_tg": 1300,
     "coverage_total_pct": 0.41,
     "snils_with_tg": 1300,
@@ -54,7 +54,7 @@
     "files_with_tg_count": 3,
     "tg_match_files_count": 0,
     "conflict_tg_multi_people": 1,
-    "conflict_person_multi_tg": 128,
+    "conflict_person_multi_tg": 0,
     "conflict_snils_multi_fio": 0,
     "unmatched_tg_people": 0
   },
@@ -5968,13 +5968,13 @@
     ],
     "zero_row_files": [],
     "tg_audit": {
-      "unique_tg_accounts": 1427,
-      "unique_tg_accounts_all": 1427,
+      "unique_tg_accounts": 1299,
+      "unique_tg_accounts_all": 1299,
       "files_with_tg_count": 3,
       "tg_match_files_count": 0,
       "unmatched_tg_people": 0,
       "conflict_tg_multi_people": 1,
-      "conflict_person_multi_tg": 128,
+      "conflict_person_multi_tg": 0,
       "conflict_snils_multi_fio": 0,
       "snils_fio_cross_matched": 32
     }
@@ -6329,8 +6329,8 @@
       "records": 35528,
       "cross_uni_people": 272,
       "files_count": 22,
-      "size_bytes": 1347347,
-      "size_str": "1.28 МБ",
+      "size_bytes": 1354470,
+      "size_str": "1.29 МБ",
       "source_url": "https://www.rsuh.ru"
     },
     {
@@ -41806,13 +41806,13 @@
       "cross_uni_people": 131,
       "source_url": "https://www.rsuh.ru",
       "folder_path": "data/partner_xlsx",
-      "size_str": "367.8 КБ",
+      "size_str": "374.8 КБ",
       "files": [
         {
           "name": "РГГУ_Москва_2024_архив.xlsx",
           "rel_path": "data/partner_xlsx/РГГУ_Москва_2024_архив.xlsx",
-          "size_bytes": 191666,
-          "size_str": "187.2 КБ",
+          "size_bytes": 198789,
+          "size_str": "194.1 КБ",
           "rows": 4103,
           "unique_people": 4103,
           "ident": "СНИЛС",
