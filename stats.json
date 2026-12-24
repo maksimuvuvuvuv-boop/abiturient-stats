@@ -1,57 +1,57 @@
 {
-  "generated_at": "24.12.2026 13:21",
+  "generated_at": "24.12.2026 13:58",
   "totals": {
-    "files_unique": 649,
-    "universities": 231,
-    "regions": 62,
-    "records": 432394,
-    "rows_ge240": 169414,
-    "fio_occ": 47786,
+    "files_unique": 663,
+    "universities": 239,
+    "regions": 64,
+    "records": 435210,
+    "rows_ge240": 169695,
+    "fio_occ": 49714,
     "fio_init_occ": 10,
-    "snils_occ": 384599,
-    "unique_snils": 242692,
-    "unique_fio_full": 46682,
+    "snils_occ": 385487,
+    "unique_snils": 243577,
+    "unique_fio_full": 48559,
     "unique_fio_init": 10,
-    "unique_fio_total": 46692,
-    "unique_people": 289384,
-    "unique_snils_ge240": 103072,
-    "unique_fio_ge240": 6318,
-    "unique_people_ge240": 109390,
-    "unique_snils_noscore": 22956,
-    "unique_fio_noscore": 27864,
-    "unique_people_noscore": 50820,
-    "cross_uni_snils": 7335,
-    "cross_uni_fio": 272,
-    "cross_uni_people": 7607,
+    "unique_fio_total": 48569,
+    "unique_people": 292146,
+    "unique_snils_ge240": 103210,
+    "unique_fio_ge240": 6460,
+    "unique_people_ge240": 109670,
+    "unique_snils_noscore": 23414,
+    "unique_fio_noscore": 29242,
+    "unique_people_noscore": 52656,
+    "cross_uni_snils": 7338,
+    "cross_uni_fio": 292,
+    "cross_uni_people": 7630,
     "ocr_pages": 0,
     "ocr_pending_files": 0,
-    "files_total": 649,
+    "files_total": 663,
     "byte_dup_extra": 0
   },
   "slices": {
     "russia": {
-      "files_unique": 282,
-      "universities": 143,
-      "regions": 53,
-      "records": 76513,
-      "rows_ge240": 7361,
-      "fio_occ": 34363,
+      "files_unique": 296,
+      "universities": 151,
+      "regions": 55,
+      "records": 79329,
+      "rows_ge240": 7642,
+      "fio_occ": 36291,
       "fio_init_occ": 3,
-      "snils_occ": 42148,
-      "unique_snils": 41232,
-      "unique_fio_full": 33485,
+      "snils_occ": 43036,
+      "unique_snils": 42120,
+      "unique_fio_full": 35368,
       "unique_fio_init": 3,
-      "unique_fio_total": 33488,
-      "unique_people": 74720,
-      "unique_snils_ge240": 5425,
-      "unique_fio_ge240": 1787,
-      "unique_people_ge240": 7212,
-      "unique_snils_noscore": 16525,
-      "unique_fio_noscore": 23759,
-      "unique_people_noscore": 40284,
+      "unique_fio_total": 35371,
+      "unique_people": 77491,
+      "unique_snils_ge240": 5564,
+      "unique_fio_ge240": 1929,
+      "unique_people_ge240": 7493,
+      "unique_snils_noscore": 16983,
+      "unique_fio_noscore": 25142,
+      "unique_people_noscore": 42125,
       "cross_uni_snils": 75,
-      "cross_uni_fio": 101,
-      "cross_uni_people": 176,
+      "cross_uni_fio": 115,
+      "cross_uni_people": 190,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
@@ -167,7 +167,7 @@
     "overlap_diff_uni": 173
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 304940,
+    "same_uni_year_unique_sum": 307756,
     "same_uni_year_groups": 86,
     "same_uni_year_overlap_people": 67586,
     "within_partner": 40654,
@@ -197,6 +197,25 @@
       "files": 1
     },
     {
+      "year": "2019",
+      "unique_people": 50,
+      "unique_snils": 0,
+      "unique_fio": 50,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 50,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 50,
+      "records": 50,
+      "universities": 1,
+      "regions": 0,
+      "cross_uni_people": 2,
+      "cross_uni_snils": 0,
+      "cross_uni_fio": 2,
+      "files": 1
+    },
+    {
       "year": "2020",
       "unique_people": 9838,
       "unique_snils": 12,
@@ -210,9 +229,9 @@
       "records": 9925,
       "universities": 22,
       "regions": 12,
-      "cross_uni_people": 149,
+      "cross_uni_people": 155,
       "cross_uni_snils": 0,
-      "cross_uni_fio": 149,
+      "cross_uni_fio": 155,
       "files": 23
     },
     {
@@ -229,9 +248,9 @@
       "records": 29,
       "universities": 1,
       "regions": 1,
-      "cross_uni_people": 0,
+      "cross_uni_people": 1,
       "cross_uni_snils": 0,
-      "cross_uni_fio": 0,
+      "cross_uni_fio": 1,
       "files": 1
     },
     {
@@ -255,22 +274,22 @@
     },
     {
       "year": "2021",
-      "unique_people": 12427,
+      "unique_people": 12486,
       "unique_snils": 2858,
-      "unique_fio": 9569,
+      "unique_fio": 9628,
       "unique_people_ge240": 3035,
       "unique_snils_ge240": 1649,
       "unique_fio_ge240": 1386,
-      "unique_people_noscore": 4880,
+      "unique_people_noscore": 4939,
       "unique_snils_noscore": 0,
-      "unique_fio_noscore": 4880,
-      "records": 12759,
-      "universities": 32,
+      "unique_fio_noscore": 4939,
+      "records": 12818,
+      "universities": 33,
       "regions": 18,
-      "cross_uni_people": 423,
+      "cross_uni_people": 429,
       "cross_uni_snils": 326,
-      "cross_uni_fio": 97,
-      "files": 33
+      "cross_uni_fio": 103,
+      "files": 34
     },
     {
       "year": "2021_2022",
@@ -407,22 +426,22 @@
     },
     {
       "year": "2025",
-      "unique_people": 11775,
+      "unique_people": 11877,
       "unique_snils": 9880,
-      "unique_fio": 1895,
+      "unique_fio": 1997,
       "unique_people_ge240": 1895,
       "unique_snils_ge240": 1629,
       "unique_fio_ge240": 266,
-      "unique_people_noscore": 2214,
+      "unique_people_noscore": 2316,
       "unique_snils_noscore": 1283,
-      "unique_fio_noscore": 931,
-      "records": 14241,
-      "universities": 42,
+      "unique_fio_noscore": 1033,
+      "records": 14343,
+      "universities": 44,
       "regions": 24,
-      "cross_uni_people": 109,
-      "cross_uni_snils": 86,
-      "cross_uni_fio": 23,
-      "files": 45
+      "cross_uni_people": 116,
+      "cross_uni_snils": 89,
+      "cross_uni_fio": 27,
+      "files": 47
     },
     {
       "year": "2025_2026",
@@ -445,41 +464,41 @@
     },
     {
       "year": "2026",
-      "unique_people": 25224,
-      "unique_snils": 11847,
-      "unique_fio": 13377,
-      "unique_people_ge240": 3525,
-      "unique_snils_ge240": 2796,
-      "unique_fio_ge240": 729,
-      "unique_people_noscore": 15610,
-      "unique_snils_noscore": 4402,
-      "unique_fio_noscore": 11208,
-      "records": 25438,
-      "universities": 75,
-      "regions": 37,
-      "cross_uni_people": 177,
-      "cross_uni_snils": 100,
-      "cross_uni_fio": 77,
-      "files": 81
+      "unique_people": 27517,
+      "unique_snils": 12735,
+      "unique_fio": 14782,
+      "unique_people_ge240": 3806,
+      "unique_snils_ge240": 2935,
+      "unique_fio_ge240": 871,
+      "unique_people_noscore": 16973,
+      "unique_snils_noscore": 4860,
+      "unique_fio_noscore": 12113,
+      "records": 27732,
+      "universities": 81,
+      "regions": 38,
+      "cross_uni_people": 196,
+      "cross_uni_snils": 103,
+      "cross_uni_fio": 93,
+      "files": 87
     },
     {
       "year": "unknown",
-      "unique_people": 10476,
+      "unique_people": 10787,
       "unique_snils": 4278,
-      "unique_fio": 6198,
+      "unique_fio": 6509,
       "unique_people_ge240": 1464,
       "unique_snils_ge240": 1137,
       "unique_fio_ge240": 327,
-      "unique_people_noscore": 7269,
+      "unique_people_noscore": 7580,
       "unique_snils_noscore": 1898,
-      "unique_fio_noscore": 5371,
-      "records": 10478,
-      "universities": 55,
-      "regions": 31,
-      "cross_uni_people": 474,
+      "unique_fio_noscore": 5682,
+      "records": 10789,
+      "universities": 58,
+      "regions": 33,
+      "cross_uni_people": 478,
       "cross_uni_snils": 425,
-      "cross_uni_fio": 49,
-      "files": 58
+      "cross_uni_fio": 53,
+      "files": 62
     },
     {
       "year": "unknown_year",
@@ -504,39 +523,39 @@
   "by_region": [
     {
       "region": "г. Москва",
-      "unique_people": 90532,
-      "unique_snils": 75848,
-      "unique_fio": 14684,
+      "unique_people": 91044,
+      "unique_snils": 75864,
+      "unique_fio": 15180,
       "unique_people_ge240": 39791,
       "unique_snils_ge240": 36762,
       "unique_fio_ge240": 3029,
-      "unique_people_noscore": 9211,
-      "unique_snils_noscore": 2471,
-      "unique_fio_noscore": 6740,
-      "records": 164256,
-      "universities": 59,
-      "cross_uni_people": 3376,
+      "unique_people_noscore": 9723,
+      "unique_snils_noscore": 2487,
+      "unique_fio_noscore": 7236,
+      "records": 164769,
+      "universities": 60,
+      "cross_uni_people": 3385,
       "cross_uni_snils": 3253,
-      "cross_uni_fio": 123,
-      "files": 208
+      "cross_uni_fio": 132,
+      "files": 209
     },
     {
       "region": "г. Санкт-Петербург",
-      "unique_people": 53493,
+      "unique_people": 53643,
       "unique_snils": 50650,
-      "unique_fio": 2843,
+      "unique_fio": 2993,
       "unique_people_ge240": 31403,
       "unique_snils_ge240": 30931,
       "unique_fio_ge240": 472,
-      "unique_people_noscore": 3907,
+      "unique_people_noscore": 4057,
       "unique_snils_noscore": 2933,
-      "unique_fio_noscore": 974,
-      "records": 82175,
-      "universities": 21,
-      "cross_uni_people": 3005,
+      "unique_fio_noscore": 1124,
+      "records": 82325,
+      "universities": 22,
+      "cross_uni_people": 3009,
       "cross_uni_snils": 2964,
-      "cross_uni_fio": 41,
-      "files": 71
+      "cross_uni_fio": 45,
+      "files": 73
     },
     {
       "region": "Воронежская область",
@@ -587,9 +606,9 @@
       "unique_fio_noscore": 1069,
       "records": 15183,
       "universities": 7,
-      "cross_uni_people": 155,
+      "cross_uni_people": 156,
       "cross_uni_snils": 89,
-      "cross_uni_fio": 66,
+      "cross_uni_fio": 67,
       "files": 22
     },
     {
@@ -623,9 +642,9 @@
       "unique_fio_noscore": 65,
       "records": 8057,
       "universities": 5,
-      "cross_uni_people": 262,
+      "cross_uni_people": 263,
       "cross_uni_snils": 239,
-      "cross_uni_fio": 23,
+      "cross_uni_fio": 24,
       "files": 17
     },
     {
@@ -641,9 +660,9 @@
       "unique_fio_noscore": 2158,
       "records": 20308,
       "universities": 3,
-      "cross_uni_people": 210,
+      "cross_uni_people": 211,
       "cross_uni_snils": 184,
-      "cross_uni_fio": 26,
+      "cross_uni_fio": 27,
       "files": 6
     },
     {
@@ -659,9 +678,9 @@
       "unique_fio_noscore": 486,
       "records": 5463,
       "universities": 4,
-      "cross_uni_people": 128,
+      "cross_uni_people": 129,
       "cross_uni_snils": 43,
-      "cross_uni_fio": 85,
+      "cross_uni_fio": 86,
       "files": 11
     },
     {
@@ -695,28 +714,28 @@
       "unique_fio_noscore": 847,
       "records": 5544,
       "universities": 9,
-      "cross_uni_people": 120,
+      "cross_uni_people": 121,
       "cross_uni_snils": 113,
-      "cross_uni_fio": 7,
+      "cross_uni_fio": 8,
       "files": 18
     },
     {
       "region": "Ярославская область",
-      "unique_people": 4649,
+      "unique_people": 4739,
       "unique_snils": 4620,
-      "unique_fio": 29,
+      "unique_fio": 119,
       "unique_people_ge240": 1413,
       "unique_snils_ge240": 1401,
       "unique_fio_ge240": 12,
-      "unique_people_noscore": 540,
+      "unique_people_noscore": 630,
       "unique_snils_noscore": 523,
-      "unique_fio_noscore": 17,
-      "records": 4794,
-      "universities": 4,
-      "cross_uni_people": 129,
+      "unique_fio_noscore": 107,
+      "records": 4884,
+      "universities": 5,
+      "cross_uni_people": 130,
       "cross_uni_snils": 126,
-      "cross_uni_fio": 3,
-      "files": 13
+      "cross_uni_fio": 4,
+      "files": 14
     },
     {
       "region": "Смоленская область",
@@ -731,9 +750,9 @@
       "unique_fio_noscore": 1010,
       "records": 8790,
       "universities": 2,
-      "cross_uni_people": 65,
+      "cross_uni_people": 66,
       "cross_uni_snils": 50,
-      "cross_uni_fio": 15,
+      "cross_uni_fio": 16,
       "files": 16
     },
     {
@@ -749,8 +768,8 @@
       "unique_fio_noscore": 25,
       "records": 6164,
       "universities": 4,
-      "cross_uni_people": 1114,
-      "cross_uni_snils": 1110,
+      "cross_uni_people": 1117,
+      "cross_uni_snils": 1113,
       "cross_uni_fio": 4,
       "files": 8
     },
@@ -827,6 +846,24 @@
       "files": 5
     },
     {
+      "region": "Не указан",
+      "unique_people": 1989,
+      "unique_snils": 0,
+      "unique_fio": 1989,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1989,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1989,
+      "records": 2021,
+      "universities": 4,
+      "cross_uni_people": 20,
+      "cross_uni_snils": 0,
+      "cross_uni_fio": 20,
+      "files": 10
+    },
+    {
       "region": "Республика Адыгея",
       "unique_people": 1951,
       "unique_snils": 1951,
@@ -879,24 +916,6 @@
       "cross_uni_snils": 866,
       "cross_uni_fio": 4,
       "files": 8
-    },
-    {
-      "region": "Не указан",
-      "unique_people": 1646,
-      "unique_snils": 0,
-      "unique_fio": 1646,
-      "unique_people_ge240": 0,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 1646,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 1646,
-      "records": 1646,
-      "universities": 3,
-      "cross_uni_people": 13,
-      "cross_uni_snils": 0,
-      "cross_uni_fio": 13,
-      "files": 5
     },
     {
       "region": "Томская область",
@@ -953,6 +972,24 @@
       "files": 8
     },
     {
+      "region": "Республика Дагестан",
+      "unique_people": 1064,
+      "unique_snils": 962,
+      "unique_fio": 102,
+      "unique_people_ge240": 140,
+      "unique_snils_ge240": 140,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 544,
+      "unique_snils_noscore": 442,
+      "unique_fio_noscore": 102,
+      "records": 1064,
+      "universities": 3,
+      "cross_uni_people": 3,
+      "cross_uni_snils": 3,
+      "cross_uni_fio": 0,
+      "files": 6
+    },
+    {
       "region": "Архангельская область",
       "unique_people": 1047,
       "unique_snils": 900,
@@ -971,6 +1008,24 @@
       "files": 3
     },
     {
+      "region": "Иркутская область",
+      "unique_people": 1034,
+      "unique_snils": 468,
+      "unique_fio": 566,
+      "unique_people_ge240": 439,
+      "unique_snils_ge240": 297,
+      "unique_fio_ge240": 142,
+      "unique_people_noscore": 66,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 66,
+      "records": 1035,
+      "universities": 3,
+      "cross_uni_people": 12,
+      "cross_uni_snils": 4,
+      "cross_uni_fio": 8,
+      "files": 5
+    },
+    {
       "region": "Тверская область",
       "unique_people": 963,
       "unique_snils": 912,
@@ -983,9 +1038,9 @@
       "unique_fio_noscore": 51,
       "records": 1425,
       "universities": 2,
-      "cross_uni_people": 28,
+      "cross_uni_people": 29,
       "cross_uni_snils": 27,
-      "cross_uni_fio": 1,
+      "cross_uni_fio": 2,
       "files": 8
     },
     {
@@ -1073,9 +1128,9 @@
       "unique_fio_noscore": 71,
       "records": 693,
       "universities": 2,
-      "cross_uni_people": 5,
+      "cross_uni_people": 6,
       "cross_uni_snils": 0,
-      "cross_uni_fio": 5,
+      "cross_uni_fio": 6,
       "files": 4
     },
     {
@@ -1151,24 +1206,6 @@
       "files": 5
     },
     {
-      "region": "Иркутская область",
-      "unique_people": 521,
-      "unique_snils": 468,
-      "unique_fio": 53,
-      "unique_people_ge240": 297,
-      "unique_snils_ge240": 297,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 53,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 53,
-      "records": 522,
-      "universities": 2,
-      "cross_uni_people": 5,
-      "cross_uni_snils": 4,
-      "cross_uni_fio": 1,
-      "files": 4
-    },
-    {
       "region": "Московская область",
       "unique_people": 482,
       "unique_snils": 433,
@@ -1217,9 +1254,9 @@
       "unique_fio_noscore": 401,
       "records": 401,
       "universities": 1,
-      "cross_uni_people": 12,
+      "cross_uni_people": 13,
       "cross_uni_snils": 0,
-      "cross_uni_fio": 12,
+      "cross_uni_fio": 13,
       "files": 1
     },
     {
@@ -1253,9 +1290,9 @@
       "unique_fio_noscore": 114,
       "records": 376,
       "universities": 3,
-      "cross_uni_people": 5,
+      "cross_uni_people": 6,
       "cross_uni_snils": 4,
-      "cross_uni_fio": 1,
+      "cross_uni_fio": 2,
       "files": 8
     },
     {
@@ -1295,6 +1332,24 @@
       "files": 3
     },
     {
+      "region": "Республика Крым",
+      "unique_people": 299,
+      "unique_snils": 0,
+      "unique_fio": 299,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 299,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 299,
+      "records": 299,
+      "universities": 1,
+      "cross_uni_people": 0,
+      "cross_uni_snils": 0,
+      "cross_uni_fio": 0,
+      "files": 2
+    },
+    {
       "region": "Рязанская область",
       "unique_people": 256,
       "unique_snils": 165,
@@ -1329,24 +1384,6 @@
       "cross_uni_snils": 0,
       "cross_uni_fio": 1,
       "files": 2
-    },
-    {
-      "region": "Республика Дагестан",
-      "unique_people": 192,
-      "unique_snils": 90,
-      "unique_fio": 102,
-      "unique_people_ge240": 1,
-      "unique_snils_ge240": 1,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 102,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 102,
-      "records": 192,
-      "universities": 2,
-      "cross_uni_people": 0,
-      "cross_uni_snils": 0,
-      "cross_uni_fio": 0,
-      "files": 5
     },
     {
       "region": "Волгоградская область",
@@ -1619,6 +1656,24 @@
       "files": 1
     },
     {
+      "region": "Ленинградская область",
+      "unique_people": 4,
+      "unique_snils": 0,
+      "unique_fio": 4,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 4,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 4,
+      "records": 4,
+      "universities": 1,
+      "cross_uni_people": 0,
+      "cross_uni_snils": 0,
+      "cross_uni_fio": 0,
+      "files": 1
+    },
+    {
       "region": "Кемеровская область",
       "unique_people": 4,
       "unique_snils": 0,
@@ -1639,54 +1694,54 @@
   ],
   "by_doc_type": {
     "приказ": {
-      "files_unique": 203,
-      "universities": 97,
-      "regions": 33,
-      "records": 95640,
-      "rows_ge240": 24466,
-      "fio_occ": 33735,
+      "files_unique": 209,
+      "universities": 102,
+      "regions": 36,
+      "records": 97973,
+      "rows_ge240": 24747,
+      "fio_occ": 35180,
       "fio_init_occ": 7,
-      "snils_occ": 61899,
-      "unique_snils": 57945,
-      "unique_fio_full": 33448,
+      "snils_occ": 62787,
+      "unique_snils": 58833,
+      "unique_fio_full": 34883,
       "unique_fio_init": 7,
-      "unique_fio_total": 33455,
-      "unique_people": 91400,
-      "unique_snils_ge240": 16363,
-      "unique_fio_ge240": 4545,
-      "unique_people_ge240": 20908,
-      "unique_snils_noscore": 13069,
-      "unique_fio_noscore": 16889,
-      "unique_people_noscore": 29958,
+      "unique_fio_total": 34890,
+      "unique_people": 93723,
+      "unique_snils_ge240": 16502,
+      "unique_fio_ge240": 4687,
+      "unique_people_ge240": 21189,
+      "unique_snils_noscore": 13527,
+      "unique_fio_noscore": 17824,
+      "unique_people_noscore": 31351,
       "cross_uni_snils": 178,
-      "cross_uni_fio": 101,
-      "cross_uni_people": 279,
+      "cross_uni_fio": 111,
+      "cross_uni_people": 289,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
     "конкурсный": {
-      "files_unique": 151,
-      "universities": 96,
-      "regions": 43,
-      "records": 24370,
+      "files_unique": 159,
+      "universities": 100,
+      "regions": 45,
+      "records": 24853,
       "rows_ge240": 3254,
-      "fio_occ": 13533,
+      "fio_occ": 14016,
       "fio_init_occ": 3,
       "snils_occ": 10834,
       "unique_snils": 9983,
-      "unique_fio_full": 12916,
+      "unique_fio_full": 13365,
       "unique_fio_init": 3,
-      "unique_fio_total": 12919,
-      "unique_people": 22902,
+      "unique_fio_total": 13368,
+      "unique_people": 23351,
       "unique_snils_ge240": 1836,
       "unique_fio_ge240": 1345,
       "unique_people_ge240": 3181,
       "unique_snils_noscore": 4990,
-      "unique_fio_noscore": 11076,
-      "unique_people_noscore": 16066,
+      "unique_fio_noscore": 11525,
+      "unique_people_noscore": 16515,
       "cross_uni_snils": 24,
-      "cross_uni_fio": 31,
-      "cross_uni_people": 55,
+      "cross_uni_fio": 34,
+      "cross_uni_people": 58,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
@@ -1746,14 +1801,14 @@
           "vuz_short": "ВоенМех",
           "vuz_full": "БГТУ «ВОЕНМЕХ» им. Д.Ф. Устинова",
           "unique_people": 7994,
-          "cross_uni_people": 1054
+          "cross_uni_people": 1056
         },
         {
           "cid": "mai.ru",
           "vuz_short": "МАИ",
           "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Московский авиационный институт (национальный исследовательский университет)\"",
           "unique_people": 22058,
-          "cross_uni_people": 1039
+          "cross_uni_people": 1041
         },
         {
           "cid": "kubsu.ru",
@@ -3006,7 +3061,7 @@
           "vuz_short": "МАИ",
           "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Московский авиационный институт (национальный исследовательский университет)\"",
           "unique_people": 22058,
-          "cross_uni_people": 1039
+          "cross_uni_people": 1041
         },
         {
           "cid": "mirea.ru",
@@ -3048,7 +3103,7 @@
           "vuz_short": "ВоенМех",
           "vuz_full": "БГТУ «ВОЕНМЕХ» им. Д.Ф. Устинова",
           "unique_people": 7994,
-          "cross_uni_people": 1054
+          "cross_uni_people": 1056
         },
         {
           "cid": "rsmu.ru",
@@ -3083,14 +3138,14 @@
           "vuz_short": "Ставропольский государственный аграрный ун",
           "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Ставропольский государственный аграрный университет\"",
           "unique_people": 5656,
-          "cross_uni_people": 36
+          "cross_uni_people": 37
         },
         {
           "cid": "mpgu.su",
           "vuz_short": "МПГУ",
           "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Московский педагогический государственный университет\"",
           "unique_people": 5312,
-          "cross_uni_people": 131
+          "cross_uni_people": 132
         }
       ],
       "cells": [
@@ -5050,6 +5105,16 @@
         ]
       },
       {
+        "cid": "eng.pskgu.ru",
+        "vuz_short": "Pskov State University",
+        "vuz_full": "Pskov State University",
+        "files_count": 5,
+        "unique_people": 344,
+        "slices": [
+          "russia"
+        ]
+      },
+      {
         "cid": "ssaa.ru",
         "vuz_short": "Samara State Agricultural Academy",
         "vuz_full": "Samara State Agricultural Academy",
@@ -5339,7 +5404,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1204,
       "records": 34271,
-      "cross_uni_people": 1039,
+      "cross_uni_people": 1041,
       "files_count": 11,
       "size_bytes": 1494631,
       "size_str": "1.43 МБ",
@@ -5587,7 +5652,7 @@
       "unique_snils_noscore": 312,
       "unique_fio_noscore": 23,
       "records": 8302,
-      "cross_uni_people": 1054,
+      "cross_uni_people": 1056,
       "files_count": 6,
       "size_bytes": 382160,
       "size_str": "373.2 КБ",
@@ -5782,7 +5847,7 @@
       "unique_snils_noscore": 3222,
       "unique_fio_noscore": 2,
       "records": 5685,
-      "cross_uni_people": 36,
+      "cross_uni_people": 37,
       "files_count": 6,
       "size_bytes": 281619,
       "size_str": "275.0 КБ",
@@ -5823,7 +5888,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1728,
       "records": 12394,
-      "cross_uni_people": 131,
+      "cross_uni_people": 132,
       "files_count": 8,
       "size_bytes": 578424,
       "size_str": "564.9 КБ",
@@ -5945,7 +6010,7 @@
       "unique_snils_noscore": 903,
       "unique_fio_noscore": 981,
       "records": 8760,
-      "cross_uni_people": 65,
+      "cross_uni_people": 66,
       "files_count": 15,
       "size_bytes": 397312,
       "size_str": "388.0 КБ",
@@ -6285,7 +6350,7 @@
       "unique_snils_noscore": 2,
       "unique_fio_noscore": 0,
       "records": 4566,
-      "cross_uni_people": 121,
+      "cross_uni_people": 124,
       "files_count": 2,
       "size_bytes": 150933,
       "size_str": "147.4 КБ",
@@ -6591,7 +6656,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1607,
       "records": 1607,
-      "cross_uni_people": 13,
+      "cross_uni_people": 14,
       "files_count": 1,
       "size_bytes": 85219,
       "size_str": "83.2 КБ",
@@ -6964,7 +7029,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 670,
       "records": 1217,
-      "cross_uni_people": 12,
+      "cross_uni_people": 13,
       "files_count": 6,
       "size_bytes": 104474,
       "size_str": "102.0 КБ",
@@ -7166,7 +7231,7 @@
       "unique_snils_noscore": 85,
       "unique_fio_noscore": 138,
       "records": 1258,
-      "cross_uni_people": 17,
+      "cross_uni_people": 18,
       "files_count": 8,
       "size_bytes": 95914,
       "size_str": "93.7 КБ",
@@ -7316,7 +7381,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
       "records": 1054,
-      "cross_uni_people": 80,
+      "cross_uni_people": 81,
       "files_count": 1,
       "size_bytes": 64693,
       "size_str": "63.2 КБ",
@@ -7503,11 +7568,46 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 17,
       "records": 877,
-      "cross_uni_people": 10,
+      "cross_uni_people": 11,
       "files_count": 2,
       "size_bytes": 54918,
       "size_str": "53.6 КБ",
       "source_url": "https://tgpi.ru/"
+    },
+    {
+      "cid": "dgmu.ru",
+      "vuz_short": "Дагестанский государственный медицинский у",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Дагестанский государственный медицинский университет\" Министерства здравоохранения Российской Федерации",
+      "region": "Республика Дагестан",
+      "regions": [
+        "Республика Дагестан"
+      ],
+      "years": [
+        "2026"
+      ],
+      "year_range": "2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "unique_people": 872,
+      "unique_snils": 872,
+      "unique_fio": 0,
+      "unique_people_ge240": 139,
+      "unique_snils_ge240": 139,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 442,
+      "unique_snils_noscore": 442,
+      "unique_fio_noscore": 0,
+      "records": 872,
+      "cross_uni_people": 3,
+      "files_count": 1,
+      "size_bytes": 40646,
+      "size_str": "39.7 КБ",
+      "source_url": "https://dgmu.ru/"
     },
     {
       "cid": "gumrf.ru",
@@ -7616,7 +7716,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 57,
       "records": 679,
-      "cross_uni_people": 5,
+      "cross_uni_people": 6,
       "files_count": 3,
       "size_bytes": 50779,
       "size_str": "49.6 КБ",
@@ -7652,7 +7752,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 406,
       "records": 675,
-      "cross_uni_people": 5,
+      "cross_uni_people": 6,
       "files_count": 2,
       "size_bytes": 45139,
       "size_str": "44.1 КБ",
@@ -7729,7 +7829,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 621,
       "records": 642,
-      "cross_uni_people": 8,
+      "cross_uni_people": 9,
       "files_count": 7,
       "size_bytes": 69981,
       "size_str": "68.3 КБ",
@@ -8251,6 +8351,76 @@
       "source_url": "https://susu.ru/"
     },
     {
+      "cid": "irkgmu.ru",
+      "vuz_short": "Иркутский государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Иркутский государственный университет\"",
+      "region": "Иркутская область",
+      "regions": [
+        "Иркутская область"
+      ],
+      "years": [
+        "2026"
+      ],
+      "year_range": "2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "unique_people": 513,
+      "unique_snils": 0,
+      "unique_fio": 513,
+      "unique_people_ge240": 142,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 142,
+      "unique_people_noscore": 13,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 13,
+      "records": 513,
+      "cross_uni_people": 7,
+      "files_count": 1,
+      "size_bytes": 33098,
+      "size_str": "32.3 КБ",
+      "source_url": "https://irkgmu.ru/"
+    },
+    {
+      "cid": "rguk.ru",
+      "vuz_short": "Российский государственный университет им.",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Российский государственный университет им. А.Н. Косыгина (Технологии. Дизайн. Искусство)\"",
+      "region": "г. Москва",
+      "regions": [
+        "г. Москва"
+      ],
+      "years": [
+        "2026"
+      ],
+      "year_range": "2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "unique_people": 513,
+      "unique_snils": 16,
+      "unique_fio": 497,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 513,
+      "unique_snils_noscore": 16,
+      "unique_fio_noscore": 497,
+      "records": 513,
+      "cross_uni_people": 4,
+      "files_count": 1,
+      "size_bytes": 30104,
+      "size_str": "29.4 КБ",
+      "source_url": "https://rguk.ru/"
+    },
+    {
       "cid": "guz.ru",
       "vuz_short": "ГУЗ",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Государственный университет по землеустройству\"",
@@ -8576,7 +8746,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 419,
       "records": 419,
-      "cross_uni_people": 5,
+      "cross_uni_people": 6,
       "files_count": 1,
       "size_bytes": 28023,
       "size_str": "27.4 КБ",
@@ -8609,7 +8779,7 @@
       "unique_snils_noscore": 1,
       "unique_fio_noscore": 401,
       "records": 401,
-      "cross_uni_people": 12,
+      "cross_uni_people": 13,
       "files_count": 1,
       "size_bytes": 23227,
       "size_str": "22.7 КБ",
@@ -8938,6 +9108,42 @@
       "source_url": "https://www.nibmoscow.ru/"
     },
     {
+      "cid": "eng.pskgu.ru",
+      "vuz_short": "Pskov State University",
+      "vuz_full": "Pskov State University",
+      "region": "",
+      "regions": [],
+      "years": [
+        "2019",
+        "2021",
+        "2025",
+        "2026"
+      ],
+      "year_range": "2019–2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 344,
+      "unique_snils": 0,
+      "unique_fio": 344,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 344,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 344,
+      "records": 375,
+      "cross_uni_people": 7,
+      "files_count": 5,
+      "size_bytes": 45625,
+      "size_str": "44.6 КБ",
+      "source_url": "https://eng.pskgu.ru/"
+    },
+    {
       "cid": "dashkova.ru",
       "vuz_short": "Московский Гуманитарный Институт им. Е.Р.",
       "vuz_full": "Московский Гуманитарный Институт им. Е.Р. Дашковой",
@@ -9114,6 +9320,40 @@
       "size_bytes": 31573,
       "size_str": "30.8 КБ",
       "source_url": "https://kgii.ru/"
+    },
+    {
+      "cid": "kukiit.ru",
+      "vuz_short": "Республики Крым \"Крымский университет куль",
+      "vuz_full": "Государственное бюджетное образовательное учреждение высшего образования Республики Крым \"Крымский университет культуры, искусств и туризма\"",
+      "region": "Республика Крым",
+      "regions": [
+        "Республика Крым"
+      ],
+      "years": [],
+      "year_range": "—",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "unique_people": 299,
+      "unique_snils": 0,
+      "unique_fio": 299,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 299,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 299,
+      "records": 299,
+      "cross_uni_people": 0,
+      "files_count": 2,
+      "size_bytes": 25113,
+      "size_str": "24.5 КБ",
+      "source_url": "https://kukiit.ru/"
     },
     {
       "cid": "igps.ru",
@@ -10056,6 +10296,42 @@
       "source_url": "https://mgsu.ru/"
     },
     {
+      "cid": "miep.spb.ru",
+      "vuz_short": "Университет при Межпарламентской Ассамблее",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Университет при Межпарламентской Ассамблее ЕврАзЭС\"",
+      "region": "г. Санкт-Петербург",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "years": [
+        "2025",
+        "2026"
+      ],
+      "year_range": "2025–2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "unique_people": 150,
+      "unique_snils": 0,
+      "unique_fio": 150,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 150,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 150,
+      "records": 150,
+      "cross_uni_people": 1,
+      "files_count": 2,
+      "size_bytes": 18533,
+      "size_str": "18.1 КБ",
+      "source_url": "https://miep.spb.ru/"
+    },
+    {
       "cid": "yaragrovuz.ru",
       "vuz_short": "ЯрГАУ",
       "vuz_full": "Ярославский государственный аграрный университет",
@@ -10908,7 +11184,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 21,
       "records": 96,
-      "cross_uni_people": 0,
+      "cross_uni_people": 1,
       "files_count": 4,
       "size_bytes": 26624,
       "size_str": "26.0 КБ",
@@ -10982,6 +11258,41 @@
       "size_bytes": 22967,
       "size_str": "22.4 КБ",
       "source_url": "https://dgu.ru/"
+    },
+    {
+      "cid": "rsatu.ru",
+      "vuz_short": "Рыбинский государственный авиационный техн",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Рыбинский государственный авиационный технический университет имени П.А. Соловьева\"",
+      "region": "Ярославская область",
+      "regions": [
+        "Ярославская область"
+      ],
+      "years": [
+        "2026"
+      ],
+      "year_range": "2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 90,
+      "unique_snils": 0,
+      "unique_fio": 90,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 90,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 90,
+      "records": 90,
+      "cross_uni_people": 1,
+      "files_count": 1,
+      "size_bytes": 9816,
+      "size_str": "9.6 КБ",
+      "source_url": "https://rsatu.ru/"
     },
     {
       "cid": "dipacademy.ru",
@@ -11347,7 +11658,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 51,
       "records": 54,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "files_count": 2,
       "size_bytes": 13486,
       "size_str": "13.2 КБ",
@@ -11416,7 +11727,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 48,
       "records": 48,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "files_count": 1,
       "size_bytes": 7859,
       "size_str": "7.7 КБ",
@@ -13368,6 +13679,39 @@
       "source_url": "https://xn--80ajk9a.xn--80acgfbsl1azdqr.xn--p1ai/"
     },
     {
+      "cid": "gief.ru",
+      "vuz_short": "Ленинградской области «Гатчинский государс",
+      "vuz_full": "Государственное автономное образовательное учреждение высшего образования Ленинградской области «Гатчинский государственный университет»",
+      "region": "Ленинградская область",
+      "regions": [
+        "Ленинградская область"
+      ],
+      "years": [],
+      "year_range": "—",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 4,
+      "unique_snils": 0,
+      "unique_fio": 4,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 4,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 4,
+      "records": 4,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 5618,
+      "size_str": "5.5 КБ",
+      "source_url": "https://gief.ru/"
+    },
+    {
       "cid": "kuzstu.ru",
       "vuz_short": "Кузбасский государственный технический уни",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Кузбасский государственный технический университет имени Т.Ф. Горбачева»",
@@ -13708,7 +14052,7 @@
       "unique_people_noscore": 240,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 240,
-      "cross_uni_people": 2,
+      "cross_uni_people": 3,
       "source_url": "https://1spbgmu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "16.8 КБ",
@@ -15050,7 +15394,7 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "cross_uni_people": 5,
+      "cross_uni_people": 6,
       "source_url": "https://belgau.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "36.3 КБ",
@@ -16344,7 +16688,7 @@
       "unique_people_noscore": 402,
       "unique_snils_noscore": 1,
       "unique_fio_noscore": 401,
-      "cross_uni_people": 12,
+      "cross_uni_people": 13,
       "source_url": "https://chuvsu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "22.7 КБ",
@@ -16658,6 +17002,47 @@
           "unique_people": 341,
           "ident": "ФИО",
           "source_url": "http://dashkova.ru/sites/default/files/files_for_download/Razdel_POSTUPAYUSHIM/Info_o_prieme/konkurs_ochka_.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "dgmu.ru",
+      "vuz_short": "Дагестанский государственный медицинский у",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Дагестанский государственный медицинский университет\" Министерства здравоохранения Российской Федерации",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Республика Дагестан"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 872,
+      "unique_people": 872,
+      "unique_snils": 872,
+      "unique_fio": 0,
+      "unique_people_ge240": 139,
+      "unique_snils_ge240": 139,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 442,
+      "unique_snils_noscore": 442,
+      "unique_fio_noscore": 0,
+      "cross_uni_people": 3,
+      "source_url": "https://dgmu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "39.7 КБ",
+      "files": [
+        {
+          "name": "dgmu.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/dgmu.ru_2026_order.xlsx",
+          "size_bytes": 40646,
+          "size_str": "39.7 КБ",
+          "rows": 872,
+          "unique_people": 872,
+          "ident": "СНИЛС",
+          "source_url": "https://dgmu.ru/wp-content/uploads/admissions-2026/2026/08/%D0%A1%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE-%D0%B7%D0%B0%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8_1112-%D1%83%D1%83_%D0%9F%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D1%81%D1%82%D0%B0_24.08.2026.pdf",
           "is_dup": false
         }
       ]
@@ -17171,6 +17556,201 @@
       ]
     },
     {
+      "cid": "eng.pskgu.ru",
+      "vuz_short": "Pskov State University",
+      "vuz_full": "Pskov State University",
+      "year": "",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 8,
+      "unique_people": 8,
+      "unique_snils": 0,
+      "unique_fio": 8,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 8,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 8,
+      "cross_uni_people": 0,
+      "source_url": "https://eng.pskgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.7 КБ",
+      "files": [
+        {
+          "name": "eng.pskgu.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/eng.pskgu.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 5829,
+          "size_str": "5.7 КБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/c7f/6bx9pubesqknjxz3viq5olsok1njzb03.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "eng.pskgu.ru",
+      "vuz_short": "Pskov State University",
+      "vuz_full": "Pskov State University",
+      "year": "2019",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 50,
+      "unique_people": 50,
+      "unique_snils": 0,
+      "unique_fio": 50,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 50,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 50,
+      "cross_uni_people": 2,
+      "source_url": "https://eng.pskgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.8 КБ",
+      "files": [
+        {
+          "name": "eng.pskgu.ru_2019_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2019_competitive_list.xlsx",
+          "size_bytes": 8037,
+          "size_str": "7.8 КБ",
+          "rows": 50,
+          "unique_people": 50,
+          "ident": "ФИО",
+          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/5f4/6zq03a04w4oepneapvgp7cd64qk7qic4.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "eng.pskgu.ru",
+      "vuz_short": "Pskov State University",
+      "vuz_full": "Pskov State University",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 59,
+      "unique_people": 59,
+      "unique_snils": 0,
+      "unique_fio": 59,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 59,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 59,
+      "cross_uni_people": 0,
+      "source_url": "https://eng.pskgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "8.3 КБ",
+      "files": [
+        {
+          "name": "eng.pskgu.ru_2021_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2021_competitive_list.xlsx",
+          "size_bytes": 8450,
+          "size_str": "8.3 КБ",
+          "rows": 59,
+          "unique_people": 59,
+          "ident": "ФИО",
+          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/de7/xw4iooyqfags5wbfgsed7019ne5qndwc.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "eng.pskgu.ru",
+      "vuz_short": "Pskov State University",
+      "vuz_full": "Pskov State University",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 91,
+      "unique_people": 91,
+      "unique_snils": 0,
+      "unique_fio": 91,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 91,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 91,
+      "cross_uni_people": 3,
+      "source_url": "https://eng.pskgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "9.7 КБ",
+      "files": [
+        {
+          "name": "eng.pskgu.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2025_competitive_list.xlsx",
+          "size_bytes": 9923,
+          "size_str": "9.7 КБ",
+          "rows": 91,
+          "unique_people": 91,
+          "ident": "ФИО",
+          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/423/6ldfaqa2x96nbkt1vpvbyh3bof4u3g9t/Postanovleniya-Uchenogo-soveta-za-2025-god.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "eng.pskgu.ru",
+      "vuz_short": "Pskov State University",
+      "vuz_full": "Pskov State University",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 167,
+      "unique_people": 167,
+      "unique_snils": 0,
+      "unique_fio": 167,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 167,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 167,
+      "cross_uni_people": 2,
+      "source_url": "https://eng.pskgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "13.1 КБ",
+      "files": [
+        {
+          "name": "eng.pskgu.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2026_competitive_list.xlsx",
+          "size_bytes": 13386,
+          "size_str": "13.1 КБ",
+          "rows": 167,
+          "unique_people": 167,
+          "ident": "ФИО",
+          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/cda/aov6ak2p5z5yfv6amurjvuhyopon481m/Postanovleniya-Uchenogo-soveta-za-2026-god.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "gfbgtu.ru",
       "vuz_short": "Белгородский государственный технологическ",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Белгородский государственный технологический университет им. В.Г. Шухова\"",
@@ -17331,6 +17911,47 @@
           "unique_people": 1668,
           "ident": "СНИЛС",
           "source_url": "https://www.ghpa.ru/docs/2024-priem/spiski-podavshikh-na-byudzhet-i-kontrakt/Bakalavriat%20i%20Specialitet/Список_подавших_документы_(бакалавриат_и_специалитет).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "gief.ru",
+      "vuz_short": "Ленинградской области «Гатчинский государс",
+      "vuz_full": "Государственное автономное образовательное учреждение высшего образования Ленинградской области «Гатчинский государственный университет»",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Ленинградская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 4,
+      "unique_people": 4,
+      "unique_snils": 0,
+      "unique_fio": 4,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 4,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 4,
+      "cross_uni_people": 0,
+      "source_url": "https://gief.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.5 КБ",
+      "files": [
+        {
+          "name": "gief.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/gief.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 5618,
+          "size_str": "5.5 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://gief.ru/uploads/siteimages/docs/ schedule/Расписание сессии (аспирантура).pdf",
           "is_dup": false
         }
       ]
@@ -18546,7 +19167,7 @@
       "unique_people_noscore": 29,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 29,
-      "cross_uni_people": 0,
+      "cross_uni_people": 1,
       "source_url": "http://www.inpsycho.ru",
       "folder_path": "data/moscow_orders",
       "size_str": "7.1 КБ",
@@ -18820,6 +19441,47 @@
           "unique_people": 2,
           "ident": "ФИО",
           "source_url": "https://www.instituteofeurope.ru/images/stories/vacancy/1-4.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "irkgmu.ru",
+      "vuz_short": "Иркутский государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Иркутский государственный университет\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Иркутская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 513,
+      "unique_people": 513,
+      "unique_snils": 0,
+      "unique_fio": 513,
+      "unique_people_ge240": 142,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 142,
+      "unique_people_noscore": 13,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 13,
+      "cross_uni_people": 7,
+      "source_url": "https://irkgmu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "32.3 КБ",
+      "files": [
+        {
+          "name": "irkgmu.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/irkgmu.ru_2026_order.xlsx",
+          "size_bytes": 33098,
+          "size_str": "32.3 КБ",
+          "rows": 513,
+          "unique_people": 513,
+          "ident": "ФИО",
+          "source_url": "https://irkgmu.ru/sveden/files/riv/Prikaz_15.08.2026_graghdane_RF.pdf",
           "is_dup": false
         }
       ]
@@ -20782,7 +21444,7 @@
       "unique_people_noscore": 147,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 147,
-      "cross_uni_people": 3,
+      "cross_uni_people": 4,
       "source_url": "https://kpfu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "25.9 КБ",
@@ -20864,7 +21526,7 @@
       "unique_people_noscore": 2,
       "unique_snils_noscore": 2,
       "unique_fio_noscore": 0,
-      "cross_uni_people": 5,
+      "cross_uni_people": 8,
       "source_url": "https://ksma.ru/",
       "folder_path": "data/partner_xlsx",
       "size_str": "130.3 КБ",
@@ -21024,6 +21686,59 @@
           "unique_people": 91,
           "ident": "СНИЛС",
           "source_url": "https://kubsu.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "kukiit.ru",
+      "vuz_short": "Республики Крым \"Крымский университет куль",
+      "vuz_full": "Государственное бюджетное образовательное учреждение высшего образования Республики Крым \"Крымский университет культуры, искусств и туризма\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Республика Крым"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 299,
+      "unique_people": 299,
+      "unique_snils": 0,
+      "unique_fio": 299,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 299,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 299,
+      "cross_uni_people": 0,
+      "source_url": "https://kukiit.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "24.5 КБ",
+      "files": [
+        {
+          "name": "kukiit.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kukiit.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 6179,
+          "size_str": "6.0 КБ",
+          "rows": 14,
+          "unique_people": 14,
+          "ident": "ФИО",
+          "source_url": "https://kukiit.ru/docs/abiturient/spiski_july24.xlsx",
+          "is_dup": false
+        },
+        {
+          "name": "kukiit.ru_unknown_order.xlsx",
+          "rel_path": "data/russia_xlsx/kukiit.ru_unknown_order.xlsx",
+          "size_bytes": 18934,
+          "size_str": "18.5 КБ",
+          "rows": 285,
+          "unique_people": 285,
+          "ident": "ФИО",
+          "source_url": "https://kukiit.ru/docs/abiturient/prikaz/prikaz_65k_18.08.2015.pdf",
           "is_dup": false
         }
       ]
@@ -21589,7 +22304,7 @@
       "unique_people_noscore": 419,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 419,
-      "cross_uni_people": 5,
+      "cross_uni_people": 6,
       "source_url": "https://linguanet.ru",
       "folder_path": "data/moscow_orders",
       "size_str": "27.4 КБ",
@@ -22442,7 +23157,7 @@
       "unique_people_noscore": 1005,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1005,
-      "cross_uni_people": 40,
+      "cross_uni_people": 42,
       "source_url": "http://www.mai.ru",
       "folder_path": "data/moscow_orders",
       "size_str": "214.0 КБ",
@@ -24435,6 +25150,88 @@
       ]
     },
     {
+      "cid": "miep.spb.ru",
+      "vuz_short": "Университет при Межпарламентской Ассамблее",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Университет при Межпарламентской Ассамблее ЕврАзЭС\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 11,
+      "unique_people": 11,
+      "unique_snils": 0,
+      "unique_fio": 11,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 11,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 11,
+      "cross_uni_people": 0,
+      "source_url": "https://miep.spb.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.9 КБ",
+      "files": [
+        {
+          "name": "miep.spb.ru_2025_order.xlsx",
+          "rel_path": "data/russia_xlsx/miep.spb.ru_2025_order.xlsx",
+          "size_bytes": 6049,
+          "size_str": "5.9 КБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://miep.spb.ru/abitur/files/riy/Prikaz_No977_1-sk_ot_26.11.2025_(ochnaya_forma).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "miep.spb.ru",
+      "vuz_short": "Университет при Межпарламентской Ассамблее",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Университет при Межпарламентской Ассамблее ЕврАзЭС\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 139,
+      "unique_people": 139,
+      "unique_snils": 0,
+      "unique_fio": 139,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 139,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 139,
+      "cross_uni_people": 1,
+      "source_url": "https://miep.spb.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "12.2 КБ",
+      "files": [
+        {
+          "name": "miep.spb.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/miep.spb.ru_2026_order.xlsx",
+          "size_bytes": 12484,
+          "size_str": "12.2 КБ",
+          "rows": 139,
+          "unique_people": 139,
+          "ident": "ФИО",
+          "source_url": "https://miep.spb.ru/abitur/files/vim/Prikaz_SPO_No944-sk_ot_28.08.2026_(ochnaya_forma_RF).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "miet.ru",
       "vuz_short": "МИЭТ",
       "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Национальный исследовательский университет \"Московский институт электронной техники\"",
@@ -25316,7 +26113,7 @@
       "unique_people_noscore": 1359,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1359,
-      "cross_uni_people": 23,
+      "cross_uni_people": 24,
       "source_url": "http://www.mpgu.su",
       "folder_path": "data/moscow_orders",
       "size_str": "83.5 КБ",
@@ -26735,7 +27532,7 @@
       "unique_people_noscore": 1607,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1607,
-      "cross_uni_people": 13,
+      "cross_uni_people": 14,
       "source_url": "https://omsk-osma.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "83.2 КБ",
@@ -27209,7 +28006,7 @@
       "unique_people_noscore": 21,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 21,
-      "cross_uni_people": 0,
+      "cross_uni_people": 1,
       "source_url": "https://primacad.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "7.1 КБ",
@@ -27839,7 +28636,7 @@
       "unique_people_noscore": 48,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 48,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "source_url": "https://mmu.reaviz.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "7.7 КБ",
@@ -27977,6 +28774,47 @@
           "unique_people": 3,
           "ident": "ФИО",
           "source_url": "https://rgsu.net/netcat_files/507/1232/Prikaz_o_zachislenii_na_podgotovitel_noe_otdelenie_RGSU_2026_g..pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rguk.ru",
+      "vuz_short": "Российский государственный университет им.",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Российский государственный университет им. А.Н. Косыгина (Технологии. Дизайн. Искусство)\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "г. Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "records": 513,
+      "unique_people": 513,
+      "unique_snils": 16,
+      "unique_fio": 497,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 513,
+      "unique_snils_noscore": 16,
+      "unique_fio_noscore": 497,
+      "cross_uni_people": 4,
+      "source_url": "https://rguk.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "29.4 КБ",
+      "files": [
+        {
+          "name": "rguk.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/rguk.ru_2026_order.xlsx",
+          "size_bytes": 30104,
+          "size_str": "29.4 КБ",
+          "rows": 513,
+          "unique_people": 513,
+          "ident": "СНИЛС + ФИО",
+          "source_url": "https://rguk.ru/abitur/files/aio/Prikaz_141-PK_ot_28.08.2026_-_KCP.pdf",
           "is_dup": false
         }
       ]
@@ -28787,6 +29625,47 @@
           "unique_people": 11,
           "ident": "ФИО",
           "source_url": "https://rpa-mu.ru/Media/Default/dokumenty/pk26-27/Orders/Приказ%20о%20зачислении%20от%2031.08.226%20(9%20класс).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "rsatu.ru",
+      "vuz_short": "Рыбинский государственный авиационный техн",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Рыбинский государственный авиационный технический университет имени П.А. Соловьева\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Ярославская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 90,
+      "unique_people": 90,
+      "unique_snils": 0,
+      "unique_fio": 90,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 90,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 90,
+      "cross_uni_people": 1,
+      "source_url": "https://rsatu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "9.6 КБ",
+      "files": [
+        {
+          "name": "rsatu.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/rsatu.ru_2026_competitive_list.xlsx",
+          "size_bytes": 9816,
+          "size_str": "9.6 КБ",
+          "rows": 90,
+          "unique_people": 90,
+          "ident": "ФИО",
+          "source_url": "https://www.rsatu.ru/upload/iblock/db4/bceqgsvv8xqhxc0s49gw7r0f8xqkk3ne/ZHurnal-perenosov-2026_2027-uch.g.xlsx",
           "is_dup": false
         }
       ]
@@ -29763,7 +30642,7 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "cross_uni_people": 80,
+      "cross_uni_people": 81,
       "source_url": "https://www.samsmu.ru/abiturientu/",
       "folder_path": "data/partner_xlsx",
       "size_str": "63.2 КБ",
@@ -30763,7 +31642,7 @@
       "unique_people_noscore": 981,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 981,
-      "cross_uni_people": 15,
+      "cross_uni_people": 16,
       "source_url": "https://www.smolgu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "52.9 КБ",
@@ -32261,7 +33140,7 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "cross_uni_people": 14,
+      "cross_uni_people": 15,
       "source_url": "https://stgau.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "64.0 КБ",
@@ -33119,7 +33998,7 @@
       "unique_people_noscore": 16,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 16,
-      "cross_uni_people": 8,
+      "cross_uni_people": 9,
       "source_url": "https://tgpi.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "38.8 КБ",
@@ -34394,7 +35273,7 @@
       "unique_people_noscore": 51,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 51,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "source_url": "https://tvgmu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "7.8 КБ",
@@ -35346,7 +36225,7 @@
       "unique_people_noscore": 277,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 277,
-      "cross_uni_people": 3,
+      "cross_uni_people": 4,
       "source_url": "https://vegu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "22.0 КБ",
@@ -35891,7 +36770,7 @@
       "unique_people_noscore": 21,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 21,
-      "cross_uni_people": 23,
+      "cross_uni_people": 25,
       "source_url": "https://www.voenmeh.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "90.9 КБ",
