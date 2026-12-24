@@ -1,57 +1,57 @@
 {
-  "generated_at": "24.12.2026 13:58",
+  "generated_at": "24.12.2026 15:34",
   "totals": {
-    "files_unique": 663,
-    "universities": 239,
-    "regions": 64,
-    "records": 435210,
-    "rows_ge240": 169695,
-    "fio_occ": 49714,
-    "fio_init_occ": 10,
-    "snils_occ": 385487,
-    "unique_snils": 243577,
-    "unique_fio_full": 48559,
-    "unique_fio_init": 10,
-    "unique_fio_total": 48569,
-    "unique_people": 292146,
-    "unique_snils_ge240": 103210,
-    "unique_fio_ge240": 6460,
-    "unique_people_ge240": 109670,
-    "unique_snils_noscore": 23414,
-    "unique_fio_noscore": 29242,
-    "unique_people_noscore": 52656,
-    "cross_uni_snils": 7338,
-    "cross_uni_fio": 292,
-    "cross_uni_people": 7630,
+    "files_unique": 723,
+    "universities": 267,
+    "regions": 65,
+    "records": 440709,
+    "rows_ge240": 169771,
+    "fio_occ": 53996,
+    "fio_init_occ": 20,
+    "snils_occ": 386694,
+    "unique_snils": 244772,
+    "unique_fio_full": 52359,
+    "unique_fio_init": 15,
+    "unique_fio_total": 52374,
+    "unique_people": 297146,
+    "unique_snils_ge240": 103259,
+    "unique_fio_ge240": 6487,
+    "unique_people_ge240": 109746,
+    "unique_snils_noscore": 24372,
+    "unique_fio_noscore": 32760,
+    "unique_people_noscore": 57132,
+    "cross_uni_snils": 7349,
+    "cross_uni_fio": 517,
+    "cross_uni_people": 7866,
     "ocr_pages": 0,
     "ocr_pending_files": 0,
-    "files_total": 663,
+    "files_total": 723,
     "byte_dup_extra": 0
   },
   "slices": {
     "russia": {
-      "files_unique": 296,
-      "universities": 151,
-      "regions": 55,
-      "records": 79329,
-      "rows_ge240": 7642,
-      "fio_occ": 36291,
-      "fio_init_occ": 3,
-      "snils_occ": 43036,
-      "unique_snils": 42120,
-      "unique_fio_full": 35368,
-      "unique_fio_init": 3,
-      "unique_fio_total": 35371,
-      "unique_people": 77491,
-      "unique_snils_ge240": 5564,
-      "unique_fio_ge240": 1929,
-      "unique_people_ge240": 7493,
-      "unique_snils_noscore": 16983,
-      "unique_fio_noscore": 25142,
-      "unique_people_noscore": 42125,
-      "cross_uni_snils": 75,
-      "cross_uni_fio": 115,
-      "cross_uni_people": 190,
+      "files_unique": 356,
+      "universities": 179,
+      "regions": 58,
+      "records": 84828,
+      "rows_ge240": 7718,
+      "fio_occ": 40573,
+      "fio_init_occ": 13,
+      "snils_occ": 44243,
+      "unique_snils": 43316,
+      "unique_fio_full": 39183,
+      "unique_fio_init": 8,
+      "unique_fio_total": 39191,
+      "unique_people": 82507,
+      "unique_snils_ge240": 5613,
+      "unique_fio_ge240": 1956,
+      "unique_people_ge240": 7569,
+      "unique_snils_noscore": 17942,
+      "unique_fio_noscore": 28673,
+      "unique_people_noscore": 46615,
+      "cross_uni_snils": 85,
+      "cross_uni_fio": 327,
+      "cross_uni_people": 412,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
@@ -167,14 +167,14 @@
     "overlap_diff_uni": 173
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 307756,
-    "same_uni_year_groups": 86,
-    "same_uni_year_overlap_people": 67586,
+    "same_uni_year_unique_sum": 313102,
+    "same_uni_year_groups": 87,
+    "same_uni_year_overlap_people": 67739,
     "within_partner": 40654,
     "within_moscow": 0,
     "cross_slice": 26817,
-    "subset_files_count": 85,
-    "mislabeled_suspects_count": 14
+    "subset_files_count": 86,
+    "mislabeled_suspects_count": 20
   },
   "by_year": [
     {
@@ -198,41 +198,41 @@
     },
     {
       "year": "2019",
-      "unique_people": 50,
+      "unique_people": 492,
       "unique_snils": 0,
-      "unique_fio": 50,
+      "unique_fio": 492,
       "unique_people_ge240": 0,
       "unique_snils_ge240": 0,
       "unique_fio_ge240": 0,
-      "unique_people_noscore": 50,
+      "unique_people_noscore": 492,
       "unique_snils_noscore": 0,
-      "unique_fio_noscore": 50,
-      "records": 50,
-      "universities": 1,
-      "regions": 0,
-      "cross_uni_people": 2,
+      "unique_fio_noscore": 492,
+      "records": 590,
+      "universities": 6,
+      "regions": 4,
+      "cross_uni_people": 108,
       "cross_uni_snils": 0,
-      "cross_uni_fio": 2,
-      "files": 1
+      "cross_uni_fio": 108,
+      "files": 6
     },
     {
       "year": "2020",
-      "unique_people": 9838,
+      "unique_people": 10641,
       "unique_snils": 12,
-      "unique_fio": 9826,
+      "unique_fio": 10629,
       "unique_people_ge240": 3070,
       "unique_snils_ge240": 0,
       "unique_fio_ge240": 3070,
-      "unique_people_noscore": 1103,
+      "unique_people_noscore": 1906,
       "unique_snils_noscore": 12,
-      "unique_fio_noscore": 1091,
-      "records": 9925,
-      "universities": 22,
-      "regions": 12,
-      "cross_uni_people": 155,
+      "unique_fio_noscore": 1894,
+      "records": 10831,
+      "universities": 28,
+      "regions": 13,
+      "cross_uni_people": 279,
       "cross_uni_snils": 0,
-      "cross_uni_fio": 155,
-      "files": 23
+      "cross_uni_fio": 279,
+      "files": 29
     },
     {
       "year": "2020_2021",
@@ -274,22 +274,22 @@
     },
     {
       "year": "2021",
-      "unique_people": 12486,
+      "unique_people": 12537,
       "unique_snils": 2858,
-      "unique_fio": 9628,
+      "unique_fio": 9679,
       "unique_people_ge240": 3035,
       "unique_snils_ge240": 1649,
       "unique_fio_ge240": 1386,
-      "unique_people_noscore": 4939,
+      "unique_people_noscore": 4990,
       "unique_snils_noscore": 0,
-      "unique_fio_noscore": 4939,
-      "records": 12818,
-      "universities": 33,
-      "regions": 18,
-      "cross_uni_people": 429,
+      "unique_fio_noscore": 4990,
+      "records": 12869,
+      "universities": 36,
+      "regions": 20,
+      "cross_uni_people": 440,
       "cross_uni_snils": 326,
-      "cross_uni_fio": 103,
-      "files": 34
+      "cross_uni_fio": 114,
+      "files": 37
     },
     {
       "year": "2021_2022",
@@ -331,22 +331,22 @@
     },
     {
       "year": "2022",
-      "unique_people": 68132,
+      "unique_people": 68134,
       "unique_snils": 67045,
-      "unique_fio": 1087,
+      "unique_fio": 1089,
       "unique_people_ge240": 26565,
       "unique_snils_ge240": 26333,
       "unique_fio_ge240": 232,
-      "unique_people_noscore": 4132,
+      "unique_people_noscore": 4134,
       "unique_snils_noscore": 3892,
-      "unique_fio_noscore": 240,
-      "records": 119409,
-      "universities": 60,
+      "unique_fio_noscore": 242,
+      "records": 119411,
+      "universities": 62,
       "regions": 26,
-      "cross_uni_people": 2495,
+      "cross_uni_people": 2496,
       "cross_uni_snils": 2490,
-      "cross_uni_fio": 5,
-      "files": 96
+      "cross_uni_fio": 6,
+      "files": 98
     },
     {
       "year": "2022_2023",
@@ -369,41 +369,41 @@
     },
     {
       "year": "2023",
-      "unique_people": 68380,
-      "unique_snils": 65466,
-      "unique_fio": 2914,
+      "unique_people": 68881,
+      "unique_snils": 65567,
+      "unique_fio": 3314,
       "unique_people_ge240": 28991,
       "unique_snils_ge240": 28982,
       "unique_fio_ge240": 9,
-      "unique_people_noscore": 6737,
-      "unique_snils_noscore": 3832,
-      "unique_fio_noscore": 2905,
-      "records": 100763,
-      "universities": 71,
-      "regions": 30,
-      "cross_uni_people": 1383,
-      "cross_uni_snils": 1356,
-      "cross_uni_fio": 27,
-      "files": 123
+      "unique_people_noscore": 7228,
+      "unique_snils_noscore": 3923,
+      "unique_fio_noscore": 3305,
+      "records": 101264,
+      "universities": 76,
+      "regions": 33,
+      "cross_uni_people": 1390,
+      "cross_uni_snils": 1357,
+      "cross_uni_fio": 33,
+      "files": 129
     },
     {
       "year": "2024",
-      "unique_people": 91671,
-      "unique_snils": 89125,
-      "unique_fio": 2546,
+      "unique_people": 92104,
+      "unique_snils": 89353,
+      "unique_fio": 2751,
       "unique_people_ge240": 45797,
       "unique_snils_ge240": 45589,
       "unique_fio_ge240": 208,
-      "unique_people_noscore": 10133,
-      "unique_snils_noscore": 8197,
-      "unique_fio_noscore": 1936,
-      "records": 139023,
-      "universities": 105,
+      "unique_people_noscore": 10461,
+      "unique_snils_noscore": 8320,
+      "unique_fio_noscore": 2141,
+      "records": 139456,
+      "universities": 112,
       "regions": 47,
-      "cross_uni_people": 3997,
-      "cross_uni_snils": 3983,
-      "cross_uni_fio": 14,
-      "files": 180
+      "cross_uni_people": 4001,
+      "cross_uni_snils": 3984,
+      "cross_uni_fio": 17,
+      "files": 187
     },
     {
       "year": "2024_2025",
@@ -426,22 +426,22 @@
     },
     {
       "year": "2025",
-      "unique_people": 11877,
-      "unique_snils": 9880,
-      "unique_fio": 1997,
-      "unique_people_ge240": 1895,
-      "unique_snils_ge240": 1629,
-      "unique_fio_ge240": 266,
-      "unique_people_noscore": 2316,
-      "unique_snils_noscore": 1283,
-      "unique_fio_noscore": 1033,
-      "records": 14343,
-      "universities": 44,
-      "regions": 24,
-      "cross_uni_people": 116,
+      "unique_people": 12465,
+      "unique_snils": 10044,
+      "unique_fio": 2421,
+      "unique_people_ge240": 1927,
+      "unique_snils_ge240": 1652,
+      "unique_fio_ge240": 275,
+      "unique_people_noscore": 2743,
+      "unique_snils_noscore": 1404,
+      "unique_fio_noscore": 1339,
+      "records": 14941,
+      "universities": 55,
+      "regions": 32,
+      "cross_uni_people": 132,
       "cross_uni_snils": 89,
-      "cross_uni_fio": 27,
-      "files": 47
+      "cross_uni_fio": 43,
+      "files": 58
     },
     {
       "year": "2025_2026",
@@ -464,41 +464,41 @@
     },
     {
       "year": "2026",
-      "unique_people": 27517,
-      "unique_snils": 12735,
-      "unique_fio": 14782,
-      "unique_people_ge240": 3806,
-      "unique_snils_ge240": 2935,
-      "unique_fio_ge240": 871,
-      "unique_people_noscore": 16973,
-      "unique_snils_noscore": 4860,
-      "unique_fio_noscore": 12113,
-      "records": 27732,
-      "universities": 81,
-      "regions": 38,
-      "cross_uni_people": 196,
-      "cross_uni_snils": 103,
-      "cross_uni_fio": 93,
-      "files": 87
+      "unique_people": 28960,
+      "unique_snils": 12997,
+      "unique_fio": 15963,
+      "unique_people_ge240": 3850,
+      "unique_snils_ge240": 2961,
+      "unique_fio_ge240": 889,
+      "unique_people_noscore": 18163,
+      "unique_snils_noscore": 5043,
+      "unique_fio_noscore": 13120,
+      "records": 29340,
+      "universities": 90,
+      "regions": 41,
+      "cross_uni_people": 224,
+      "cross_uni_snils": 114,
+      "cross_uni_fio": 110,
+      "files": 98
     },
     {
       "year": "unknown",
-      "unique_people": 10787,
-      "unique_snils": 4278,
-      "unique_fio": 6509,
+      "unique_people": 11646,
+      "unique_snils": 4721,
+      "unique_fio": 6925,
       "unique_people_ge240": 1464,
       "unique_snils_ge240": 1137,
       "unique_fio_ge240": 327,
-      "unique_people_noscore": 7580,
-      "unique_snils_noscore": 1898,
-      "unique_fio_noscore": 5682,
-      "records": 10789,
-      "universities": 58,
-      "regions": 33,
-      "cross_uni_people": 478,
+      "unique_people_noscore": 8439,
+      "unique_snils_noscore": 2341,
+      "unique_fio_noscore": 6098,
+      "records": 11649,
+      "universities": 67,
+      "regions": 36,
+      "cross_uni_people": 483,
       "cross_uni_snils": 425,
-      "cross_uni_fio": 53,
-      "files": 62
+      "cross_uni_fio": 58,
+      "files": 71
     },
     {
       "year": "unknown_year",
@@ -523,39 +523,39 @@
   "by_region": [
     {
       "region": "г. Москва",
-      "unique_people": 91044,
-      "unique_snils": 75864,
-      "unique_fio": 15180,
+      "unique_people": 91233,
+      "unique_snils": 75865,
+      "unique_fio": 15368,
       "unique_people_ge240": 39791,
       "unique_snils_ge240": 36762,
       "unique_fio_ge240": 3029,
-      "unique_people_noscore": 9723,
+      "unique_people_noscore": 9911,
       "unique_snils_noscore": 2487,
-      "unique_fio_noscore": 7236,
-      "records": 164769,
-      "universities": 60,
-      "cross_uni_people": 3385,
+      "unique_fio_noscore": 7424,
+      "records": 164958,
+      "universities": 64,
+      "cross_uni_people": 3398,
       "cross_uni_snils": 3253,
-      "cross_uni_fio": 132,
-      "files": 209
+      "cross_uni_fio": 145,
+      "files": 214
     },
     {
       "region": "г. Санкт-Петербург",
-      "unique_people": 53643,
+      "unique_people": 54429,
       "unique_snils": 50650,
-      "unique_fio": 2993,
+      "unique_fio": 3779,
       "unique_people_ge240": 31403,
       "unique_snils_ge240": 30931,
       "unique_fio_ge240": 472,
-      "unique_people_noscore": 4057,
+      "unique_people_noscore": 4843,
       "unique_snils_noscore": 2933,
-      "unique_fio_noscore": 1124,
-      "records": 82325,
-      "universities": 22,
-      "cross_uni_people": 3009,
+      "unique_fio_noscore": 1910,
+      "records": 83133,
+      "universities": 25,
+      "cross_uni_people": 3025,
       "cross_uni_snils": 2964,
-      "cross_uni_fio": 45,
-      "files": 73
+      "cross_uni_fio": 61,
+      "files": 80
     },
     {
       "region": "Воронежская область",
@@ -624,8 +624,8 @@
       "unique_fio_noscore": 144,
       "records": 12577,
       "universities": 1,
-      "cross_uni_people": 276,
-      "cross_uni_snils": 275,
+      "cross_uni_people": 277,
+      "cross_uni_snils": 276,
       "cross_uni_fio": 1,
       "files": 5
     },
@@ -642,28 +642,28 @@
       "unique_fio_noscore": 65,
       "records": 8057,
       "universities": 5,
-      "cross_uni_people": 263,
+      "cross_uni_people": 265,
       "cross_uni_snils": 239,
-      "cross_uni_fio": 24,
+      "cross_uni_fio": 26,
       "files": 17
     },
     {
       "region": "Ростовская область",
-      "unique_people": 7845,
-      "unique_snils": 4828,
-      "unique_fio": 3017,
+      "unique_people": 7871,
+      "unique_snils": 4852,
+      "unique_fio": 3019,
       "unique_people_ge240": 1814,
       "unique_snils_ge240": 1756,
       "unique_fio_ge240": 58,
-      "unique_people_noscore": 2456,
-      "unique_snils_noscore": 298,
-      "unique_fio_noscore": 2158,
-      "records": 20308,
-      "universities": 3,
-      "cross_uni_people": 211,
+      "unique_people_noscore": 2482,
+      "unique_snils_noscore": 322,
+      "unique_fio_noscore": 2160,
+      "records": 20334,
+      "universities": 4,
+      "cross_uni_people": 213,
       "cross_uni_snils": 184,
-      "cross_uni_fio": 27,
-      "files": 6
+      "cross_uni_fio": 29,
+      "files": 7
     },
     {
       "region": "Самарская область",
@@ -678,9 +678,9 @@
       "unique_fio_noscore": 486,
       "records": 5463,
       "universities": 4,
-      "cross_uni_people": 129,
+      "cross_uni_people": 132,
       "cross_uni_snils": 43,
-      "cross_uni_fio": 86,
+      "cross_uni_fio": 89,
       "files": 11
     },
     {
@@ -739,39 +739,39 @@
     },
     {
       "region": "Смоленская область",
-      "unique_people": 4314,
-      "unique_snils": 3304,
-      "unique_fio": 1010,
-      "unique_people_ge240": 1095,
+      "unique_people": 4596,
+      "unique_snils": 3332,
+      "unique_fio": 1264,
+      "unique_people_ge240": 1104,
       "unique_snils_ge240": 1095,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 1913,
-      "unique_snils_noscore": 903,
-      "unique_fio_noscore": 1010,
-      "records": 8790,
-      "universities": 2,
-      "cross_uni_people": 66,
+      "unique_fio_ge240": 9,
+      "unique_people_noscore": 2077,
+      "unique_snils_noscore": 931,
+      "unique_fio_noscore": 1146,
+      "records": 9072,
+      "universities": 3,
+      "cross_uni_people": 75,
       "cross_uni_snils": 50,
-      "cross_uni_fio": 16,
-      "files": 16
+      "cross_uni_fio": 25,
+      "files": 19
     },
     {
       "region": "Краснодарский край",
-      "unique_people": 3498,
-      "unique_snils": 3473,
-      "unique_fio": 25,
-      "unique_people_ge240": 1729,
-      "unique_snils_ge240": 1729,
+      "unique_people": 4210,
+      "unique_snils": 3964,
+      "unique_fio": 246,
+      "unique_people_ge240": 1752,
+      "unique_snils_ge240": 1752,
       "unique_fio_ge240": 0,
-      "unique_people_noscore": 27,
-      "unique_snils_noscore": 2,
-      "unique_fio_noscore": 25,
-      "records": 6164,
-      "universities": 4,
-      "cross_uni_people": 1117,
+      "unique_people_noscore": 582,
+      "unique_snils_noscore": 336,
+      "unique_fio_noscore": 246,
+      "records": 6877,
+      "universities": 5,
+      "cross_uni_people": 1118,
       "cross_uni_snils": 1113,
-      "cross_uni_fio": 4,
-      "files": 8
+      "cross_uni_fio": 5,
+      "files": 12
     },
     {
       "region": "Тюменская область",
@@ -793,21 +793,57 @@
     },
     {
       "region": "Новосибирская область",
-      "unique_people": 2370,
+      "unique_people": 2799,
       "unique_snils": 2200,
-      "unique_fio": 170,
+      "unique_fio": 599,
       "unique_people_ge240": 714,
       "unique_snils_ge240": 714,
       "unique_fio_ge240": 0,
-      "unique_people_noscore": 172,
+      "unique_people_noscore": 601,
       "unique_snils_noscore": 2,
-      "unique_fio_noscore": 170,
-      "records": 2991,
-      "universities": 3,
-      "cross_uni_people": 18,
+      "unique_fio_noscore": 599,
+      "records": 3425,
+      "universities": 4,
+      "cross_uni_people": 23,
       "cross_uni_snils": 15,
-      "cross_uni_fio": 3,
-      "files": 6
+      "cross_uni_fio": 8,
+      "files": 11
+    },
+    {
+      "region": "Не указан",
+      "unique_people": 2790,
+      "unique_snils": 9,
+      "unique_fio": 2781,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 2790,
+      "unique_snils_noscore": 9,
+      "unique_fio_noscore": 2781,
+      "records": 2841,
+      "universities": 6,
+      "cross_uni_people": 223,
+      "cross_uni_snils": 9,
+      "cross_uni_fio": 214,
+      "files": 15
+    },
+    {
+      "region": "Брянская область",
+      "unique_people": 2358,
+      "unique_snils": 1170,
+      "unique_fio": 1188,
+      "unique_people_ge240": 1132,
+      "unique_snils_ge240": 1114,
+      "unique_fio_ge240": 18,
+      "unique_people_noscore": 1015,
+      "unique_snils_noscore": 3,
+      "unique_fio_noscore": 1012,
+      "records": 2389,
+      "universities": 6,
+      "cross_uni_people": 882,
+      "cross_uni_snils": 866,
+      "cross_uni_fio": 16,
+      "files": 12
     },
     {
       "region": "Республика Коми",
@@ -829,39 +865,21 @@
     },
     {
       "region": "Астраханская область",
-      "unique_people": 2182,
+      "unique_people": 2199,
       "unique_snils": 2056,
-      "unique_fio": 126,
+      "unique_fio": 143,
       "unique_people_ge240": 687,
       "unique_snils_ge240": 561,
       "unique_fio_ge240": 126,
-      "unique_people_noscore": 643,
+      "unique_people_noscore": 660,
       "unique_snils_noscore": 643,
-      "unique_fio_noscore": 0,
-      "records": 2199,
-      "universities": 4,
-      "cross_uni_people": 32,
-      "cross_uni_snils": 31,
+      "unique_fio_noscore": 17,
+      "records": 2216,
+      "universities": 5,
+      "cross_uni_people": 33,
+      "cross_uni_snils": 32,
       "cross_uni_fio": 1,
-      "files": 5
-    },
-    {
-      "region": "Не указан",
-      "unique_people": 1989,
-      "unique_snils": 0,
-      "unique_fio": 1989,
-      "unique_people_ge240": 0,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 1989,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 1989,
-      "records": 2021,
-      "universities": 4,
-      "cross_uni_people": 20,
-      "cross_uni_snils": 0,
-      "cross_uni_fio": 20,
-      "files": 10
+      "files": 6
     },
     {
       "region": "Республика Адыгея",
@@ -894,28 +912,10 @@
       "unique_fio_noscore": 937,
       "records": 2320,
       "universities": 4,
-      "cross_uni_people": 295,
+      "cross_uni_people": 296,
       "cross_uni_snils": 289,
-      "cross_uni_fio": 6,
+      "cross_uni_fio": 7,
       "files": 13
-    },
-    {
-      "region": "Брянская область",
-      "unique_people": 1911,
-      "unique_snils": 1170,
-      "unique_fio": 741,
-      "unique_people_ge240": 1114,
-      "unique_snils_ge240": 1114,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 742,
-      "unique_snils_noscore": 3,
-      "unique_fio_noscore": 739,
-      "records": 1938,
-      "universities": 4,
-      "cross_uni_people": 870,
-      "cross_uni_snils": 866,
-      "cross_uni_fio": 4,
-      "files": 8
     },
     {
       "region": "Томская область",
@@ -1056,28 +1056,46 @@
       "unique_fio_noscore": 594,
       "records": 880,
       "universities": 2,
-      "cross_uni_people": 13,
+      "cross_uni_people": 14,
       "cross_uni_snils": 1,
-      "cross_uni_fio": 12,
+      "cross_uni_fio": 13,
       "files": 2
     },
     {
       "region": "Курская область",
-      "unique_people": 874,
+      "unique_people": 876,
       "unique_snils": 729,
-      "unique_fio": 145,
+      "unique_fio": 147,
       "unique_people_ge240": 603,
       "unique_snils_ge240": 562,
       "unique_fio_ge240": 41,
-      "unique_people_noscore": 106,
+      "unique_people_noscore": 108,
       "unique_snils_noscore": 53,
-      "unique_fio_noscore": 53,
-      "records": 1092,
-      "universities": 3,
-      "cross_uni_people": 99,
+      "unique_fio_noscore": 55,
+      "records": 1094,
+      "universities": 4,
+      "cross_uni_people": 100,
       "cross_uni_snils": 97,
-      "cross_uni_fio": 2,
-      "files": 18
+      "cross_uni_fio": 3,
+      "files": 19
+    },
+    {
+      "region": "Белгородская область",
+      "unique_people": 854,
+      "unique_snils": 0,
+      "unique_fio": 854,
+      "unique_people_ge240": 16,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 16,
+      "unique_people_noscore": 232,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 232,
+      "records": 1007,
+      "universities": 4,
+      "cross_uni_people": 7,
+      "cross_uni_snils": 0,
+      "cross_uni_fio": 7,
+      "files": 7
     },
     {
       "region": "Красноярский край",
@@ -1098,6 +1116,24 @@
       "files": 8
     },
     {
+      "region": "Псковская область",
+      "unique_people": 701,
+      "unique_snils": 357,
+      "unique_fio": 344,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 701,
+      "unique_snils_noscore": 357,
+      "unique_fio_noscore": 344,
+      "records": 732,
+      "universities": 1,
+      "cross_uni_people": 10,
+      "cross_uni_snils": 1,
+      "cross_uni_fio": 9,
+      "files": 6
+    },
+    {
       "region": "Пермский край",
       "unique_people": 693,
       "unique_snils": 679,
@@ -1114,24 +1150,6 @@
       "cross_uni_snils": 12,
       "cross_uni_fio": 0,
       "files": 5
-    },
-    {
-      "region": "Белгородская область",
-      "unique_people": 693,
-      "unique_snils": 0,
-      "unique_fio": 693,
-      "unique_people_ge240": 16,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 16,
-      "unique_people_noscore": 71,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 71,
-      "records": 693,
-      "universities": 2,
-      "cross_uni_people": 6,
-      "cross_uni_snils": 0,
-      "cross_uni_fio": 6,
-      "files": 4
     },
     {
       "region": "Республика Хакасия",
@@ -1164,9 +1182,9 @@
       "unique_fio_noscore": 459,
       "records": 721,
       "universities": 4,
-      "cross_uni_people": 7,
+      "cross_uni_people": 9,
       "cross_uni_snils": 0,
-      "cross_uni_fio": 7,
+      "cross_uni_fio": 9,
       "files": 6
     },
     {
@@ -1207,21 +1225,21 @@
     },
     {
       "region": "Московская область",
-      "unique_people": 482,
-      "unique_snils": 433,
+      "unique_people": 525,
+      "unique_snils": 476,
       "unique_fio": 49,
       "unique_people_ge240": 202,
       "unique_snils_ge240": 202,
       "unique_fio_ge240": 0,
-      "unique_people_noscore": 155,
-      "unique_snils_noscore": 106,
+      "unique_people_noscore": 198,
+      "unique_snils_noscore": 149,
       "unique_fio_noscore": 49,
-      "records": 519,
-      "universities": 5,
+      "records": 562,
+      "universities": 6,
       "cross_uni_people": 112,
       "cross_uni_snils": 112,
       "cross_uni_fio": 0,
-      "files": 9
+      "files": 10
     },
     {
       "region": "Тульская область",
@@ -1240,6 +1258,42 @@
       "cross_uni_snils": 5,
       "cross_uni_fio": 0,
       "files": 3
+    },
+    {
+      "region": "Ульяновская область",
+      "unique_people": 406,
+      "unique_snils": 388,
+      "unique_fio": 18,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 406,
+      "unique_snils_noscore": 388,
+      "unique_fio_noscore": 18,
+      "records": 406,
+      "universities": 2,
+      "cross_uni_people": 0,
+      "cross_uni_snils": 0,
+      "cross_uni_fio": 0,
+      "files": 6
+    },
+    {
+      "region": "Волгоградская область",
+      "unique_people": 403,
+      "unique_snils": 403,
+      "unique_fio": 0,
+      "unique_people_ge240": 28,
+      "unique_snils_ge240": 28,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 295,
+      "unique_snils_noscore": 295,
+      "unique_fio_noscore": 0,
+      "records": 664,
+      "universities": 2,
+      "cross_uni_people": 11,
+      "cross_uni_snils": 11,
+      "cross_uni_fio": 0,
+      "files": 2
     },
     {
       "region": "Чувашская Республика",
@@ -1290,46 +1344,28 @@
       "unique_fio_noscore": 114,
       "records": 376,
       "universities": 3,
-      "cross_uni_people": 6,
+      "cross_uni_people": 7,
       "cross_uni_snils": 4,
-      "cross_uni_fio": 2,
+      "cross_uni_fio": 3,
       "files": 8
     },
     {
-      "region": "Псковская область",
-      "unique_people": 357,
-      "unique_snils": 357,
-      "unique_fio": 0,
-      "unique_people_ge240": 0,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 357,
-      "unique_snils_noscore": 357,
-      "unique_fio_noscore": 0,
-      "records": 357,
-      "universities": 1,
-      "cross_uni_people": 1,
-      "cross_uni_snils": 1,
-      "cross_uni_fio": 0,
-      "files": 1
-    },
-    {
       "region": "Ивановская область",
-      "unique_people": 334,
+      "unique_people": 350,
       "unique_snils": 334,
-      "unique_fio": 0,
+      "unique_fio": 16,
       "unique_people_ge240": 213,
       "unique_snils_ge240": 213,
       "unique_fio_ge240": 0,
-      "unique_people_noscore": 0,
+      "unique_people_noscore": 16,
       "unique_snils_noscore": 0,
-      "unique_fio_noscore": 0,
-      "records": 741,
-      "universities": 1,
+      "unique_fio_noscore": 16,
+      "records": 757,
+      "universities": 2,
       "cross_uni_people": 2,
       "cross_uni_snils": 2,
       "cross_uni_fio": 0,
-      "files": 3
+      "files": 4
     },
     {
       "region": "Республика Крым",
@@ -1386,22 +1422,22 @@
       "files": 2
     },
     {
-      "region": "Волгоградская область",
-      "unique_people": 178,
-      "unique_snils": 178,
-      "unique_fio": 0,
-      "unique_people_ge240": 2,
-      "unique_snils_ge240": 2,
+      "region": "Саратовская область",
+      "unique_people": 210,
+      "unique_snils": 16,
+      "unique_fio": 194,
+      "unique_people_ge240": 7,
+      "unique_snils_ge240": 7,
       "unique_fio_ge240": 0,
-      "unique_people_noscore": 149,
-      "unique_snils_noscore": 149,
-      "unique_fio_noscore": 0,
-      "records": 439,
-      "universities": 1,
-      "cross_uni_people": 9,
+      "unique_people_noscore": 203,
+      "unique_snils_noscore": 9,
+      "unique_fio_noscore": 194,
+      "records": 226,
+      "universities": 3,
+      "cross_uni_people": 202,
       "cross_uni_snils": 9,
-      "cross_uni_fio": 0,
-      "files": 1
+      "cross_uni_fio": 193,
+      "files": 6
     },
     {
       "region": "Карачаево-Черкесская Республика",
@@ -1440,22 +1476,40 @@
       "files": 3
     },
     {
-      "region": "Свердловская область",
-      "unique_people": 152,
-      "unique_snils": 152,
-      "unique_fio": 0,
-      "unique_people_ge240": 149,
-      "unique_snils_ge240": 149,
+      "region": "Республика Ингушетия",
+      "unique_people": 158,
+      "unique_snils": 0,
+      "unique_fio": 158,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
       "unique_fio_ge240": 0,
-      "unique_people_noscore": 0,
+      "unique_people_noscore": 158,
       "unique_snils_noscore": 0,
-      "unique_fio_noscore": 0,
-      "records": 152,
-      "universities": 2,
+      "unique_fio_noscore": 158,
+      "records": 158,
+      "universities": 1,
       "cross_uni_people": 0,
       "cross_uni_snils": 0,
       "cross_uni_fio": 0,
-      "files": 2
+      "files": 1
+    },
+    {
+      "region": "Свердловская область",
+      "unique_people": 153,
+      "unique_snils": 152,
+      "unique_fio": 1,
+      "unique_people_ge240": 149,
+      "unique_snils_ge240": 149,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1,
+      "records": 153,
+      "universities": 3,
+      "cross_uni_people": 0,
+      "cross_uni_snils": 0,
+      "cross_uni_fio": 0,
+      "files": 3
     },
     {
       "region": "Удмуртская Республика",
@@ -1470,9 +1524,9 @@
       "unique_fio_noscore": 0,
       "records": 146,
       "universities": 1,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "cross_uni_snils": 0,
-      "cross_uni_fio": 1,
+      "cross_uni_fio": 2,
       "files": 1
     },
     {
@@ -1513,21 +1567,21 @@
     },
     {
       "region": "Республика Саха (Якутия)",
-      "unique_people": 97,
+      "unique_people": 109,
       "unique_snils": 97,
-      "unique_fio": 0,
+      "unique_fio": 12,
       "unique_people_ge240": 28,
       "unique_snils_ge240": 28,
       "unique_fio_ge240": 0,
-      "unique_people_noscore": 25,
+      "unique_people_noscore": 37,
       "unique_snils_noscore": 25,
-      "unique_fio_noscore": 0,
-      "records": 97,
-      "universities": 1,
+      "unique_fio_noscore": 12,
+      "records": 109,
+      "universities": 2,
       "cross_uni_people": 0,
       "cross_uni_snils": 0,
       "cross_uni_fio": 0,
-      "files": 1
+      "files": 2
     },
     {
       "region": "Нижегородская область",
@@ -1559,24 +1613,6 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 33,
       "records": 33,
-      "universities": 1,
-      "cross_uni_people": 0,
-      "cross_uni_snils": 0,
-      "cross_uni_fio": 0,
-      "files": 1
-    },
-    {
-      "region": "Ульяновская область",
-      "unique_people": 12,
-      "unique_snils": 12,
-      "unique_fio": 0,
-      "unique_people_ge240": 0,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 12,
-      "unique_snils_noscore": 12,
-      "unique_fio_noscore": 0,
-      "records": 12,
       "universities": 1,
       "cross_uni_people": 0,
       "cross_uni_snils": 0,
@@ -1638,24 +1674,6 @@
       "files": 1
     },
     {
-      "region": "Саратовская область",
-      "unique_people": 7,
-      "unique_snils": 7,
-      "unique_fio": 0,
-      "unique_people_ge240": 7,
-      "unique_snils_ge240": 7,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 0,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 0,
-      "records": 7,
-      "universities": 1,
-      "cross_uni_people": 0,
-      "cross_uni_snils": 0,
-      "cross_uni_fio": 0,
-      "files": 1
-    },
-    {
       "region": "Ленинградская область",
       "unique_people": 4,
       "unique_snils": 0,
@@ -1694,54 +1712,54 @@
   ],
   "by_doc_type": {
     "приказ": {
-      "files_unique": 209,
-      "universities": 102,
-      "regions": 36,
-      "records": 97973,
-      "rows_ge240": 24747,
-      "fio_occ": 35180,
+      "files_unique": 226,
+      "universities": 112,
+      "regions": 38,
+      "records": 100245,
+      "rows_ge240": 24782,
+      "fio_occ": 36452,
       "fio_init_occ": 7,
-      "snils_occ": 62787,
-      "unique_snils": 58833,
-      "unique_fio_full": 34883,
+      "snils_occ": 63787,
+      "unique_snils": 59833,
+      "unique_fio_full": 35962,
       "unique_fio_init": 7,
-      "unique_fio_total": 34890,
-      "unique_people": 93723,
-      "unique_snils_ge240": 16502,
-      "unique_fio_ge240": 4687,
-      "unique_people_ge240": 21189,
-      "unique_snils_noscore": 13527,
-      "unique_fio_noscore": 17824,
-      "unique_people_noscore": 31351,
+      "unique_fio_total": 35969,
+      "unique_people": 95802,
+      "unique_snils_ge240": 16528,
+      "unique_fio_ge240": 4696,
+      "unique_people_ge240": 21224,
+      "unique_snils_noscore": 14334,
+      "unique_fio_noscore": 18788,
+      "unique_people_noscore": 33122,
       "cross_uni_snils": 178,
-      "cross_uni_fio": 111,
-      "cross_uni_people": 289,
+      "cross_uni_fio": 116,
+      "cross_uni_people": 294,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
     "конкурсный": {
-      "files_unique": 159,
-      "universities": 100,
-      "regions": 45,
-      "records": 24853,
-      "rows_ge240": 3254,
-      "fio_occ": 14016,
-      "fio_init_occ": 3,
-      "snils_occ": 10834,
-      "unique_snils": 9983,
-      "unique_fio_full": 13365,
-      "unique_fio_init": 3,
-      "unique_fio_total": 13368,
-      "unique_people": 23351,
-      "unique_snils_ge240": 1836,
-      "unique_fio_ge240": 1345,
-      "unique_people_ge240": 3181,
-      "unique_snils_noscore": 4990,
-      "unique_fio_noscore": 11525,
-      "unique_people_noscore": 16515,
-      "cross_uni_snils": 24,
-      "cross_uni_fio": 34,
-      "cross_uni_people": 58,
+      "files_unique": 202,
+      "universities": 122,
+      "regions": 50,
+      "records": 28080,
+      "rows_ge240": 3295,
+      "fio_occ": 17026,
+      "fio_init_occ": 13,
+      "snils_occ": 11041,
+      "unique_snils": 10181,
+      "unique_fio_full": 16113,
+      "unique_fio_init": 8,
+      "unique_fio_total": 16121,
+      "unique_people": 26302,
+      "unique_snils_ge240": 1859,
+      "unique_fio_ge240": 1363,
+      "unique_people_ge240": 3222,
+      "unique_snils_noscore": 5144,
+      "unique_fio_noscore": 14105,
+      "unique_people_noscore": 19249,
+      "cross_uni_snils": 33,
+      "cross_uni_fio": 234,
+      "cross_uni_people": 267,
       "ocr_pages": 0,
       "ocr_pending_files": 0
     },
@@ -1801,14 +1819,14 @@
           "vuz_short": "ВоенМех",
           "vuz_full": "БГТУ «ВОЕНМЕХ» им. Д.Ф. Устинова",
           "unique_people": 7994,
-          "cross_uni_people": 1056
+          "cross_uni_people": 1060
         },
         {
           "cid": "mai.ru",
           "vuz_short": "МАИ",
           "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Московский авиационный институт (национальный исследовательский университет)\"",
           "unique_people": 22058,
-          "cross_uni_people": 1041
+          "cross_uni_people": 1049
         },
         {
           "cid": "kubsu.ru",
@@ -1864,14 +1882,14 @@
           "vuz_short": "СевГУ",
           "vuz_full": "Севастопольский государственный университет",
           "unique_people": 11354,
-          "cross_uni_people": 276
+          "cross_uni_people": 277
         },
         {
           "cid": "rsuh.ru",
           "vuz_short": "РГГУ",
           "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Российский государственный гуманитарный университет\"",
           "unique_people": 17330,
-          "cross_uni_people": 266
+          "cross_uni_people": 267
         },
         {
           "cid": "ghpa.ru",
@@ -3061,7 +3079,7 @@
           "vuz_short": "МАИ",
           "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Московский авиационный институт (национальный исследовательский университет)\"",
           "unique_people": 22058,
-          "cross_uni_people": 1041
+          "cross_uni_people": 1049
         },
         {
           "cid": "mirea.ru",
@@ -3075,7 +3093,7 @@
           "vuz_short": "РГГУ",
           "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Российский государственный гуманитарный университет\"",
           "unique_people": 17330,
-          "cross_uni_people": 266
+          "cross_uni_people": 267
         },
         {
           "cid": "chesu.ru",
@@ -3089,7 +3107,7 @@
           "vuz_short": "СевГУ",
           "vuz_full": "Севастопольский государственный университет",
           "unique_people": 11354,
-          "cross_uni_people": 276
+          "cross_uni_people": 277
         },
         {
           "cid": "spbgik.ru",
@@ -3103,7 +3121,7 @@
           "vuz_short": "ВоенМех",
           "vuz_full": "БГТУ «ВОЕНМЕХ» им. Д.Ф. Устинова",
           "unique_people": 7994,
-          "cross_uni_people": 1056
+          "cross_uni_people": 1060
         },
         {
           "cid": "rsmu.ru",
@@ -3138,14 +3156,14 @@
           "vuz_short": "Ставропольский государственный аграрный ун",
           "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Ставропольский государственный аграрный университет\"",
           "unique_people": 5656,
-          "cross_uni_people": 37
+          "cross_uni_people": 39
         },
         {
           "cid": "mpgu.su",
           "vuz_short": "МПГУ",
           "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Московский педагогический государственный университет\"",
           "unique_people": 5312,
-          "cross_uni_people": 132
+          "cross_uni_people": 133
         }
       ],
       "cells": [
@@ -4345,6 +4363,50 @@
         "pct": 100.0
       },
       {
+        "file": "data/russia_xlsx/news2.ssla.ru_2020_competitive_list.xlsx",
+        "cid": "ssla.ru",
+        "year": "2020",
+        "people": 101,
+        "matched_file": "data/russia_xlsx/sgap.ru_2020_competitive_list.xlsx",
+        "matched_cid": "sgap.ru",
+        "matched_year": "2020",
+        "overlap": 101,
+        "pct": 100.0
+      },
+      {
+        "file": "data/russia_xlsx/sgap.ru_2020_competitive_list.xlsx",
+        "cid": "sgap.ru",
+        "year": "2020",
+        "people": 101,
+        "matched_file": "data/russia_xlsx/news2.ssla.ru_2020_competitive_list.xlsx",
+        "matched_cid": "ssla.ru",
+        "matched_year": "2020",
+        "overlap": 101,
+        "pct": 100.0
+      },
+      {
+        "file": "data/russia_xlsx/news2.ssla.ru_2019_competitive_list.xlsx",
+        "cid": "ssla.ru",
+        "year": "2019",
+        "people": 98,
+        "matched_file": "data/russia_xlsx/sgap.ru_2019_competitive_list.xlsx",
+        "matched_cid": "sgap.ru",
+        "matched_year": "2019",
+        "overlap": 98,
+        "pct": 100.0
+      },
+      {
+        "file": "data/russia_xlsx/sgap.ru_2019_competitive_list.xlsx",
+        "cid": "sgap.ru",
+        "year": "2019",
+        "people": 98,
+        "matched_file": "data/russia_xlsx/news2.ssla.ru_2019_competitive_list.xlsx",
+        "matched_cid": "ssla.ru",
+        "matched_year": "2019",
+        "overlap": 98,
+        "pct": 100.0
+      },
+      {
         "file": "data/partner_xlsx/Дубна_2023_объединённый.xlsx",
         "cid": "uni-dubna.ru",
         "year": "2023",
@@ -4386,6 +4448,28 @@
         "matched_cid": "magtu.ru",
         "matched_year": "2022",
         "overlap": 11,
+        "pct": 100.0
+      },
+      {
+        "file": "data/russia_xlsx/news2.ssla.ru_2025_competitive_list.xlsx",
+        "cid": "ssla.ru",
+        "year": "2025",
+        "people": 10,
+        "matched_file": "data/russia_xlsx/sgap.ru_2025_competitive_list.xlsx",
+        "matched_cid": "sgap.ru",
+        "matched_year": "2025",
+        "overlap": 10,
+        "pct": 100.0
+      },
+      {
+        "file": "data/russia_xlsx/sgap.ru_2025_competitive_list.xlsx",
+        "cid": "sgap.ru",
+        "year": "2025",
+        "people": 10,
+        "matched_file": "data/russia_xlsx/news2.ssla.ru_2025_competitive_list.xlsx",
+        "matched_cid": "ssla.ru",
+        "matched_year": "2025",
+        "overlap": 10,
         "pct": 100.0
       },
       {
@@ -4804,21 +4888,21 @@
         "count": 182
       },
       {
+        "cid": "vepi.ru",
+        "year": "2026",
+        "subset": "data/russia_xlsx/oskol.vepi.ru_2026_order.xlsx",
+        "superset": "data/russia_xlsx/vepi.ru_2026_order.xlsx",
+        "count": 153
+      },
+      {
         "cid": "bashgmu.ru",
         "year": "2024",
         "subset": "data/russia_xlsx/bashgmu.ru_2024_order.xlsx",
         "superset": "data/partner_xlsx/БашГМУ_Уфа_2024_все.xlsx",
         "count": 148
-      },
-      {
-        "cid": "smolgu.ru",
-        "year": "2023",
-        "subset": "data/partner_xlsx/СмолГУ_2023_объединённый.xlsx",
-        "superset": "data/partner_xlsx/СмолГУ_Смоленск_2023_все.xlsx",
-        "count": 132
       }
     ],
-    "subset_pairs_total": 85,
+    "subset_pairs_total": 86,
     "same_uy_overlaps_top": [
       {
         "cid": "mirea.ru",
@@ -5091,7 +5175,7 @@
         "cross_slice": 423
       }
     ],
-    "same_uy_overlaps_total": 86,
+    "same_uy_overlaps_total": 87,
     "ocr_files": [],
     "unmapped_regions": [
       {
@@ -5105,11 +5189,31 @@
         ]
       },
       {
-        "cid": "eng.pskgu.ru",
-        "vuz_short": "Pskov State University",
-        "vuz_full": "Pskov State University",
+        "cid": "pnzgu.ru",
+        "vuz_short": "Penza State University",
+        "vuz_full": "Penza State University",
         "files_count": 5,
-        "unique_people": 344,
+        "unique_people": 662,
+        "slices": [
+          "russia"
+        ]
+      },
+      {
+        "cid": "samgtu.ru",
+        "vuz_short": "samgtu.ru",
+        "vuz_full": "samgtu.ru",
+        "files_count": 1,
+        "unique_people": 280,
+        "slices": [
+          "russia"
+        ]
+      },
+      {
+        "cid": "sgap.ru",
+        "vuz_short": "Saratov State Academy of Law",
+        "vuz_full": "Saratov State Academy of Law",
+        "files_count": 4,
+        "unique_people": 202,
         "slices": [
           "russia"
         ]
@@ -5226,6 +5330,10 @@
     ],
     "fio": [
       {
+        "pair": "sgap.ru <-> ssla.ru",
+        "count": 188
+      },
+      {
         "pair": "bashgmu.ru <-> samsmu.ru",
         "count": 41
       },
@@ -5258,6 +5366,10 @@
         "count": 3
       },
       {
+        "pair": "mai.ru <-> smtu.ru",
+        "count": 3
+      },
+      {
         "pair": "cchgeu.ru <-> mai.ru",
         "count": 3
       },
@@ -5276,14 +5388,6 @@
       {
         "pair": "mrsu.ru <-> smolgu.ru",
         "count": 3
-      },
-      {
-        "pair": "stgau.ru <-> voenmeh.ru",
-        "count": 3
-      },
-      {
-        "pair": "guz.ru <-> mai.ru",
-        "count": 2
       }
     ]
   },
@@ -5404,7 +5508,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1204,
       "records": 34271,
-      "cross_uni_people": 1041,
+      "cross_uni_people": 1049,
       "files_count": 11,
       "size_bytes": 1494631,
       "size_str": "1.43 МБ",
@@ -5484,7 +5588,7 @@
       "unique_snils_noscore": 444,
       "unique_fio_noscore": 210,
       "records": 35528,
-      "cross_uni_people": 266,
+      "cross_uni_people": 267,
       "files_count": 22,
       "size_bytes": 1294008,
       "size_str": "1.23 МБ",
@@ -5571,7 +5675,7 @@
       "unique_snils_noscore": 341,
       "unique_fio_noscore": 144,
       "records": 12577,
-      "cross_uni_people": 276,
+      "cross_uni_people": 277,
       "files_count": 5,
       "size_bytes": 469596,
       "size_str": "458.6 КБ",
@@ -5652,7 +5756,7 @@
       "unique_snils_noscore": 312,
       "unique_fio_noscore": 23,
       "records": 8302,
-      "cross_uni_people": 1056,
+      "cross_uni_people": 1060,
       "files_count": 6,
       "size_bytes": 382160,
       "size_str": "373.2 КБ",
@@ -5847,7 +5951,7 @@
       "unique_snils_noscore": 3222,
       "unique_fio_noscore": 2,
       "records": 5685,
-      "cross_uni_people": 37,
+      "cross_uni_people": 39,
       "files_count": 6,
       "size_bytes": 281619,
       "size_str": "275.0 КБ",
@@ -5888,7 +5992,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1728,
       "records": 12394,
-      "cross_uni_people": 132,
+      "cross_uni_people": 133,
       "files_count": 8,
       "size_bytes": 578424,
       "size_str": "564.9 КБ",
@@ -6010,7 +6114,7 @@
       "unique_snils_noscore": 903,
       "unique_fio_noscore": 981,
       "records": 8760,
-      "cross_uni_people": 66,
+      "cross_uni_people": 69,
       "files_count": 15,
       "size_bytes": 397312,
       "size_str": "388.0 КБ",
@@ -6314,7 +6418,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 2142,
       "records": 2320,
-      "cross_uni_people": 17,
+      "cross_uni_people": 19,
       "files_count": 2,
       "size_bytes": 111992,
       "size_str": "109.4 КБ",
@@ -6696,7 +6800,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
       "records": 2482,
-      "cross_uni_people": 25,
+      "cross_uni_people": 26,
       "files_count": 5,
       "size_bytes": 141183,
       "size_str": "137.9 КБ",
@@ -7187,7 +7291,7 @@
       "unique_snils_noscore": 193,
       "unique_fio_noscore": 871,
       "records": 1172,
-      "cross_uni_people": 7,
+      "cross_uni_people": 8,
       "files_count": 6,
       "size_bytes": 84936,
       "size_str": "82.9 КБ",
@@ -7345,7 +7449,7 @@
       "unique_snils_noscore": 86,
       "unique_fio_noscore": 0,
       "records": 1060,
-      "cross_uni_people": 22,
+      "cross_uni_people": 23,
       "files_count": 2,
       "size_bytes": 53473,
       "size_str": "52.2 КБ",
@@ -7381,7 +7485,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
       "records": 1054,
-      "cross_uni_people": 81,
+      "cross_uni_people": 84,
       "files_count": 1,
       "size_bytes": 64693,
       "size_str": "63.2 КБ",
@@ -7685,6 +7789,82 @@
       "source_url": "https://www.nsmu.ru/abiturient/"
     },
     {
+      "cid": "kgik1966.ru",
+      "vuz_short": "Краснодарский государственный институт кул",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Краснодарский государственный институт культуры\"",
+      "region": "Краснодарский край",
+      "regions": [
+        "Краснодарский край"
+      ],
+      "years": [
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "year_range": "2023–2025",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "unique_people": 712,
+      "unique_snils": 491,
+      "unique_fio": 221,
+      "unique_people_ge240": 23,
+      "unique_snils_ge240": 23,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 555,
+      "unique_snils_noscore": 334,
+      "unique_fio_noscore": 221,
+      "records": 713,
+      "cross_uni_people": 1,
+      "files_count": 4,
+      "size_bytes": 52368,
+      "size_str": "51.1 КБ",
+      "source_url": "https://kgik1966.ru/"
+    },
+    {
+      "cid": "pskgu.ru",
+      "vuz_short": "Pskov State University",
+      "vuz_full": "Pskov State University",
+      "region": "Псковская область",
+      "regions": [
+        "Псковская область"
+      ],
+      "years": [
+        "2019",
+        "2021",
+        "2025",
+        "2026"
+      ],
+      "year_range": "2019–2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "unique_people": 701,
+      "unique_snils": 357,
+      "unique_fio": 344,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 701,
+      "unique_snils_noscore": 357,
+      "unique_fio_noscore": 344,
+      "records": 732,
+      "cross_uni_people": 10,
+      "files_count": 6,
+      "size_bytes": 64572,
+      "size_str": "63.1 КБ",
+      "source_url": "https://pskgu.ru/"
+    },
+    {
       "cid": "belgau.ru",
       "vuz_short": "Белгородский государственный аграрный унив",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Белгородский государственный аграрный университет имени В.Я. Горина»",
@@ -7716,7 +7896,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 57,
       "records": 679,
-      "cross_uni_people": 6,
+      "cross_uni_people": 7,
       "files_count": 3,
       "size_bytes": 50779,
       "size_str": "49.6 КБ",
@@ -7757,6 +7937,42 @@
       "size_bytes": 45139,
       "size_str": "44.1 КБ",
       "source_url": "https://kpfu.ru/"
+    },
+    {
+      "cid": "pnzgu.ru",
+      "vuz_short": "Penza State University",
+      "vuz_full": "Penza State University",
+      "region": "",
+      "regions": [],
+      "years": [
+        "2019",
+        "2023",
+        "2024",
+        "2026"
+      ],
+      "year_range": "2019–2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "unique_people": 662,
+      "unique_snils": 0,
+      "unique_fio": 662,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 662,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 662,
+      "records": 697,
+      "cross_uni_people": 4,
+      "files_count": 5,
+      "size_bytes": 60488,
+      "size_str": "59.1 КБ",
+      "source_url": "https://pnzgu.ru/"
     },
     {
       "cid": "khsu.ru",
@@ -7975,7 +8191,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 594,
       "records": 594,
-      "cross_uni_people": 12,
+      "cross_uni_people": 13,
       "files_count": 1,
       "size_bytes": 33090,
       "size_str": "32.3 КБ",
@@ -8008,7 +8224,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 591,
       "records": 593,
-      "cross_uni_people": 3,
+      "cross_uni_people": 4,
       "files_count": 1,
       "size_bytes": 32953,
       "size_str": "32.2 КБ",
@@ -8198,6 +8414,41 @@
       "size_bytes": 38978,
       "size_str": "38.1 КБ",
       "source_url": "https://www.tstu.ru/"
+    },
+    {
+      "cid": "smtu.ru",
+      "vuz_short": "Санкт-Петербургский государственный морско",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Санкт-Петербургский государственный морской технический университет»",
+      "region": "г. Санкт-Петербург",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "years": [
+        "2020"
+      ],
+      "year_range": "2020",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 550,
+      "unique_snils": 0,
+      "unique_fio": 550,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 550,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 550,
+      "records": 550,
+      "cross_uni_people": 9,
+      "files_count": 1,
+      "size_bytes": 32883,
+      "size_str": "32.1 КБ",
+      "source_url": "https://smtu.ru/"
     },
     {
       "cid": "nosu.ru",
@@ -8599,7 +8850,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 438,
       "records": 538,
-      "cross_uni_people": 7,
+      "cross_uni_people": 9,
       "files_count": 3,
       "size_bytes": 42937,
       "size_str": "41.9 КБ",
@@ -8644,6 +8895,43 @@
       "source_url": "https://samgups.ru/"
     },
     {
+      "cid": "oreluniver.ru",
+      "vuz_short": "Орловский государственный университет имен",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Орловский государственный университет имени И.С. Тургенева»",
+      "region": "Брянская область",
+      "regions": [
+        "Брянская область"
+      ],
+      "years": [
+        "2019",
+        "2021",
+        "2026"
+      ],
+      "year_range": "2019–2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 445,
+      "unique_snils": 0,
+      "unique_fio": 445,
+      "unique_people_ge240": 18,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 18,
+      "unique_people_noscore": 271,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 271,
+      "records": 447,
+      "cross_uni_people": 12,
+      "files_count": 3,
+      "size_bytes": 37894,
+      "size_str": "37.0 КБ",
+      "source_url": "https://oreluniver.ru/"
+    },
+    {
       "cid": "chelsma.ru",
       "vuz_short": "ЮУГМУ",
       "vuz_full": "Южно-Уральский государственный медицинский университет",
@@ -8677,6 +8965,45 @@
       "size_bytes": 16203,
       "size_str": "15.8 КБ",
       "source_url": "https://chelsma.ru/"
+    },
+    {
+      "cid": "nstu.ru",
+      "vuz_short": "Новосибирский государственный технический",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Новосибирский государственный технический университет»",
+      "region": "Новосибирская область",
+      "regions": [
+        "Новосибирская область"
+      ],
+      "years": [
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "year_range": "2022–2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 429,
+      "unique_snils": 0,
+      "unique_fio": 429,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 429,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 429,
+      "records": 434,
+      "cross_uni_people": 5,
+      "files_count": 5,
+      "size_bytes": 46781,
+      "size_str": "45.7 КБ",
+      "source_url": "https://nstu.ru/"
     },
     {
       "cid": "tsput.ru",
@@ -8746,7 +9073,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 419,
       "records": 419,
-      "cross_uni_people": 6,
+      "cross_uni_people": 7,
       "files_count": 1,
       "size_bytes": 28023,
       "size_str": "27.4 КБ",
@@ -8820,6 +9147,45 @@
       "size_bytes": 24789,
       "size_str": "24.2 КБ",
       "source_url": "https://mauniver.ru/"
+    },
+    {
+      "cid": "ulsu.ru",
+      "vuz_short": "Ульяновский государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Ульяновский государственный университет»",
+      "region": "Ульяновская область",
+      "regions": [
+        "Ульяновская область"
+      ],
+      "years": [
+        "2020",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "year_range": "2020–2025",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "unique_people": 394,
+      "unique_snils": 376,
+      "unique_fio": 18,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 394,
+      "unique_snils_noscore": 376,
+      "unique_fio_noscore": 18,
+      "records": 394,
+      "cross_uni_people": 0,
+      "files_count": 5,
+      "size_bytes": 42383,
+      "size_str": "41.4 КБ",
+      "source_url": "https://ulsu.ru/"
     },
     {
       "cid": "rhga.ru",
@@ -8962,41 +9328,6 @@
       "source_url": "https://rmat.ru/"
     },
     {
-      "cid": "pskgu.ru",
-      "vuz_short": "Pskov State University",
-      "vuz_full": "Pskov State University",
-      "region": "Псковская область",
-      "regions": [
-        "Псковская область"
-      ],
-      "years": [
-        "2026"
-      ],
-      "year_range": "2026",
-      "slices": [
-        "russia"
-      ],
-      "types": [
-        "Конкурсный список"
-      ],
-      "ident": "СНИЛС",
-      "unique_people": 357,
-      "unique_snils": 357,
-      "unique_fio": 0,
-      "unique_people_ge240": 0,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 357,
-      "unique_snils_noscore": 357,
-      "unique_fio_noscore": 0,
-      "records": 357,
-      "cross_uni_people": 1,
-      "files_count": 1,
-      "size_bytes": 18947,
-      "size_str": "18.5 КБ",
-      "source_url": "https://pskgu.ru/"
-    },
-    {
       "cid": "viu-online.ru",
       "vuz_short": "Владикавказский институт управления",
       "vuz_full": "Частное образовательное учреждение высшего образования \"Владикавказский институт управления\"",
@@ -9106,42 +9437,6 @@
       "size_bytes": 17464,
       "size_str": "17.1 КБ",
       "source_url": "https://www.nibmoscow.ru/"
-    },
-    {
-      "cid": "eng.pskgu.ru",
-      "vuz_short": "Pskov State University",
-      "vuz_full": "Pskov State University",
-      "region": "",
-      "regions": [],
-      "years": [
-        "2019",
-        "2021",
-        "2025",
-        "2026"
-      ],
-      "year_range": "2019–2026",
-      "slices": [
-        "russia"
-      ],
-      "types": [
-        "Конкурсный список"
-      ],
-      "ident": "ФИО",
-      "unique_people": 344,
-      "unique_snils": 0,
-      "unique_fio": 344,
-      "unique_people_ge240": 0,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 344,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 344,
-      "records": 375,
-      "cross_uni_people": 7,
-      "files_count": 5,
-      "size_bytes": 45625,
-      "size_str": "44.6 КБ",
-      "source_url": "https://eng.pskgu.ru/"
     },
     {
       "cid": "dashkova.ru",
@@ -9463,6 +9758,76 @@
       "source_url": "https://www.mordgpi.ru/"
     },
     {
+      "cid": "sgsha.ru",
+      "vuz_short": "Смоленская государственная сельскохозяйств",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Смоленская государственная сельскохозяйственная академия»",
+      "region": "Смоленская область",
+      "regions": [
+        "Смоленская область"
+      ],
+      "years": [
+        "2025",
+        "2026"
+      ],
+      "year_range": "2025–2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Приказ о зачислении",
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "unique_people": 282,
+      "unique_snils": 28,
+      "unique_fio": 254,
+      "unique_people_ge240": 9,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 9,
+      "unique_people_noscore": 164,
+      "unique_snils_noscore": 28,
+      "unique_fio_noscore": 136,
+      "records": 282,
+      "cross_uni_people": 6,
+      "files_count": 3,
+      "size_bytes": 30451,
+      "size_str": "29.7 КБ",
+      "source_url": "https://sgsha.ru/"
+    },
+    {
+      "cid": "samgtu.ru",
+      "vuz_short": "samgtu.ru",
+      "vuz_full": "samgtu.ru",
+      "region": "",
+      "regions": [],
+      "years": [
+        "2026"
+      ],
+      "year_range": "2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 280,
+      "unique_snils": 0,
+      "unique_fio": 280,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 280,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 280,
+      "records": 280,
+      "cross_uni_people": 3,
+      "files_count": 1,
+      "size_bytes": 18980,
+      "size_str": "18.5 КБ",
+      "source_url": "https://samgtu.ru/"
+    },
+    {
       "cid": "narfu.ru",
       "vuz_short": "САФУ",
       "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования «Северный (Арктический) федеральный университет имени М. В. Ломоносова».",
@@ -9713,6 +10078,41 @@
       "source_url": "https://gorskigau.com/"
     },
     {
+      "cid": "volgmed.ru",
+      "vuz_short": "Волгоградский государственный медицинский",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Волгоградский государственный медицинский университет» Министерства здравоохранения Российской Федерации",
+      "region": "Волгоградская область",
+      "regions": [
+        "Волгоградская область"
+      ],
+      "years": [
+        "2026"
+      ],
+      "year_range": "2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "unique_people": 225,
+      "unique_snils": 225,
+      "unique_fio": 0,
+      "unique_people_ge240": 26,
+      "unique_snils_ge240": 26,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 146,
+      "unique_snils_noscore": 146,
+      "unique_fio_noscore": 0,
+      "records": 225,
+      "cross_uni_people": 2,
+      "files_count": 1,
+      "size_bytes": 14449,
+      "size_str": "14.1 КБ",
+      "source_url": "https://volgmed.ru/"
+    },
+    {
       "cid": "lspu-lipetsk.ru",
       "vuz_short": "Lipetsk State Pedagogical University",
       "vuz_full": "Lipetsk State Pedagogical University",
@@ -9895,6 +10295,80 @@
       "source_url": "https://msal.ru/"
     },
     {
+      "cid": "sgap.ru",
+      "vuz_short": "Saratov State Academy of Law",
+      "vuz_full": "Saratov State Academy of Law",
+      "region": "",
+      "regions": [],
+      "years": [
+        "2019",
+        "2020",
+        "2025",
+        "2026"
+      ],
+      "year_range": "2019–2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "unique_people": 202,
+      "unique_snils": 9,
+      "unique_fio": 193,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 202,
+      "unique_snils_noscore": 9,
+      "unique_fio_noscore": 193,
+      "records": 218,
+      "cross_uni_people": 202,
+      "files_count": 4,
+      "size_bytes": 32350,
+      "size_str": "31.6 КБ",
+      "source_url": "https://sgap.ru/"
+    },
+    {
+      "cid": "ssla.ru",
+      "vuz_short": "Саратовская государственная юридическая ак",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Саратовская государственная юридическая академия\"",
+      "region": "Саратовская область",
+      "regions": [
+        "Саратовская область"
+      ],
+      "years": [
+        "2019",
+        "2020",
+        "2025",
+        "2026"
+      ],
+      "year_range": "2019–2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "unique_people": 202,
+      "unique_snils": 9,
+      "unique_fio": 193,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 202,
+      "unique_snils_noscore": 9,
+      "unique_fio_noscore": 193,
+      "records": 218,
+      "cross_uni_people": 202,
+      "files_count": 4,
+      "size_bytes": 32354,
+      "size_str": "31.6 КБ",
+      "source_url": "https://news2.ssla.ru/"
+    },
+    {
       "cid": "dv-art.ru",
       "vuz_short": "Дальневосточный государственный институт и",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Дальневосточный государственный институт искусств»",
@@ -9973,6 +10447,44 @@
       "size_bytes": 77240,
       "size_str": "75.4 КБ",
       "source_url": "https://kursksu.ru/"
+    },
+    {
+      "cid": "spbti.ru",
+      "vuz_short": "Санкт-Петербургский государственный технол",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Санкт-Петербургский государственный технологический институт (технический университет)»",
+      "region": "г. Санкт-Петербург",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "years": [
+        "2019",
+        "2020",
+        "2022",
+        "2024"
+      ],
+      "year_range": "2019–2024",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 193,
+      "unique_snils": 0,
+      "unique_fio": 193,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 193,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 193,
+      "records": 212,
+      "cross_uni_people": 3,
+      "files_count": 4,
+      "size_bytes": 33660,
+      "size_str": "32.9 КБ",
+      "source_url": "https://spbti.ru/"
     },
     {
       "cid": "sfga.ru",
@@ -10224,6 +10736,41 @@
       "source_url": "https://rsreu.ru/"
     },
     {
+      "cid": "inggu.ru",
+      "vuz_short": "Ингушский государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Ингушский государственный университет»",
+      "region": "Республика Ингушетия",
+      "regions": [
+        "Республика Ингушетия"
+      ],
+      "years": [
+        "2025"
+      ],
+      "year_range": "2025",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 158,
+      "unique_snils": 0,
+      "unique_fio": 158,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 158,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 158,
+      "records": 158,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 12945,
+      "size_str": "12.6 КБ",
+      "source_url": "https://inggu.ru/"
+    },
+    {
       "cid": "ouep.ru",
       "vuz_short": "Открытый университет экономики, управления",
       "vuz_full": "Автономная некоммерческая организация высшего образования \"Открытый университет экономики, управления и права\"",
@@ -10259,6 +10806,41 @@
       "size_bytes": 16917,
       "size_str": "16.5 КБ",
       "source_url": "https://ouep.ru/"
+    },
+    {
+      "cid": "vepi.ru",
+      "vuz_short": "образовательная организация высшего образо",
+      "vuz_full": "Автономная некоммерческая образовательная организация высшего образования \"Воронежский экономико-правовой институт\"",
+      "region": "Белгородская область",
+      "regions": [
+        "Белгородская область"
+      ],
+      "years": [
+        "2026"
+      ],
+      "year_range": "2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "unique_people": 153,
+      "unique_snils": 0,
+      "unique_fio": 153,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 153,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 153,
+      "records": 306,
+      "cross_uni_people": 0,
+      "files_count": 2,
+      "size_bytes": 25918,
+      "size_str": "25.3 КБ",
+      "source_url": "https://oskol.vepi.ru/"
     },
     {
       "cid": "mgsu.ru",
@@ -10325,7 +10907,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 150,
       "records": 150,
-      "cross_uni_people": 1,
+      "cross_uni_people": 3,
       "files_count": 2,
       "size_bytes": 18533,
       "size_str": "18.1 КБ",
@@ -10394,7 +10976,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 148,
       "records": 148,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "files_count": 1,
       "size_bytes": 12255,
       "size_str": "12.0 КБ",
@@ -10427,7 +11009,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
       "records": 146,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "files_count": 1,
       "size_bytes": 13569,
       "size_str": "13.3 КБ",
@@ -10500,7 +11082,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 139,
       "records": 139,
-      "cross_uni_people": 3,
+      "cross_uni_people": 4,
       "files_count": 1,
       "size_bytes": 12649,
       "size_str": "12.4 КБ",
@@ -10686,6 +11268,39 @@
       "size_bytes": 12197,
       "size_str": "11.9 КБ",
       "source_url": "https://pgups.ru/"
+    },
+    {
+      "cid": "privlaw.ru",
+      "vuz_short": "научное учреждение \"Исследовательский цент",
+      "vuz_full": "Федеральное государственное бюджетное научное учреждение \"Исследовательский центр частного права имени С.С. Алексеева при Президенте Российской Федерации\"",
+      "region": "г. Москва",
+      "regions": [
+        "г. Москва"
+      ],
+      "years": [],
+      "year_range": "—",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 131,
+      "unique_snils": 0,
+      "unique_fio": 131,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 131,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 131,
+      "records": 131,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 12188,
+      "size_str": "11.9 КБ",
+      "source_url": "https://privlaw.ru/"
     },
     {
       "cid": "astgmu.ru",
@@ -11404,7 +12019,7 @@
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 82,
       "records": 82,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "files_count": 1,
       "size_bytes": 9520,
       "size_str": "9.3 КБ",
@@ -11805,6 +12420,39 @@
       "source_url": "https://kgau.ru/"
     },
     {
+      "cid": "nid-design.org",
+      "vuz_short": "Национальный Институт Дизайна",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Национальный Институт Дизайна\"",
+      "region": "г. Москва",
+      "regions": [
+        "г. Москва"
+      ],
+      "years": [],
+      "year_range": "—",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "unique_people": 46,
+      "unique_snils": 0,
+      "unique_fio": 46,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 46,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 46,
+      "records": 46,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 7709,
+      "size_str": "7.5 КБ",
+      "source_url": "https://nid-design.org/"
+    },
+    {
       "cid": "tatngpi.ru",
       "vuz_short": "Набережночелнинский государственный педаго",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Набережночелнинский государственный педагогический университет»",
@@ -11836,6 +12484,42 @@
       "size_bytes": 7753,
       "size_str": "7.6 КБ",
       "source_url": "https://tatngpi.ru/"
+    },
+    {
+      "cid": "gup.ru",
+      "vuz_short": "профессионального образования \"Санкт-Петер",
+      "vuz_full": "Негосударственное образовательное учреждение высшего профессионального образования \"Санкт-Петербургский Гуманитарный университет профсоюзов\"",
+      "region": "г. Санкт-Петербург",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "years": [
+        "2020",
+        "2021"
+      ],
+      "year_range": "2020–2021",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 45,
+      "unique_snils": 0,
+      "unique_fio": 45,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 45,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 45,
+      "records": 46,
+      "cross_uni_people": 0,
+      "files_count": 2,
+      "size_bytes": 13358,
+      "size_str": "13.0 КБ",
+      "source_url": "https://gup.ru/"
     },
     {
       "cid": "spbgau.ru",
@@ -11943,6 +12627,39 @@
       "size_bytes": 7999,
       "size_str": "7.8 КБ",
       "source_url": "https://mtkspb.ru/"
+    },
+    {
+      "cid": "xn--h1aamx9c.xn--p1ai",
+      "vuz_short": "Институт информационных технологий экономи",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Институт информационных технологий экономики и менеджмента\"",
+      "region": "Московская область",
+      "regions": [
+        "Московская область"
+      ],
+      "years": [],
+      "year_range": "—",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "unique_people": 43,
+      "unique_snils": 43,
+      "unique_fio": 0,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 43,
+      "unique_snils_noscore": 43,
+      "unique_fio_noscore": 0,
+      "records": 43,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 7131,
+      "size_str": "7.0 КБ",
+      "source_url": "https://xn--h1aamx9c.xn--p1ai/"
     },
     {
       "cid": "mhatschool.ru",
@@ -12379,6 +13096,39 @@
       "source_url": "https://smolgmu.ru/"
     },
     {
+      "cid": "donstu.ru",
+      "vuz_short": "Донской государственный технический универ",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Донской государственный технический университет»",
+      "region": "Ростовская область",
+      "regions": [
+        "Ростовская область"
+      ],
+      "years": [],
+      "year_range": "—",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "unique_people": 26,
+      "unique_snils": 24,
+      "unique_fio": 2,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 26,
+      "unique_snils_noscore": 24,
+      "unique_fio_noscore": 2,
+      "records": 26,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 6503,
+      "size_str": "6.4 КБ",
+      "source_url": "https://donstu.ru/"
+    },
+    {
       "cid": "polaruniversity.ru",
       "vuz_short": "Заполярный государственный университет им.",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Заполярный государственный университет им. Н.М. Федоровского\"",
@@ -12804,6 +13554,41 @@
       "source_url": "https://aumsu.ru/"
     },
     {
+      "cid": "asu-edu.ru",
+      "vuz_short": "Астраханский государственный университет и",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Астраханский государственный университет имени В.Н.Татищева»",
+      "region": "Астраханская область",
+      "regions": [
+        "Астраханская область"
+      ],
+      "years": [
+        "2025"
+      ],
+      "year_range": "2025",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 17,
+      "unique_snils": 0,
+      "unique_fio": 17,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 17,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 17,
+      "records": 17,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 6327,
+      "size_str": "6.2 КБ",
+      "source_url": "https://asu-edu.ru/"
+    },
+    {
       "cid": "unitech-mo.ru",
       "vuz_short": "Московской области Технологический универс",
       "vuz_full": "Государственное бюджетное образовательное учреждение высшего образования Московской области Технологический университет",
@@ -12908,6 +13693,41 @@
       "size_bytes": 17033,
       "size_str": "16.6 КБ",
       "source_url": "https://istu.ru/"
+    },
+    {
+      "cid": "isuct.ru",
+      "vuz_short": "Ивановский государственный химико-технолог",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Ивановский государственный химико-технологический университет\"",
+      "region": "Ивановская область",
+      "regions": [
+        "Ивановская область"
+      ],
+      "years": [
+        "2024"
+      ],
+      "year_range": "2024",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 16,
+      "unique_snils": 0,
+      "unique_fio": 16,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 16,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 16,
+      "records": 16,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 6279,
+      "size_str": "6.1 КБ",
+      "source_url": "https://isuct.ru/"
     },
     {
       "cid": "ssmu.ru",
@@ -13149,6 +13969,41 @@
       "source_url": "https://muppi.ru/"
     },
     {
+      "cid": "s-vfu.ru",
+      "vuz_short": "Северо-Восточный федеральный университет и",
+      "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования «Северо-Восточный федеральный университет имени М.К. Аммосова»",
+      "region": "Республика Саха (Якутия)",
+      "regions": [
+        "Республика Саха (Якутия)"
+      ],
+      "years": [
+        "2025"
+      ],
+      "year_range": "2025",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 12,
+      "unique_snils": 0,
+      "unique_fio": 12,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 12,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 12,
+      "records": 12,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 6044,
+      "size_str": "5.9 КБ",
+      "source_url": "https://s-vfu.ru/"
+    },
+    {
       "cid": "ulspu.ru",
       "vuz_short": "Ульяновский государственный педагогический",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Ульяновский государственный педагогический университет имени И. Н. Ульянова»",
@@ -13217,6 +14072,43 @@
       "size_bytes": 11460,
       "size_str": "11.2 КБ",
       "source_url": "https://rgups.ru/"
+    },
+    {
+      "cid": "glazunov-academy.ru",
+      "vuz_short": "Российская академия живописи, ваяния и зод",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Российская академия живописи, ваяния и зодчества Ильи Глазунова\"",
+      "region": "г. Москва",
+      "regions": [
+        "г. Москва"
+      ],
+      "years": [
+        "2024",
+        "2025"
+      ],
+      "year_range": "2024–2025",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "unique_people": 11,
+      "unique_snils": 1,
+      "unique_fio": 10,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 10,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 10,
+      "records": 11,
+      "cross_uni_people": 0,
+      "files_count": 2,
+      "size_bytes": 11331,
+      "size_str": "11.1 КБ",
+      "source_url": "https://glazunov-academy.ru/"
     },
     {
       "cid": "mkgtu.ru",
@@ -13323,6 +14215,41 @@
       "size_bytes": 5983,
       "size_str": "5.8 КБ",
       "source_url": "http://www.rgsai.ru"
+    },
+    {
+      "cid": "bukep.ru",
+      "vuz_short": "Белгородский университет кооперации, эконо",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Белгородский университет кооперации, экономики и права\"",
+      "region": "Белгородская область",
+      "regions": [
+        "Белгородская область"
+      ],
+      "years": [
+        "2026"
+      ],
+      "year_range": "2026",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 8,
+      "unique_snils": 0,
+      "unique_fio": 8,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 8,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 8,
+      "records": 8,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 5829,
+      "size_str": "5.7 КБ",
+      "source_url": "https://bukep.ru/"
     },
     {
       "cid": "dalgau.ru",
@@ -13679,6 +14606,39 @@
       "source_url": "https://xn--80ajk9a.xn--80acgfbsl1azdqr.xn--p1ai/"
     },
     {
+      "cid": "biub.ru",
+      "vuz_short": "Брянский институт управления и бизнеса",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"Брянский институт управления и бизнеса\"",
+      "region": "Брянская область",
+      "regions": [
+        "Брянская область"
+      ],
+      "years": [],
+      "year_range": "—",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 4,
+      "unique_snils": 0,
+      "unique_fio": 4,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 4,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 4,
+      "records": 4,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 5578,
+      "size_str": "5.4 КБ",
+      "source_url": "https://biub.ru/"
+    },
+    {
       "cid": "gief.ru",
       "vuz_short": "Ленинградской области «Гатчинский государс",
       "vuz_full": "Государственное автономное образовательное учреждение высшего образования Ленинградской области «Гатчинский государственный университет»",
@@ -13990,6 +14950,39 @@
       "source_url": "https://rgup.ru/"
     },
     {
+      "cid": "swsu.ru",
+      "vuz_short": "Юго-Западный государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Юго-Западный государственный университет\"",
+      "region": "Курская область",
+      "regions": [
+        "Курская область"
+      ],
+      "years": [],
+      "year_range": "—",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "unique_people": 2,
+      "unique_snils": 0,
+      "unique_fio": 2,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 2,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 2,
+      "records": 2,
+      "cross_uni_people": 1,
+      "files_count": 1,
+      "size_bytes": 5426,
+      "size_str": "5.3 КБ",
+      "source_url": "https://swsu.ru/"
+    },
+    {
       "cid": "cu.ru",
       "vuz_short": "Центральный университет",
       "vuz_full": "АНО ВО «Центральный университет»",
@@ -14026,6 +15019,111 @@
       "size_bytes": 10511,
       "size_str": "10.3 КБ",
       "source_url": "https://cu.ru/"
+    },
+    {
+      "cid": "leotolstoyinstitute.ru",
+      "vuz_short": "Институт языков и культур имени Льва Толст",
+      "vuz_full": "Институт языков и культур имени Льва Толстого",
+      "region": "г. Москва",
+      "regions": [
+        "г. Москва"
+      ],
+      "years": [
+        "2025"
+      ],
+      "year_range": "2025",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1,
+      "records": 1,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 5393,
+      "size_str": "5.3 КБ",
+      "source_url": "https://leotolstoyinstitute.ru/"
+    },
+    {
+      "cid": "sgu.ru",
+      "vuz_short": "Саратовский государственный университет им",
+      "vuz_full": "Саратовский государственный университет имени Н. Г. Чернышевского",
+      "region": "Саратовская область",
+      "regions": [
+        "Саратовская область"
+      ],
+      "years": [
+        "2024"
+      ],
+      "year_range": "2024",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1,
+      "records": 1,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 5388,
+      "size_str": "5.3 КБ",
+      "source_url": "https://sgu.ru/"
+    },
+    {
+      "cid": "usma.ru",
+      "vuz_short": "Уральский государственный медицинский унив",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Уральский государственный медицинский университет\" Министерства здравоохранения Российской Федерации",
+      "region": "Свердловская область",
+      "regions": [
+        "Свердловская область"
+      ],
+      "years": [
+        "2023"
+      ],
+      "year_range": "2023",
+      "slices": [
+        "russia"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1,
+      "records": 1,
+      "cross_uni_people": 0,
+      "files_count": 1,
+      "size_bytes": 5435,
+      "size_str": "5.3 КБ",
+      "source_url": "https://usma.ru/"
     }
   ],
   "groups": [
@@ -14797,6 +15895,47 @@
       ]
     },
     {
+      "cid": "asu-edu.ru",
+      "vuz_short": "Астраханский государственный университет и",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Астраханский государственный университет имени В.Н.Татищева»",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Астраханская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 17,
+      "unique_people": 17,
+      "unique_snils": 0,
+      "unique_fio": 17,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 17,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 17,
+      "cross_uni_people": 0,
+      "source_url": "https://asu-edu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.2 КБ",
+      "files": [
+        {
+          "name": "asu-edu.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/asu-edu.ru_2025_competitive_list.xlsx",
+          "size_bytes": 6327,
+          "size_str": "6.2 КБ",
+          "rows": 17,
+          "unique_people": 17,
+          "ident": "ФИО",
+          "source_url": "https://asu-edu.ru/images/File/priem/konkyrsy/Pol_Nov_gor_2025.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "asu.edu.ru",
       "vuz_short": "АГУ",
       "vuz_full": "Астраханский государственный университет",
@@ -14984,7 +16123,7 @@
       "unique_people_noscore": 87,
       "unique_snils_noscore": 87,
       "unique_fio_noscore": 0,
-      "cross_uni_people": 20,
+      "cross_uni_people": 21,
       "source_url": "https://aucu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "26.0 КБ",
@@ -15394,7 +16533,7 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "cross_uni_people": 6,
+      "cross_uni_people": 7,
       "source_url": "https://belgau.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "36.3 КБ",
@@ -15558,7 +16697,7 @@
       "unique_people_noscore": 591,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 591,
-      "cross_uni_people": 3,
+      "cross_uni_people": 4,
       "source_url": "https://bgsha.com/",
       "folder_path": "data/russia_xlsx",
       "size_str": "32.2 КБ",
@@ -15572,6 +16711,47 @@
           "unique_people": 593,
           "ident": "ФИО",
           "source_url": "https://www.bgsha.com/upload/iblock/361/18uipwwtjzkpb3pyw5fg91n8i4a1qwpo/prikaz158_1.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "biub.ru",
+      "vuz_short": "Брянский институт управления и бизнеса",
+      "vuz_full": "Частное образовательное учреждение высшего образования \"Брянский институт управления и бизнеса\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Брянская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 4,
+      "unique_people": 4,
+      "unique_snils": 0,
+      "unique_fio": 4,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 4,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 4,
+      "cross_uni_people": 0,
+      "source_url": "https://biub.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.4 КБ",
+      "files": [
+        {
+          "name": "biub.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/biub.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 5578,
+          "size_str": "5.4 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://biub.ru/assets/abitur/programs/presentation_ec.pdf",
           "is_dup": false
         }
       ]
@@ -15640,7 +16820,7 @@
       "unique_people_noscore": 148,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 148,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "source_url": "https://brgu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "12.0 КБ",
@@ -15777,6 +16957,47 @@
           "unique_people": 19,
           "ident": "СНИЛС",
           "source_url": "https://buepl.ru/images/docs/Export/PDF/spiski_podannych_zayvleniy_2024_act_o.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "bukep.ru",
+      "vuz_short": "Белгородский университет кооперации, эконо",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Белгородский университет кооперации, экономики и права\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Белгородская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 8,
+      "unique_people": 8,
+      "unique_snils": 0,
+      "unique_fio": 8,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 8,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 8,
+      "cross_uni_people": 0,
+      "source_url": "https://bukep.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.7 КБ",
+      "files": [
+        {
+          "name": "bukep.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/bukep.ru_2026_competitive_list.xlsx",
+          "size_bytes": 5829,
+          "size_str": "5.7 КБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://www.bukep.ru/assets/files/abiturientam/2026/inform/inf_priema_bak/sovet_rod.pdf",
           "is_dup": false
         }
       ]
@@ -17328,6 +18549,47 @@
       ]
     },
     {
+      "cid": "donstu.ru",
+      "vuz_short": "Донской государственный технический универ",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Донской государственный технический университет»",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Ростовская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "records": 26,
+      "unique_people": 26,
+      "unique_snils": 24,
+      "unique_fio": 2,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 26,
+      "unique_snils_noscore": 24,
+      "unique_fio_noscore": 2,
+      "cross_uni_people": 0,
+      "source_url": "https://donstu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.4 КБ",
+      "files": [
+        {
+          "name": "donstu.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/donstu.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 6503,
+          "size_str": "6.4 КБ",
+          "rows": 26,
+          "unique_people": 26,
+          "ident": "СНИЛС + ФИО",
+          "source_url": "https://donstu.ru/upload/constructor/351/9z9x81fc88knjl8lxta0qmncef4znp8j.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "dstu.ru",
       "vuz_short": "Дагестанский государственный технический у",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Дагестанский государственный технический университет\"",
@@ -17556,201 +18818,6 @@
       ]
     },
     {
-      "cid": "eng.pskgu.ru",
-      "vuz_short": "Pskov State University",
-      "vuz_full": "Pskov State University",
-      "year": "",
-      "slice": "russia",
-      "regions": [],
-      "types": [
-        "Конкурсный список"
-      ],
-      "ident": "ФИО",
-      "records": 8,
-      "unique_people": 8,
-      "unique_snils": 0,
-      "unique_fio": 8,
-      "unique_people_ge240": 0,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 8,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 8,
-      "cross_uni_people": 0,
-      "source_url": "https://eng.pskgu.ru/",
-      "folder_path": "data/russia_xlsx",
-      "size_str": "5.7 КБ",
-      "files": [
-        {
-          "name": "eng.pskgu.ru_unknown_competitive_list.xlsx",
-          "rel_path": "data/russia_xlsx/eng.pskgu.ru_unknown_competitive_list.xlsx",
-          "size_bytes": 5829,
-          "size_str": "5.7 КБ",
-          "rows": 8,
-          "unique_people": 8,
-          "ident": "ФИО",
-          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/c7f/6bx9pubesqknjxz3viq5olsok1njzb03.pdf",
-          "is_dup": false
-        }
-      ]
-    },
-    {
-      "cid": "eng.pskgu.ru",
-      "vuz_short": "Pskov State University",
-      "vuz_full": "Pskov State University",
-      "year": "2019",
-      "slice": "russia",
-      "regions": [],
-      "types": [
-        "Конкурсный список"
-      ],
-      "ident": "ФИО",
-      "records": 50,
-      "unique_people": 50,
-      "unique_snils": 0,
-      "unique_fio": 50,
-      "unique_people_ge240": 0,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 50,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 50,
-      "cross_uni_people": 2,
-      "source_url": "https://eng.pskgu.ru/",
-      "folder_path": "data/russia_xlsx",
-      "size_str": "7.8 КБ",
-      "files": [
-        {
-          "name": "eng.pskgu.ru_2019_competitive_list.xlsx",
-          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2019_competitive_list.xlsx",
-          "size_bytes": 8037,
-          "size_str": "7.8 КБ",
-          "rows": 50,
-          "unique_people": 50,
-          "ident": "ФИО",
-          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/5f4/6zq03a04w4oepneapvgp7cd64qk7qic4.docx",
-          "is_dup": false
-        }
-      ]
-    },
-    {
-      "cid": "eng.pskgu.ru",
-      "vuz_short": "Pskov State University",
-      "vuz_full": "Pskov State University",
-      "year": "2021",
-      "slice": "russia",
-      "regions": [],
-      "types": [
-        "Конкурсный список"
-      ],
-      "ident": "ФИО",
-      "records": 59,
-      "unique_people": 59,
-      "unique_snils": 0,
-      "unique_fio": 59,
-      "unique_people_ge240": 0,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 59,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 59,
-      "cross_uni_people": 0,
-      "source_url": "https://eng.pskgu.ru/",
-      "folder_path": "data/russia_xlsx",
-      "size_str": "8.3 КБ",
-      "files": [
-        {
-          "name": "eng.pskgu.ru_2021_competitive_list.xlsx",
-          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2021_competitive_list.xlsx",
-          "size_bytes": 8450,
-          "size_str": "8.3 КБ",
-          "rows": 59,
-          "unique_people": 59,
-          "ident": "ФИО",
-          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/de7/xw4iooyqfags5wbfgsed7019ne5qndwc.docx",
-          "is_dup": false
-        }
-      ]
-    },
-    {
-      "cid": "eng.pskgu.ru",
-      "vuz_short": "Pskov State University",
-      "vuz_full": "Pskov State University",
-      "year": "2025",
-      "slice": "russia",
-      "regions": [],
-      "types": [
-        "Конкурсный список"
-      ],
-      "ident": "ФИО",
-      "records": 91,
-      "unique_people": 91,
-      "unique_snils": 0,
-      "unique_fio": 91,
-      "unique_people_ge240": 0,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 91,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 91,
-      "cross_uni_people": 3,
-      "source_url": "https://eng.pskgu.ru/",
-      "folder_path": "data/russia_xlsx",
-      "size_str": "9.7 КБ",
-      "files": [
-        {
-          "name": "eng.pskgu.ru_2025_competitive_list.xlsx",
-          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2025_competitive_list.xlsx",
-          "size_bytes": 9923,
-          "size_str": "9.7 КБ",
-          "rows": 91,
-          "unique_people": 91,
-          "ident": "ФИО",
-          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/423/6ldfaqa2x96nbkt1vpvbyh3bof4u3g9t/Postanovleniya-Uchenogo-soveta-za-2025-god.docx",
-          "is_dup": false
-        }
-      ]
-    },
-    {
-      "cid": "eng.pskgu.ru",
-      "vuz_short": "Pskov State University",
-      "vuz_full": "Pskov State University",
-      "year": "2026",
-      "slice": "russia",
-      "regions": [],
-      "types": [
-        "Конкурсный список"
-      ],
-      "ident": "ФИО",
-      "records": 167,
-      "unique_people": 167,
-      "unique_snils": 0,
-      "unique_fio": 167,
-      "unique_people_ge240": 0,
-      "unique_snils_ge240": 0,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 167,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 167,
-      "cross_uni_people": 2,
-      "source_url": "https://eng.pskgu.ru/",
-      "folder_path": "data/russia_xlsx",
-      "size_str": "13.1 КБ",
-      "files": [
-        {
-          "name": "eng.pskgu.ru_2026_competitive_list.xlsx",
-          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2026_competitive_list.xlsx",
-          "size_bytes": 13386,
-          "size_str": "13.1 КБ",
-          "rows": 167,
-          "unique_people": 167,
-          "ident": "ФИО",
-          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/cda/aov6ak2p5z5yfv6amurjvuhyopon481m/Postanovleniya-Uchenogo-soveta-za-2026-god.docx",
-          "is_dup": false
-        }
-      ]
-    },
-    {
       "cid": "gfbgtu.ru",
       "vuz_short": "Белгородский государственный технологическ",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Белгородский государственный технологический университет им. В.Г. Шухова\"",
@@ -17952,6 +19019,88 @@
           "unique_people": 4,
           "ident": "ФИО",
           "source_url": "https://gief.ru/uploads/siteimages/docs/ schedule/Расписание сессии (аспирантура).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "glazunov-academy.ru",
+      "vuz_short": "Российская академия живописи, ваяния и зод",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Российская академия живописи, ваяния и зодчества Ильи Глазунова\"",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "г. Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 1,
+      "unique_fio": 0,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 0,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 0,
+      "cross_uni_people": 0,
+      "source_url": "https://glazunov-academy.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.2 КБ",
+      "files": [
+        {
+          "name": "glazunov-academy.ru_2024_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/glazunov-academy.ru_2024_competitive_list.xlsx",
+          "size_bytes": 5356,
+          "size_str": "5.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "СНИЛС",
+          "source_url": "https://glazunov-academy.ru/abitur/files/priem/priem2024/dop_list_2024.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "glazunov-academy.ru",
+      "vuz_short": "Российская академия живописи, ваяния и зод",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Российская академия живописи, ваяния и зодчества Ильи Глазунова\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "г. Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 10,
+      "unique_people": 10,
+      "unique_snils": 0,
+      "unique_fio": 10,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 10,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 10,
+      "cross_uni_people": 0,
+      "source_url": "https://glazunov-academy.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.8 КБ",
+      "files": [
+        {
+          "name": "glazunov-academy.ru_2025_order.xlsx",
+          "rel_path": "data/russia_xlsx/glazunov-academy.ru_2025_order.xlsx",
+          "size_bytes": 5975,
+          "size_str": "5.8 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://glazunov-academy.ru/abitur/files/priem/priem2025/asp/prikaz_assist_zachislenie_2025.pdf",
           "is_dup": false
         }
       ]
@@ -18405,6 +19554,88 @@
           "unique_people": 110,
           "ident": "СНИЛС",
           "source_url": "https://gumrf.ru/",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "gup.ru",
+      "vuz_short": "профессионального образования \"Санкт-Петер",
+      "vuz_full": "Негосударственное образовательное учреждение высшего профессионального образования \"Санкт-Петербургский Гуманитарный университет профсоюзов\"",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 13,
+      "unique_people": 13,
+      "unique_snils": 0,
+      "unique_fio": 13,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 13,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 13,
+      "cross_uni_people": 0,
+      "source_url": "https://gup.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.0 КБ",
+      "files": [
+        {
+          "name": "gup.ru_2020_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/gup.ru_2020_competitive_list.xlsx",
+          "size_bytes": 6120,
+          "size_str": "6.0 КБ",
+          "rows": 13,
+          "unique_people": 13,
+          "ident": "ФИО",
+          "source_url": "https://www.gup.ru/upload/iblock/828/26.04 rjefqi ooglivmbsvemn774r esnurxvpppmhz 2021.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "gup.ru",
+      "vuz_short": "профессионального образования \"Санкт-Петер",
+      "vuz_full": "Негосударственное образовательное учреждение высшего профессионального образования \"Санкт-Петербургский Гуманитарный университет профсоюзов\"",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 33,
+      "unique_people": 33,
+      "unique_snils": 0,
+      "unique_fio": 33,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 33,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 33,
+      "cross_uni_people": 0,
+      "source_url": "https://gup.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.1 КБ",
+      "files": [
+        {
+          "name": "gup.ru_2021_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/gup.ru_2021_competitive_list.xlsx",
+          "size_bytes": 7238,
+          "size_str": "7.1 КБ",
+          "rows": 33,
+          "unique_people": 33,
+          "ident": "ФИО",
+          "source_url": "https://www.gup.ru/upload/iblock/959/8xlq33lexdpekykpuhtg2pfda6k1y2w4/K_NOVOSTI_O_POBEDITELYAKH_KONKURSA_STUDENTOV_SPISOK_2022.pdf",
           "is_dup": false
         }
       ]
@@ -18879,7 +20110,7 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "source_url": "https://igma.ru/",
       "folder_path": "data/partner_xlsx",
       "size_str": "13.3 КБ",
@@ -19057,6 +20288,47 @@
           "unique_people": 11,
           "ident": "ФИО",
           "source_url": "http://ineup.ru/abitur/files/vif/No_274_ot_28.12.24_o_zachislenii_ochno-zaochnaya_forma.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "inggu.ru",
+      "vuz_short": "Ингушский государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Ингушский государственный университет»",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Республика Ингушетия"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 158,
+      "unique_people": 158,
+      "unique_snils": 0,
+      "unique_fio": 158,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 158,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 158,
+      "cross_uni_people": 0,
+      "source_url": "https://inggu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "12.6 КБ",
+      "files": [
+        {
+          "name": "inggu.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/inggu.ru_2025_competitive_list.xlsx",
+          "size_bytes": 12945,
+          "size_str": "12.6 КБ",
+          "rows": 158,
+          "unique_people": 158,
+          "ident": "ФИО",
+          "source_url": "https://inggu.ru/abitur/итоговый.pdf",
           "is_dup": false
         }
       ]
@@ -19846,6 +21118,47 @@
           "unique_people": 2,
           "ident": "ФИО",
           "source_url": "https://isu.ru/export/sites/isu/ru/science/konkurs_isu/.galleries/docs/Konkurs_ISU_travel-grants_2026/Prikaz.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "isuct.ru",
+      "vuz_short": "Ивановский государственный химико-технолог",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Ивановский государственный химико-технологический университет\"",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Ивановская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 16,
+      "unique_people": 16,
+      "unique_snils": 0,
+      "unique_fio": 16,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 16,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 16,
+      "cross_uni_people": 0,
+      "source_url": "https://isuct.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.1 КБ",
+      "files": [
+        {
+          "name": "isuct.ru_2024_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/isuct.ru_2024_competitive_list.xlsx",
+          "size_bytes": 6279,
+          "size_str": "6.1 КБ",
+          "rows": 16,
+          "unique_people": 16,
+          "ident": "ФИО",
+          "source_url": "https://www.isuct.ru/sites/default/files/department/ightu/ightu/16012024/buklet_ightu105.pdf",
           "is_dup": false
         }
       ]
@@ -21181,6 +22494,141 @@
       ]
     },
     {
+      "cid": "kgik1966.ru",
+      "vuz_short": "Краснодарский государственный институт кул",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Краснодарский государственный институт культуры\"",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [
+        "Краснодарский край"
+      ],
+      "types": [
+        "Конкурсный список",
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС + ФИО",
+      "records": 322,
+      "unique_people": 322,
+      "unique_snils": 101,
+      "unique_fio": 221,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 312,
+      "unique_snils_noscore": 91,
+      "unique_fio_noscore": 221,
+      "cross_uni_people": 1,
+      "source_url": "https://kgik1966.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "24.9 КБ",
+      "files": [
+        {
+          "name": "kgik1966.ru_2023_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kgik1966.ru_2023_competitive_list.xlsx",
+          "size_bytes": 15893,
+          "size_str": "15.5 КБ",
+          "rows": 221,
+          "unique_people": 221,
+          "ident": "ФИО",
+          "source_url": "https://kgik1966.ru/abitur/files/SPO-Diz-2023-Podgruppy.pdf",
+          "is_dup": false
+        },
+        {
+          "name": "kgik1966.ru_2023_order.xlsx",
+          "rel_path": "data/russia_xlsx/kgik1966.ru_2023_order.xlsx",
+          "size_bytes": 9649,
+          "size_str": "9.4 КБ",
+          "rows": 101,
+          "unique_people": 101,
+          "ident": "СНИЛС",
+          "source_url": "https://kgik1966.ru/abitur/files/Prikaz_No_1221_-_U_ot_23.08.2023_g._O_zachislenii_ochnuyu_formu_obucheniya_na_mesta_po_dogovoram_ob_okazanii_platnyx_obrazovatelynyx_uslug_dlya_obucheniya_po_programmam_aspiranture.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "kgik1966.ru",
+      "vuz_short": "Краснодарский государственный институт кул",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Краснодарский государственный институт культуры\"",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Краснодарский край"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 227,
+      "unique_people": 227,
+      "unique_snils": 227,
+      "unique_fio": 0,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 123,
+      "unique_snils_noscore": 123,
+      "unique_fio_noscore": 0,
+      "cross_uni_people": 0,
+      "source_url": "https://kgik1966.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "14.6 КБ",
+      "files": [
+        {
+          "name": "kgik1966.ru_2024_order.xlsx",
+          "rel_path": "data/russia_xlsx/kgik1966.ru_2024_order.xlsx",
+          "size_bytes": 14916,
+          "size_str": "14.6 КБ",
+          "rows": 227,
+          "unique_people": 227,
+          "ident": "СНИЛС",
+          "source_url": "https://kgik1966.ru/abitur/files/rif/Prikaz_No1194-u_ot_17.08.2024_O_zachislenii_na_zaochnuyu_formu_obucheniya_na_mesta_v_ramkax_kontrolynyx_cifr_priema_po_programmam_magistratury.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "kgik1966.ru",
+      "vuz_short": "Краснодарский государственный институт кул",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Краснодарский государственный институт культуры\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Краснодарский край"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 164,
+      "unique_people": 164,
+      "unique_snils": 164,
+      "unique_fio": 0,
+      "unique_people_ge240": 23,
+      "unique_snils_ge240": 23,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 121,
+      "unique_snils_noscore": 121,
+      "unique_fio_noscore": 0,
+      "cross_uni_people": 0,
+      "source_url": "https://kgik1966.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "11.6 КБ",
+      "files": [
+        {
+          "name": "kgik1966.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/kgik1966.ru_2025_competitive_list.xlsx",
+          "size_bytes": 11910,
+          "size_str": "11.6 КБ",
+          "rows": 164,
+          "unique_people": 164,
+          "ident": "СНИЛС",
+          "source_url": "https://kgik1966.ru/abitur/files/zij/Spiski_SPO_DIZ-DOG_2025-08-20_11-00(1).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "khsu.ru",
       "vuz_short": "ХГУ им. Катанова",
       "vuz_full": "Хакасский государственный университет",
@@ -22240,6 +23688,47 @@
       ]
     },
     {
+      "cid": "leotolstoyinstitute.ru",
+      "vuz_short": "Институт языков и культур имени Льва Толст",
+      "vuz_full": "Институт языков и культур имени Льва Толстого",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "г. Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1,
+      "cross_uni_people": 0,
+      "source_url": "https://leotolstoyinstitute.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "leotolstoyinstitute.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/leotolstoyinstitute.ru_2025_competitive_list.xlsx",
+          "size_bytes": 5393,
+          "size_str": "5.3 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://leotolstoyinstitute.ru/wp-content/uploads/2025/05/inform-pismo-14-maya.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "lesgaft.spb.ru",
       "vuz_short": "Лесгафт",
       "vuz_full": "НГУ физической культуры, спорта и здоровья им. П.Ф. Лесгафта",
@@ -22304,7 +23793,7 @@
       "unique_people_noscore": 419,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 419,
-      "cross_uni_people": 6,
+      "cross_uni_people": 7,
       "source_url": "https://linguanet.ru",
       "folder_path": "data/moscow_orders",
       "size_str": "27.4 КБ",
@@ -23115,7 +24604,7 @@
       "unique_people_noscore": 202,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 202,
-      "cross_uni_people": 24,
+      "cross_uni_people": 28,
       "source_url": "http://www.mai.ru",
       "folder_path": "data/moscow_orders",
       "size_str": "170.6 КБ",
@@ -23157,7 +24646,7 @@
       "unique_people_noscore": 1005,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1005,
-      "cross_uni_people": 42,
+      "cross_uni_people": 46,
       "source_url": "http://www.mai.ru",
       "folder_path": "data/moscow_orders",
       "size_str": "214.0 КБ",
@@ -24601,7 +26090,7 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "cross_uni_people": 4,
+      "cross_uni_people": 5,
       "source_url": "http://www.mgri.ru",
       "folder_path": "data/moscow_orders",
       "size_str": "34.3 КБ",
@@ -25213,7 +26702,7 @@
       "unique_people_noscore": 139,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 139,
-      "cross_uni_people": 1,
+      "cross_uni_people": 3,
       "source_url": "https://miep.spb.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "12.2 КБ",
@@ -25936,7 +27425,7 @@
       "unique_people_noscore": 139,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 139,
-      "cross_uni_people": 3,
+      "cross_uni_people": 4,
       "source_url": "https://mosgu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "12.4 КБ",
@@ -26113,7 +27602,7 @@
       "unique_people_noscore": 1359,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1359,
-      "cross_uni_people": 24,
+      "cross_uni_people": 25,
       "source_url": "http://www.mpgu.su",
       "folder_path": "data/moscow_orders",
       "size_str": "83.5 КБ",
@@ -26383,7 +27872,7 @@
       "unique_people_noscore": 594,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 594,
-      "cross_uni_people": 12,
+      "cross_uni_people": 13,
       "source_url": "https://mrsu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "32.3 КБ",
@@ -27047,6 +28536,47 @@
       ]
     },
     {
+      "cid": "nid-design.org",
+      "vuz_short": "Национальный Институт Дизайна",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Национальный Институт Дизайна\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "г. Москва"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 46,
+      "unique_people": 46,
+      "unique_snils": 0,
+      "unique_fio": 46,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 46,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 46,
+      "cross_uni_people": 0,
+      "source_url": "https://nid-design.org/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.5 КБ",
+      "files": [
+        {
+          "name": "nid-design.org_unknown_order.xlsx",
+          "rel_path": "data/russia_xlsx/nid-design.org_unknown_order.xlsx",
+          "size_bytes": 7709,
+          "size_str": "7.5 КБ",
+          "rows": 46,
+          "unique_people": 46,
+          "ident": "ФИО",
+          "source_url": "https://nid-design.org/doc/spisok/01-K_26.pdf?v=1798119754",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "niomed.org",
       "vuz_short": "Национальный институт организации медицинс",
       "vuz_full": "Автономная некоммерческая организация высшего образования «Национальный институт организации медицинской деятельности»",
@@ -27348,6 +28878,211 @@
       ]
     },
     {
+      "cid": "nstu.ru",
+      "vuz_short": "Новосибирский государственный технический",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Новосибирский государственный технический университет»",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "Новосибирская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1,
+      "cross_uni_people": 0,
+      "source_url": "https://nstu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "nstu.ru_2022_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/nstu.ru_2022_competitive_list.xlsx",
+          "size_bytes": 5386,
+          "size_str": "5.3 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://www.nstu.ru/static_files//vacancy_28072022_05_SP3.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "nstu.ru",
+      "vuz_short": "Новосибирский государственный технический",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Новосибирский государственный технический университет»",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [
+        "Новосибирская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1,
+      "cross_uni_people": 0,
+      "source_url": "https://nstu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "nstu.ru_2023_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/nstu.ru_2023_competitive_list.xlsx",
+          "size_bytes": 5384,
+          "size_str": "5.3 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://www.nstu.ru/static_files/63372/vacancy_13_10_03.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "nstu.ru",
+      "vuz_short": "Новосибирский государственный технический",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Новосибирский государственный технический университет»",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Новосибирская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 2,
+      "unique_people": 2,
+      "unique_snils": 0,
+      "unique_fio": 2,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 2,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 2,
+      "cross_uni_people": 0,
+      "source_url": "https://nstu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "nstu.ru_2024_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/nstu.ru_2024_competitive_list.xlsx",
+          "size_bytes": 5471,
+          "size_str": "5.3 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://www.nstu.ru/static_files/63372/vacancy_mns_1_nm_18102024.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "nstu.ru",
+      "vuz_short": "Новосибирский государственный технический",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Новосибирский государственный технический университет»",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Новосибирская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1,
+      "cross_uni_people": 0,
+      "source_url": "https://nstu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "nstu.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/nstu.ru_2025_competitive_list.xlsx",
+          "size_bytes": 5389,
+          "size_str": "5.3 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://www.nstu.ru/static_files/63372/vacancy_SEiIE_1_16_10_2025.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "nstu.ru",
+      "vuz_short": "Новосибирский государственный технический",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Новосибирский государственный технический университет»",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Новосибирская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 429,
+      "unique_people": 429,
+      "unique_snils": 0,
+      "unique_fio": 429,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 429,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 429,
+      "cross_uni_people": 5,
+      "source_url": "https://nstu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "24.6 КБ",
+      "files": [
+        {
+          "name": "nstu.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/nstu.ru_2026_competitive_list.xlsx",
+          "size_bytes": 25151,
+          "size_str": "24.6 КБ",
+          "rows": 429,
+          "unique_people": 429,
+          "ident": "ФИО",
+          "source_url": "https://www.nstu.ru/static_files/63372/vacancy_SEiIE_05_14_10_2026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "nsuada.ru",
       "vuz_short": "Новосибирский государственный университет",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Новосибирский государственный университет архитектуры, дизайна и искусств имени А.Д. Крячкова\"",
@@ -27546,6 +29281,129 @@
           "unique_people": 1607,
           "ident": "ФИО",
           "source_url": "https://omsk-osma.ru/files/10488/exams/spisok_110826_10.00.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "oreluniver.ru",
+      "vuz_short": "Орловский государственный университет имен",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Орловский государственный университет имени И.С. Тургенева»",
+      "year": "2019",
+      "slice": "russia",
+      "regions": [
+        "Брянская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 262,
+      "unique_people": 262,
+      "unique_snils": 0,
+      "unique_fio": 262,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 262,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 262,
+      "cross_uni_people": 7,
+      "source_url": "https://oreluniver.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "17.0 КБ",
+      "files": [
+        {
+          "name": "oreluniver.ru_2019_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/oreluniver.ru_2019_competitive_list.xlsx",
+          "size_bytes": 17455,
+          "size_str": "17.0 КБ",
+          "rows": 262,
+          "unique_people": 262,
+          "ident": "ФИО",
+          "source_url": "https://oreluniver.ru/public/file/pk/defectolog_12_07_2019_10.00.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "oreluniver.ru",
+      "vuz_short": "Орловский государственный университет имен",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Орловский государственный университет имени И.С. Тургенева»",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "Брянская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 11,
+      "unique_people": 11,
+      "unique_snils": 0,
+      "unique_fio": 11,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 11,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 11,
+      "cross_uni_people": 2,
+      "source_url": "https://oreluniver.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.8 КБ",
+      "files": [
+        {
+          "name": "oreluniver.ru_2021_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/oreluniver.ru_2021_competitive_list.xlsx",
+          "size_bytes": 5979,
+          "size_str": "5.8 КБ",
+          "rows": 11,
+          "unique_people": 11,
+          "ident": "ФИО",
+          "source_url": "https://oreluniver.ru/public/file/pk/rasp_vi_ord_2021.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "oreluniver.ru",
+      "vuz_short": "Орловский государственный университет имен",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Орловский государственный университет имени И.С. Тургенева»",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Брянская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 174,
+      "unique_people": 174,
+      "unique_snils": 0,
+      "unique_fio": 174,
+      "unique_people_ge240": 18,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 18,
+      "unique_people_noscore": 0,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 0,
+      "cross_uni_people": 3,
+      "source_url": "https://oreluniver.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "14.1 КБ",
+      "files": [
+        {
+          "name": "oreluniver.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/oreluniver.ru_2026_competitive_list.xlsx",
+          "size_bytes": 14460,
+          "size_str": "14.1 КБ",
+          "rows": 174,
+          "unique_people": 174,
+          "ident": "ФИО",
+          "source_url": "https://oreluniver.ru/public/file/pk/spiski_ord_08_08.2026.pdf",
           "is_dup": false
         }
       ]
@@ -27943,6 +29801,201 @@
       ]
     },
     {
+      "cid": "pnzgu.ru",
+      "vuz_short": "Penza State University",
+      "vuz_full": "Penza State University",
+      "year": "",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 189,
+      "unique_people": 189,
+      "unique_snils": 0,
+      "unique_fio": 189,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 189,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 189,
+      "cross_uni_people": 1,
+      "source_url": "https://pnzgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "13.7 КБ",
+      "files": [
+        {
+          "name": "pnzgu.ru_unknown_order.xlsx",
+          "rel_path": "data/russia_xlsx/pnzgu.ru_unknown_order.xlsx",
+          "size_bytes": 14051,
+          "size_str": "13.7 КБ",
+          "rows": 189,
+          "unique_people": 189,
+          "ident": "ФИО",
+          "source_url": "https://pnzgu.ru/files/pnzgu.ru/prikaz_pps_na_20_21uch_g_.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "pnzgu.ru",
+      "vuz_short": "Penza State University",
+      "vuz_full": "Penza State University",
+      "year": "2019",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 45,
+      "unique_people": 45,
+      "unique_snils": 0,
+      "unique_fio": 45,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 45,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 45,
+      "cross_uni_people": 0,
+      "source_url": "https://pnzgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.5 КБ",
+      "files": [
+        {
+          "name": "pnzgu.ru_2019_order.xlsx",
+          "rel_path": "data/russia_xlsx/pnzgu.ru_2019_order.xlsx",
+          "size_bytes": 7685,
+          "size_str": "7.5 КБ",
+          "rows": 45,
+          "unique_people": 45,
+          "ident": "ФИО",
+          "source_url": "https://pnzgu.ru/files/pnzgu.ru/1474_k_ot_28_05_2019_1_.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "pnzgu.ru",
+      "vuz_short": "Penza State University",
+      "vuz_full": "Penza State University",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 175,
+      "unique_people": 175,
+      "unique_snils": 0,
+      "unique_fio": 175,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 175,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 175,
+      "cross_uni_people": 2,
+      "source_url": "https://pnzgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "13.6 КБ",
+      "files": [
+        {
+          "name": "pnzgu.ru_2023_order.xlsx",
+          "rel_path": "data/russia_xlsx/pnzgu.ru_2023_order.xlsx",
+          "size_bytes": 13910,
+          "size_str": "13.6 КБ",
+          "rows": 175,
+          "unique_people": 175,
+          "ident": "ФИО",
+          "source_url": "https://pnzgu.ru/files/pnzgu.ru/prikaz_2195_k_ot_15_06_2023_ob_okonchanii_sroka_trudovogo_dogovora_professorsko_prepodavatelskogo_411509_v1_(1).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "pnzgu.ru",
+      "vuz_short": "Penza State University",
+      "vuz_full": "Penza State University",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 148,
+      "unique_people": 148,
+      "unique_snils": 0,
+      "unique_fio": 148,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 148,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 148,
+      "cross_uni_people": 1,
+      "source_url": "https://pnzgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "12.4 КБ",
+      "files": [
+        {
+          "name": "pnzgu.ru_2024_order.xlsx",
+          "rel_path": "data/russia_xlsx/pnzgu.ru_2024_order.xlsx",
+          "size_bytes": 12710,
+          "size_str": "12.4 КБ",
+          "rows": 148,
+          "unique_people": 148,
+          "ident": "ФИО",
+          "source_url": "https://pnzgu.ru/files/pnzgu.ru/prikaz_1790_k_ot_10_06_2024_ob_okonchanii_sroka_trudovogo_dogovora_professorsko_prepodavatelskogo_sostava_v_2024_2025_uchebnom_godu_433192_v1_.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "pnzgu.ru",
+      "vuz_short": "Penza State University",
+      "vuz_full": "Penza State University",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 140,
+      "unique_people": 140,
+      "unique_snils": 0,
+      "unique_fio": 140,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 140,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 140,
+      "cross_uni_people": 0,
+      "source_url": "https://pnzgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "11.8 КБ",
+      "files": [
+        {
+          "name": "pnzgu.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/pnzgu.ru_2026_order.xlsx",
+          "size_bytes": 12132,
+          "size_str": "11.8 КБ",
+          "rows": 140,
+          "unique_people": 140,
+          "ident": "ФИО",
+          "source_url": "https://pnzgu.ru/files/pnzgu.ru/news/2026/june/3/1285_k.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "polaruniversity.ru",
       "vuz_short": "Заполярный государственный университет им.",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Заполярный государственный университет им. Н.М. Федоровского\"",
@@ -28148,6 +30201,211 @@
       ]
     },
     {
+      "cid": "privlaw.ru",
+      "vuz_short": "научное учреждение \"Исследовательский цент",
+      "vuz_full": "Федеральное государственное бюджетное научное учреждение \"Исследовательский центр частного права имени С.С. Алексеева при Президенте Российской Федерации\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "г. Москва"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 131,
+      "unique_people": 131,
+      "unique_snils": 0,
+      "unique_fio": 131,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 131,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 131,
+      "cross_uni_people": 0,
+      "source_url": "https://privlaw.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "11.9 КБ",
+      "files": [
+        {
+          "name": "privlaw.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/privlaw.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 12188,
+          "size_str": "11.9 КБ",
+          "rows": 131,
+          "unique_people": 131,
+          "ident": "ФИО",
+          "source_url": "https://privlaw.ru/upload/iblock/fbd/n74zhmcps46e09a0oa6y4j5530di2s1m/Список абитуриентов на собеседование, 03.08..pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "pskgu.ru",
+      "vuz_short": "Pskov State University",
+      "vuz_full": "Pskov State University",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Псковская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 8,
+      "unique_people": 8,
+      "unique_snils": 0,
+      "unique_fio": 8,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 8,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 8,
+      "cross_uni_people": 0,
+      "source_url": "https://pskgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.7 КБ",
+      "files": [
+        {
+          "name": "eng.pskgu.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/eng.pskgu.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 5829,
+          "size_str": "5.7 КБ",
+          "rows": 8,
+          "unique_people": 8,
+          "ident": "ФИО",
+          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/c7f/6bx9pubesqknjxz3viq5olsok1njzb03.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "pskgu.ru",
+      "vuz_short": "Pskov State University",
+      "vuz_full": "Pskov State University",
+      "year": "2019",
+      "slice": "russia",
+      "regions": [
+        "Псковская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 50,
+      "unique_people": 50,
+      "unique_snils": 0,
+      "unique_fio": 50,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 50,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 50,
+      "cross_uni_people": 3,
+      "source_url": "https://pskgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.8 КБ",
+      "files": [
+        {
+          "name": "eng.pskgu.ru_2019_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2019_competitive_list.xlsx",
+          "size_bytes": 8037,
+          "size_str": "7.8 КБ",
+          "rows": 50,
+          "unique_people": 50,
+          "ident": "ФИО",
+          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/5f4/6zq03a04w4oepneapvgp7cd64qk7qic4.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "pskgu.ru",
+      "vuz_short": "Pskov State University",
+      "vuz_full": "Pskov State University",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "Псковская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 59,
+      "unique_people": 59,
+      "unique_snils": 0,
+      "unique_fio": 59,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 59,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 59,
+      "cross_uni_people": 0,
+      "source_url": "https://pskgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "8.3 КБ",
+      "files": [
+        {
+          "name": "eng.pskgu.ru_2021_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2021_competitive_list.xlsx",
+          "size_bytes": 8450,
+          "size_str": "8.3 КБ",
+          "rows": 59,
+          "unique_people": 59,
+          "ident": "ФИО",
+          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/de7/xw4iooyqfags5wbfgsed7019ne5qndwc.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "pskgu.ru",
+      "vuz_short": "Pskov State University",
+      "vuz_full": "Pskov State University",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Псковская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 91,
+      "unique_people": 91,
+      "unique_snils": 0,
+      "unique_fio": 91,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 91,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 91,
+      "cross_uni_people": 3,
+      "source_url": "https://pskgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "9.7 КБ",
+      "files": [
+        {
+          "name": "eng.pskgu.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2025_competitive_list.xlsx",
+          "size_bytes": 9923,
+          "size_str": "9.7 КБ",
+          "rows": 91,
+          "unique_people": 91,
+          "ident": "ФИО",
+          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/423/6ldfaqa2x96nbkt1vpvbyh3bof4u3g9t/Postanovleniya-Uchenogo-soveta-za-2025-god.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "pskgu.ru",
       "vuz_short": "Pskov State University",
       "vuz_full": "Pskov State University",
@@ -28159,22 +30417,33 @@
       "types": [
         "Конкурсный список"
       ],
-      "ident": "СНИЛС",
-      "records": 357,
-      "unique_people": 357,
+      "ident": "СНИЛС + ФИО",
+      "records": 524,
+      "unique_people": 524,
       "unique_snils": 357,
-      "unique_fio": 0,
+      "unique_fio": 167,
       "unique_people_ge240": 0,
       "unique_snils_ge240": 0,
       "unique_fio_ge240": 0,
-      "unique_people_noscore": 357,
+      "unique_people_noscore": 524,
       "unique_snils_noscore": 357,
-      "unique_fio_noscore": 0,
-      "cross_uni_people": 1,
+      "unique_fio_noscore": 167,
+      "cross_uni_people": 5,
       "source_url": "https://pskgu.ru/",
       "folder_path": "data/russia_xlsx",
-      "size_str": "18.5 КБ",
+      "size_str": "31.6 КБ",
       "files": [
+        {
+          "name": "eng.pskgu.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/eng.pskgu.ru_2026_competitive_list.xlsx",
+          "size_bytes": 13386,
+          "size_str": "13.1 КБ",
+          "rows": 167,
+          "unique_people": 167,
+          "ident": "ФИО",
+          "source_url": "https://priem.eng.pskgu.ru/upload/constructor/cda/aov6ak2p5z5yfv6amurjvuhyopon481m/Postanovleniya-Uchenogo-soveta-za-2026-god.docx",
+          "is_dup": false
+        },
         {
           "name": "pskgu.ru_2026_competitive_list.xlsx",
           "rel_path": "data/russia_xlsx/pskgu.ru_2026_competitive_list.xlsx",
@@ -30219,7 +32488,7 @@
       "unique_people_noscore": 209,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 209,
-      "cross_uni_people": 7,
+      "cross_uni_people": 8,
       "source_url": "https://www.rsuh.ru",
       "folder_path": "data/russia_xlsx",
       "size_str": "15.7 КБ",
@@ -30409,6 +32678,86 @@
           "unique_people": 91,
           "ident": "ФИО",
           "source_url": "https://rzgmu.ru/upload/priem/dovuz/spisok_medlab26.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "s-vfu.ru",
+      "vuz_short": "Северо-Восточный федеральный университет и",
+      "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования «Северо-Восточный федеральный университет имени М.К. Аммосова»",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Республика Саха (Якутия)"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 12,
+      "unique_people": 12,
+      "unique_snils": 0,
+      "unique_fio": 12,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 12,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 12,
+      "cross_uni_people": 0,
+      "source_url": "https://s-vfu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.9 КБ",
+      "files": [
+        {
+          "name": "s-vfu.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/s-vfu.ru_2025_competitive_list.xlsx",
+          "size_bytes": 6044,
+          "size_str": "5.9 КБ",
+          "rows": 12,
+          "unique_people": 12,
+          "ident": "ФИО",
+          "source_url": "https://priem.s-vfu.ru/wp-content/uploads/2026/05/Список-школ-АСВУОО-2025-2026-уч.-г..pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "samgtu.ru",
+      "vuz_short": "samgtu.ru",
+      "vuz_full": "samgtu.ru",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 280,
+      "unique_people": 280,
+      "unique_snils": 0,
+      "unique_fio": 280,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 280,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 280,
+      "cross_uni_people": 3,
+      "source_url": "https://samgtu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "18.5 КБ",
+      "files": [
+        {
+          "name": "samgtu.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/samgtu.ru_2026_competitive_list.xlsx",
+          "size_bytes": 18980,
+          "size_str": "18.5 КБ",
+          "rows": 280,
+          "unique_people": 280,
+          "ident": "ФИО",
+          "source_url": "https://samgtu.ru/uploads/redactor/%D0%A0%D0%95%D0%97%D0%A3%D0%9B%D0%AC%D0%A2%D0%90%D0%A2%D0%AB_2026_IT-%D0%A1%D1%82%D0%B0%D1%80%D1%82.pdf",
           "is_dup": false
         }
       ]
@@ -30642,7 +32991,7 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "cross_uni_people": 81,
+      "cross_uni_people": 84,
       "source_url": "https://www.samsmu.ru/abiturientu/",
       "folder_path": "data/partner_xlsx",
       "size_str": "63.2 КБ",
@@ -30851,7 +33200,7 @@
       "unique_people_noscore": 124,
       "unique_snils_noscore": 124,
       "unique_fio_noscore": 0,
-      "cross_uni_people": 131,
+      "cross_uni_people": 132,
       "source_url": "https://www.sevsu.ru/univers/abiturientu/",
       "folder_path": "data/partner_xlsx",
       "size_str": "245.7 КБ",
@@ -31041,7 +33390,7 @@
       "unique_people_noscore": 1974,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1974,
-      "cross_uni_people": 15,
+      "cross_uni_people": 17,
       "source_url": "https://sfedu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "88.5 КБ",
@@ -31238,6 +33587,326 @@
       ]
     },
     {
+      "cid": "sgap.ru",
+      "vuz_short": "Saratov State Academy of Law",
+      "vuz_full": "Saratov State Academy of Law",
+      "year": "2019",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 98,
+      "unique_people": 98,
+      "unique_snils": 0,
+      "unique_fio": 98,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 98,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 98,
+      "cross_uni_people": 98,
+      "source_url": "https://sgap.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "10.0 КБ",
+      "files": [
+        {
+          "name": "sgap.ru_2019_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/sgap.ru_2019_competitive_list.xlsx",
+          "size_bytes": 10279,
+          "size_str": "10.0 КБ",
+          "rows": 98,
+          "unique_people": 98,
+          "ident": "ФИО",
+          "source_url": "https://sgap.ru/documents/rating/rating1920.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "sgap.ru",
+      "vuz_short": "Saratov State Academy of Law",
+      "vuz_full": "Saratov State Academy of Law",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 101,
+      "unique_people": 101,
+      "unique_snils": 0,
+      "unique_fio": 101,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 101,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 101,
+      "cross_uni_people": 101,
+      "source_url": "https://sgap.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "10.2 КБ",
+      "files": [
+        {
+          "name": "sgap.ru_2020_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/sgap.ru_2020_competitive_list.xlsx",
+          "size_bytes": 10480,
+          "size_str": "10.2 КБ",
+          "rows": 101,
+          "unique_people": 101,
+          "ident": "ФИО",
+          "source_url": "https://sgap.ru/documents/rating/rating2021.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "sgap.ru",
+      "vuz_short": "Saratov State Academy of Law",
+      "vuz_full": "Saratov State Academy of Law",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 10,
+      "unique_people": 10,
+      "unique_snils": 0,
+      "unique_fio": 10,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 10,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 10,
+      "cross_uni_people": 10,
+      "source_url": "https://sgap.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.8 КБ",
+      "files": [
+        {
+          "name": "sgap.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/sgap.ru_2025_competitive_list.xlsx",
+          "size_bytes": 5902,
+          "size_str": "5.8 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://sgap.ru/documents/rating/rating2026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "sgap.ru",
+      "vuz_short": "Saratov State Academy of Law",
+      "vuz_full": "Saratov State Academy of Law",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 9,
+      "unique_people": 9,
+      "unique_snils": 9,
+      "unique_fio": 0,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 9,
+      "unique_snils_noscore": 9,
+      "unique_fio_noscore": 0,
+      "cross_uni_people": 9,
+      "source_url": "https://sgap.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.6 КБ",
+      "files": [
+        {
+          "name": "sgap.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/sgap.ru_2026_competitive_list.xlsx",
+          "size_bytes": 5689,
+          "size_str": "5.6 КБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "СНИЛС",
+          "source_url": "https://sgap.ru/documents/ysssla27082026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "sgsha.ru",
+      "vuz_short": "Смоленская государственная сельскохозяйств",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Смоленская государственная сельскохозяйственная академия»",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Смоленская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 43,
+      "unique_people": 43,
+      "unique_snils": 0,
+      "unique_fio": 43,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 43,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 43,
+      "cross_uni_people": 1,
+      "source_url": "https://sgsha.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.6 КБ",
+      "files": [
+        {
+          "name": "sgsha.ru_unknown_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/sgsha.ru_unknown_competitive_list.xlsx",
+          "size_bytes": 7773,
+          "size_str": "7.6 КБ",
+          "rows": 43,
+          "unique_people": 43,
+          "ident": "ФИО",
+          "source_url": "https://sgsha.ru/files/sotrudnikam/Список_педагогических_работников_истекает_трудовой_договор.xlsx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "sgsha.ru",
+      "vuz_short": "Смоленская государственная сельскохозяйств",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Смоленская государственная сельскохозяйственная академия»",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Смоленская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 211,
+      "unique_people": 211,
+      "unique_snils": 0,
+      "unique_fio": 211,
+      "unique_people_ge240": 9,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 9,
+      "unique_people_noscore": 93,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 93,
+      "cross_uni_people": 5,
+      "source_url": "https://sgsha.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "15.7 КБ",
+      "files": [
+        {
+          "name": "sgsha.ru_2025_order.xlsx",
+          "rel_path": "data/russia_xlsx/sgsha.ru_2025_order.xlsx",
+          "size_bytes": 16115,
+          "size_str": "15.7 КБ",
+          "rows": 211,
+          "unique_people": 211,
+          "ident": "ФИО",
+          "source_url": "https://sgsha.ru/files/abitur/prikazy_o_zachislenii/2025_397-у_от_29.08_По_договору.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "sgsha.ru",
+      "vuz_short": "Смоленская государственная сельскохозяйств",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Смоленская государственная сельскохозяйственная академия»",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Смоленская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 28,
+      "unique_people": 28,
+      "unique_snils": 28,
+      "unique_fio": 0,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 28,
+      "unique_snils_noscore": 28,
+      "unique_fio_noscore": 0,
+      "cross_uni_people": 0,
+      "source_url": "https://sgsha.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "6.4 КБ",
+      "files": [
+        {
+          "name": "sgsha.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/sgsha.ru_2026_order.xlsx",
+          "size_bytes": 6563,
+          "size_str": "6.4 КБ",
+          "rows": 28,
+          "unique_people": 28,
+          "ident": "СНИЛС",
+          "source_url": "https://sgsha.ru/files/abitur/prikazy_o_zachislenii/2026_579-у_от_27.10_По_договору_СПО.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "sgu.ru",
+      "vuz_short": "Саратовский государственный университет им",
+      "vuz_full": "Саратовский государственный университет имени Н. Г. Чернышевского",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "Саратовская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1,
+      "cross_uni_people": 0,
+      "source_url": "https://sgu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "sgu.ru_2024_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/sgu.ru_2024_competitive_list.xlsx",
+          "size_bytes": 5388,
+          "size_str": "5.3 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://www.sgu.ru/sites/default/files/page/files/call-center-answers-2024.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "shepkinskoe.ru",
       "vuz_short": "ВТУ им. Щепкина",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Высшее театральное училище (институт) им.М.С.Щепкина при Государственном академическом Малом театре России\"",
@@ -31302,7 +33971,7 @@
       "unique_people_noscore": 309,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 309,
-      "cross_uni_people": 3,
+      "cross_uni_people": 5,
       "source_url": "https://sibsport.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "20.0 КБ",
@@ -31384,7 +34053,7 @@
       "unique_people_noscore": 105,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 105,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "source_url": "https://sibsport.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "10.5 КБ",
@@ -31642,7 +34311,7 @@
       "unique_people_noscore": 981,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 981,
-      "cross_uni_people": 16,
+      "cross_uni_people": 19,
       "source_url": "https://www.smolgu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "52.9 КБ",
@@ -32023,6 +34692,47 @@
           "unique_people": 9,
           "ident": "СНИЛС",
           "source_url": "https://abiturient.smolgu.ru/upload/iblock/653/6al1jayzs4yn8n3jpw9p30jy93pl6xi5/Приказ о зачислении от 28 сентября (специалитет, заочная форма, внебюджет).pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "smtu.ru",
+      "vuz_short": "Санкт-Петербургский государственный морско",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Санкт-Петербургский государственный морской технический университет»",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 550,
+      "unique_people": 550,
+      "unique_snils": 0,
+      "unique_fio": 550,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 550,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 550,
+      "cross_uni_people": 9,
+      "source_url": "https://smtu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "32.1 КБ",
+      "files": [
+        {
+          "name": "smtu.ru_2020_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/smtu.ru_2020_competitive_list.xlsx",
+          "size_bytes": 32883,
+          "size_str": "32.1 КБ",
+          "rows": 550,
+          "unique_people": 550,
+          "ident": "ФИО",
+          "source_url": "https://isu.smtu.ru/abit_rating_view/435/66bf035d2e0c98d264f404b03346b72020af97dc6184788a2b0cf08ced086b51/",
           "is_dup": false
         }
       ]
@@ -32630,6 +35340,170 @@
       ]
     },
     {
+      "cid": "spbti.ru",
+      "vuz_short": "Санкт-Петербургский государственный технол",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Санкт-Петербургский государственный технологический институт (технический университет)»",
+      "year": "2019",
+      "slice": "russia",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 37,
+      "unique_people": 37,
+      "unique_snils": 0,
+      "unique_fio": 37,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 37,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 37,
+      "cross_uni_people": 0,
+      "source_url": "https://spbti.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.3 КБ",
+      "files": [
+        {
+          "name": "spbti.ru_2019_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/spbti.ru_2019_competitive_list.xlsx",
+          "size_bytes": 7430,
+          "size_str": "7.3 КБ",
+          "rows": 37,
+          "unique_people": 37,
+          "ident": "ФИО",
+          "source_url": "https://spbti.ru/files/140/%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B0%D0%B4%D0%B0-%D0%BA%D1%80%D0%BD%D0%BA%D1%83%D1%80%D1%81%202019%20%D0%9A%D1%83%D1%80%D0%B1%D0%B0%D1%82%D0%BE%D0%B2%20%D0%92%D0%AF/2019I_.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "spbti.ru",
+      "vuz_short": "Санкт-Петербургский государственный технол",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Санкт-Петербургский государственный технологический институт (технический университет)»",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 136,
+      "unique_people": 136,
+      "unique_snils": 0,
+      "unique_fio": 136,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 136,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 136,
+      "cross_uni_people": 2,
+      "source_url": "https://spbti.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "12.8 КБ",
+      "files": [
+        {
+          "name": "spbti.ru_2020_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/spbti.ru_2020_competitive_list.xlsx",
+          "size_bytes": 13101,
+          "size_str": "12.8 КБ",
+          "rows": 136,
+          "unique_people": 136,
+          "ident": "ФИО",
+          "source_url": "https://spbti.ru/public/userfiles/2/Kurbatov/%D0%9A%D1%83%D1%80%D0%B1%D0%B0%D1%82%D0%BE%D0%B2%202026/%D0%98%D1%82%D0%BE%D0%B3%D0%B8%20%D0%BE%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%82%D1%83%D1%80%D0%B0%20XVI%20%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9%20%D0%BE%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B0%D0%B4%D1%8B-%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81%D0%B0%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%92.%D0%AF.%D0%9A%D1%83%D1%80%D0%B1%D0%B0%D1%82%D0%BE%D0%B2%D0%B0_2026%20%D0%B4%D0%BE%D0%B1%20%D0%A1%D0%9F%D0%9E.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "spbti.ru",
+      "vuz_short": "Санкт-Петербургский государственный технол",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Санкт-Петербургский государственный технологический институт (технический университет)»",
+      "year": "2022",
+      "slice": "russia",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1,
+      "cross_uni_people": 1,
+      "source_url": "https://spbti.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.2 КБ",
+      "files": [
+        {
+          "name": "spbti.ru_2022_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/spbti.ru_2022_competitive_list.xlsx",
+          "size_bytes": 5370,
+          "size_str": "5.2 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://spbti.ru/public/userfiles/2/aspdoc/2022/Obrazec.xlsx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "spbti.ru",
+      "vuz_short": "Санкт-Петербургский государственный технол",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Санкт-Петербургский государственный технологический институт (технический университет)»",
+      "year": "2024",
+      "slice": "russia",
+      "regions": [
+        "г. Санкт-Петербург"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 38,
+      "unique_people": 38,
+      "unique_snils": 0,
+      "unique_fio": 38,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 38,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 38,
+      "cross_uni_people": 0,
+      "source_url": "https://spbti.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.6 КБ",
+      "files": [
+        {
+          "name": "spbti.ru_2024_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/spbti.ru_2024_competitive_list.xlsx",
+          "size_bytes": 7759,
+          "size_str": "7.6 КБ",
+          "rows": 38,
+          "unique_people": 38,
+          "ident": "ФИО",
+          "source_url": "https://spbti.ru/public/userfiles/2/Kurbatov/%D0%98%D1%82%D0%BE%D0%B3%D0%B8%20%D0%BE%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%82%D1%83%D1%80%D0%B0%20XIV%20%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9%20%D0%BE%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B0%D0%B4%D1%8B-%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81%D0%B0%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%20%D0%92.%D0%AF.%D0%9A%D1%83%D1%80%D0%B1%D0%B0%D1%82%D0%BE%D0%B2%D0%B0%20fin_2024.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "spmi.ru",
       "vuz_short": "СПбГУ (Горный)",
       "vuz_full": "Санкт-Петербургский горный университет",
@@ -33077,6 +35951,170 @@
       ]
     },
     {
+      "cid": "ssla.ru",
+      "vuz_short": "Саратовская государственная юридическая ак",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Саратовская государственная юридическая академия\"",
+      "year": "2019",
+      "slice": "russia",
+      "regions": [
+        "Саратовская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 98,
+      "unique_people": 98,
+      "unique_snils": 0,
+      "unique_fio": 98,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 98,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 98,
+      "cross_uni_people": 98,
+      "source_url": "https://news2.ssla.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "10.0 КБ",
+      "files": [
+        {
+          "name": "news2.ssla.ru_2019_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/news2.ssla.ru_2019_competitive_list.xlsx",
+          "size_bytes": 10278,
+          "size_str": "10.0 КБ",
+          "rows": 98,
+          "unique_people": 98,
+          "ident": "ФИО",
+          "source_url": "https://news2.ssla.ru/documents/rating/rating1920.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ssla.ru",
+      "vuz_short": "Саратовская государственная юридическая ак",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Саратовская государственная юридическая академия\"",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "Саратовская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 101,
+      "unique_people": 101,
+      "unique_snils": 0,
+      "unique_fio": 101,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 101,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 101,
+      "cross_uni_people": 101,
+      "source_url": "https://news2.ssla.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "10.2 КБ",
+      "files": [
+        {
+          "name": "news2.ssla.ru_2020_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/news2.ssla.ru_2020_competitive_list.xlsx",
+          "size_bytes": 10477,
+          "size_str": "10.2 КБ",
+          "rows": 101,
+          "unique_people": 101,
+          "ident": "ФИО",
+          "source_url": "https://news2.ssla.ru/documents/rating/rating2021.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ssla.ru",
+      "vuz_short": "Саратовская государственная юридическая ак",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Саратовская государственная юридическая академия\"",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Саратовская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 10,
+      "unique_people": 10,
+      "unique_snils": 0,
+      "unique_fio": 10,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 10,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 10,
+      "cross_uni_people": 10,
+      "source_url": "https://news2.ssla.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.8 КБ",
+      "files": [
+        {
+          "name": "news2.ssla.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/news2.ssla.ru_2025_competitive_list.xlsx",
+          "size_bytes": 5907,
+          "size_str": "5.8 КБ",
+          "rows": 10,
+          "unique_people": 10,
+          "ident": "ФИО",
+          "source_url": "https://news2.ssla.ru/documents/rating/rating2026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ssla.ru",
+      "vuz_short": "Саратовская государственная юридическая ак",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Саратовская государственная юридическая академия\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Саратовская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "СНИЛС",
+      "records": 9,
+      "unique_people": 9,
+      "unique_snils": 9,
+      "unique_fio": 0,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 9,
+      "unique_snils_noscore": 9,
+      "unique_fio_noscore": 0,
+      "cross_uni_people": 9,
+      "source_url": "https://news2.ssla.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.6 КБ",
+      "files": [
+        {
+          "name": "news2.ssla.ru_2026_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/news2.ssla.ru_2026_competitive_list.xlsx",
+          "size_bytes": 5692,
+          "size_str": "5.6 КБ",
+          "rows": 9,
+          "unique_people": 9,
+          "ident": "СНИЛС",
+          "source_url": "https://news2.ssla.ru/documents/ysssla27082026.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "ssmu.ru",
       "vuz_short": "СибГМУ",
       "vuz_full": "Сибирский государственный медицинский университет",
@@ -33140,7 +36178,7 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "cross_uni_people": 15,
+      "cross_uni_people": 17,
       "source_url": "https://stgau.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "64.0 КБ",
@@ -33676,6 +36714,47 @@
       ]
     },
     {
+      "cid": "swsu.ru",
+      "vuz_short": "Юго-Западный государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Юго-Западный государственный университет\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Курская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 2,
+      "unique_people": 2,
+      "unique_snils": 0,
+      "unique_fio": 2,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 2,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 2,
+      "cross_uni_people": 1,
+      "source_url": "https://swsu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "swsu.ru_unknown_order.xlsx",
+          "rel_path": "data/russia_xlsx/swsu.ru_unknown_order.xlsx",
+          "size_bytes": 5426,
+          "size_str": "5.3 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://www.ee.swsu.ru/download.php?FILE_NAME=request_asp_19.docx",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "syktsu.ru",
       "vuz_short": "СыктГУ",
       "vuz_full": "Сыктывкарский государственный университет имени Питирима Сорокина",
@@ -33957,7 +37036,7 @@
       "unique_people_noscore": 82,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 82,
-      "cross_uni_people": 1,
+      "cross_uni_people": 2,
       "source_url": "https://tgmu.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "9.3 КБ",
@@ -34814,7 +37893,7 @@
       "unique_people_noscore": 784,
       "unique_snils_noscore": 193,
       "unique_fio_noscore": 591,
-      "cross_uni_people": 6,
+      "cross_uni_people": 7,
       "source_url": "https://tsutmb.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "45.0 КБ",
@@ -35573,6 +38652,211 @@
       ]
     },
     {
+      "cid": "ulsu.ru",
+      "vuz_short": "Ульяновский государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Ульяновский государственный университет»",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Ульяновская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 376,
+      "unique_people": 376,
+      "unique_snils": 376,
+      "unique_fio": 0,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 376,
+      "unique_snils_noscore": 376,
+      "unique_fio_noscore": 0,
+      "cross_uni_people": 0,
+      "source_url": "https://ulsu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "19.1 КБ",
+      "files": [
+        {
+          "name": "ulsu.ru_unknown_order.xlsx",
+          "rel_path": "data/russia_xlsx/ulsu.ru_unknown_order.xlsx",
+          "size_bytes": 19513,
+          "size_str": "19.1 КБ",
+          "rows": 376,
+          "unique_people": 376,
+          "ident": "СНИЛС",
+          "source_url": "https://abiturient.ulsu.ru/media/tile/%D0%B2%D0%B1_%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_01.10.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ulsu.ru",
+      "vuz_short": "Ульяновский государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Ульяновский государственный университет»",
+      "year": "2020",
+      "slice": "russia",
+      "regions": [
+        "Ульяновская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 5,
+      "unique_people": 5,
+      "unique_snils": 0,
+      "unique_fio": 5,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 5,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 5,
+      "cross_uni_people": 0,
+      "source_url": "https://ulsu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.6 КБ",
+      "files": [
+        {
+          "name": "ulsu.ru_2020_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/ulsu.ru_2020_competitive_list.xlsx",
+          "size_bytes": 5764,
+          "size_str": "5.6 КБ",
+          "rows": 5,
+          "unique_people": 5,
+          "ident": "ФИО",
+          "source_url": "https://www.ulsu.ru/media/uploads/970559%40mail.ru/2024/06/07/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%B2%D1%81%D1%82%D1%83%D0%BF%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D0%BD%D0%B8%D0%B9%20%D0%BC%D0%B0%D0%B3.%20%D0%9B%D0%94%202024.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ulsu.ru",
+      "vuz_short": "Ульяновский государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Ульяновский государственный университет»",
+      "year": "2021",
+      "slice": "russia",
+      "regions": [
+        "Ульяновская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 7,
+      "unique_people": 7,
+      "unique_snils": 0,
+      "unique_fio": 7,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 7,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 7,
+      "cross_uni_people": 0,
+      "source_url": "https://ulsu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.8 КБ",
+      "files": [
+        {
+          "name": "ulsu.ru_2021_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/ulsu.ru_2021_competitive_list.xlsx",
+          "size_bytes": 5894,
+          "size_str": "5.8 КБ",
+          "rows": 7,
+          "unique_people": 7,
+          "ident": "ФИО",
+          "source_url": "https://www.ulsu.ru/media/uploads/970559%40mail.ru/2021/07/02/%D0%A5%D0%B8%D0%BC%D0%B8%D1%8F.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ulsu.ru",
+      "vuz_short": "Ульяновский государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Ульяновский государственный университет»",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [
+        "Ульяновская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 2,
+      "unique_people": 2,
+      "unique_snils": 0,
+      "unique_fio": 2,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 2,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 2,
+      "cross_uni_people": 0,
+      "source_url": "https://ulsu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.4 КБ",
+      "files": [
+        {
+          "name": "ulsu.ru_2023_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/ulsu.ru_2023_competitive_list.xlsx",
+          "size_bytes": 5548,
+          "size_str": "5.4 КБ",
+          "rows": 2,
+          "unique_people": 2,
+          "ident": "ФИО",
+          "source_url": "https://ulsu.ru/media/uploads/970559%40mail.ru/2023/06/22/%D0%9F%D0%A0%D0%9E%D0%93%D0%A0%D0%90%D0%9C%D0%9C%D0%90_%D0%B2%D1%81%D1%82%D1%83%D0%BF%D0%B8%D1%82.%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC._%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82_%D0%9C%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "ulsu.ru",
+      "vuz_short": "Ульяновский государственный университет",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Ульяновский государственный университет»",
+      "year": "2025",
+      "slice": "russia",
+      "regions": [
+        "Ульяновская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 4,
+      "unique_people": 4,
+      "unique_snils": 0,
+      "unique_fio": 4,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 4,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 4,
+      "cross_uni_people": 0,
+      "source_url": "https://ulsu.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.5 КБ",
+      "files": [
+        {
+          "name": "ulsu.ru_2025_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/ulsu.ru_2025_competitive_list.xlsx",
+          "size_bytes": 5664,
+          "size_str": "5.5 КБ",
+          "rows": 4,
+          "unique_people": 4,
+          "ident": "ФИО",
+          "source_url": "https://www.ulsu.ru/media/uploads/lunavaliente619%40gmail.com/2025/06/03/Программа_магистратура_вступительный_Психология_2025.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "uni-dubna.ru",
       "vuz_short": "Дубна",
       "vuz_full": "Государственный университет «Дубна»",
@@ -35950,6 +39234,47 @@
           "unique_people": 14,
           "ident": "ФИО",
           "source_url": "http://www.unn.ru/sveden/files/orders/2025/04/spis_kand_kaf_1.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "usma.ru",
+      "vuz_short": "Уральский государственный медицинский унив",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования \"Уральский государственный медицинский университет\" Министерства здравоохранения Российской Федерации",
+      "year": "2023",
+      "slice": "russia",
+      "regions": [
+        "Свердловская область"
+      ],
+      "types": [
+        "Конкурсный список"
+      ],
+      "ident": "ФИО",
+      "records": 1,
+      "unique_people": 1,
+      "unique_snils": 0,
+      "unique_fio": 1,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 1,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 1,
+      "cross_uni_people": 0,
+      "source_url": "https://usma.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "5.3 КБ",
+      "files": [
+        {
+          "name": "usma.ru_2023_competitive_list.xlsx",
+          "rel_path": "data/russia_xlsx/usma.ru_2023_competitive_list.xlsx",
+          "size_bytes": 5435,
+          "size_str": "5.3 КБ",
+          "rows": 1,
+          "unique_people": 1,
+          "ident": "ФИО",
+          "source_url": "https://usma.ru/wp-content/uploads/2023/11/ППС_Магистратура-Психология-_замена_27_11.pdf",
           "is_dup": false
         }
       ]
@@ -36408,6 +39733,58 @@
       ]
     },
     {
+      "cid": "vepi.ru",
+      "vuz_short": "образовательная организация высшего образо",
+      "vuz_full": "Автономная некоммерческая образовательная организация высшего образования \"Воронежский экономико-правовой институт\"",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Белгородская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "ФИО",
+      "records": 306,
+      "unique_people": 153,
+      "unique_snils": 0,
+      "unique_fio": 153,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 153,
+      "unique_snils_noscore": 0,
+      "unique_fio_noscore": 153,
+      "cross_uni_people": 0,
+      "source_url": "https://oskol.vepi.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "25.3 КБ",
+      "files": [
+        {
+          "name": "oskol.vepi.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/oskol.vepi.ru_2026_order.xlsx",
+          "size_bytes": 12959,
+          "size_str": "12.7 КБ",
+          "rows": 153,
+          "unique_people": 153,
+          "ident": "ФИО",
+          "source_url": "https://vepi.ru/wp-content/uploads/upfiles/abitur/all/all/2026/pr_z/vrn/spo/o/fspo/Prikaz_zach_spo-150101_26.11.2026.pdf?per=823858",
+          "is_dup": false
+        },
+        {
+          "name": "vepi.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/vepi.ru_2026_order.xlsx",
+          "size_bytes": 12959,
+          "size_str": "12.7 КБ",
+          "rows": 153,
+          "unique_people": 153,
+          "ident": "ФИО",
+          "source_url": "https://vepi.ru/wp-content/uploads/upfiles/abitur/all/all/2026/pr_z/vrn/spo/o/fspo/Prikaz_zach_spo-150101_26.11.2026.pdf?per=646368",
+          "is_dup": false
+        }
+      ]
+    },
+    {
       "cid": "vgltu.ru",
       "vuz_short": "Воронежский государственный лесотехнически",
       "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Воронежский государственный лесотехнический университет имени Г.Ф. Морозова»",
@@ -36770,7 +40147,7 @@
       "unique_people_noscore": 21,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 21,
-      "cross_uni_people": 25,
+      "cross_uni_people": 29,
       "source_url": "https://www.voenmeh.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "90.9 КБ",
@@ -36989,6 +40366,47 @@
           "unique_people": 1730,
           "ident": "СНИЛС",
           "source_url": "https://priem.voenmeh.ru/f/no307-sk_ot_06082024.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "volgmed.ru",
+      "vuz_short": "Волгоградский государственный медицинский",
+      "vuz_full": "Федеральное государственное бюджетное образовательное учреждение высшего образования «Волгоградский государственный медицинский университет» Министерства здравоохранения Российской Федерации",
+      "year": "2026",
+      "slice": "russia",
+      "regions": [
+        "Волгоградская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 225,
+      "unique_people": 225,
+      "unique_snils": 225,
+      "unique_fio": 0,
+      "unique_people_ge240": 26,
+      "unique_snils_ge240": 26,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 146,
+      "unique_snils_noscore": 146,
+      "unique_fio_noscore": 0,
+      "cross_uni_people": 2,
+      "source_url": "https://volgmed.ru/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "14.1 КБ",
+      "files": [
+        {
+          "name": "volgmed.ru_2026_order.xlsx",
+          "rel_path": "data/russia_xlsx/volgmed.ru_2026_order.xlsx",
+          "size_bytes": 14449,
+          "size_str": "14.1 КБ",
+          "rows": 225,
+          "unique_people": 225,
+          "ident": "СНИЛС",
+          "source_url": "https://abiturient.volgmed.ru/upload/constructor/7dd/sg2xlhdx7o0bfqsxw1uvsc1v3fx1v4i6.pdf",
           "is_dup": false
         }
       ]
@@ -37395,6 +40813,47 @@
           "unique_people": 5,
           "ident": "СНИЛС",
           "source_url": "https://xn--80ajk9a.xn--80acgfbsl1azdqr.xn--p1ai/files/Поступление/Приемная_кампания/2022/Приказы_о_зачислении/2022.07.30_Сведения_о_зачислении_ЗАОЧНОЕ_Особое_право.pdf",
+          "is_dup": false
+        }
+      ]
+    },
+    {
+      "cid": "xn--h1aamx9c.xn--p1ai",
+      "vuz_short": "Институт информационных технологий экономи",
+      "vuz_full": "Автономная некоммерческая организация высшего образования \"Институт информационных технологий экономики и менеджмента\"",
+      "year": "",
+      "slice": "russia",
+      "regions": [
+        "Московская область"
+      ],
+      "types": [
+        "Приказ о зачислении"
+      ],
+      "ident": "СНИЛС",
+      "records": 43,
+      "unique_people": 43,
+      "unique_snils": 43,
+      "unique_fio": 0,
+      "unique_people_ge240": 0,
+      "unique_snils_ge240": 0,
+      "unique_fio_ge240": 0,
+      "unique_people_noscore": 43,
+      "unique_snils_noscore": 43,
+      "unique_fio_noscore": 0,
+      "cross_uni_people": 0,
+      "source_url": "https://xn--h1aamx9c.xn--p1ai/",
+      "folder_path": "data/russia_xlsx",
+      "size_str": "7.0 КБ",
+      "files": [
+        {
+          "name": "xn--h1aamx9c.xn--p1ai_unknown_order.xlsx",
+          "rel_path": "data/russia_xlsx/xn--h1aamx9c.xn--p1ai_unknown_order.xlsx",
+          "size_bytes": 7131,
+          "size_str": "7.0 КБ",
+          "rows": 43,
+          "unique_people": 43,
+          "ident": "СНИЛС",
+          "source_url": "https://xn--h1aamx9c.xn--p1ai/404/абитуриент/заявления%20абитуриентов.docx",
           "is_dup": false
         }
       ]
