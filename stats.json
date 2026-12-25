@@ -1,5 +1,5 @@
 {
-  "generated_at": "25.12.2026 12:30",
+  "generated_at": "25.12.2026 12:35",
   "totals": {
     "files_unique": 824,
     "universities": 321,
@@ -6963,8 +6963,8 @@
       "records": 4297,
       "cross_uni_people": 110,
       "files_count": 3,
-      "size_bytes": 172086,
-      "size_str": "168.1 КБ",
+      "size_bytes": 188174,
+      "size_str": "183.8 КБ",
       "source_url": "https://www.uniyar.ac.ru/"
     },
     {
@@ -49688,13 +49688,13 @@
       "cross_uni_people": 77,
       "source_url": "https://www.uniyar.ac.ru/",
       "folder_path": "data/partner_xlsx",
-      "size_str": "96.3 КБ",
+      "size_str": "112.1 КБ",
       "files": [
         {
           "name": "ЯрГУ_2022_объединённый.xlsx",
           "rel_path": "data/partner_xlsx/ЯрГУ_2022_объединённый.xlsx",
-          "size_bytes": 48153,
-          "size_str": "47.0 КБ",
+          "size_bytes": 64241,
+          "size_str": "62.7 КБ",
           "rows": 818,
           "unique_people": 818,
           "ident": "СНИЛС",
