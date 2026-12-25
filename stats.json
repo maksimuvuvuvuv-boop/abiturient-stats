@@ -1,5 +1,5 @@
 {
-  "generated_at": "25.12.2026 14:57",
+  "generated_at": "25.12.2026 15:22",
   "totals": {
     "files_unique": 824,
     "universities": 321,
@@ -71,6 +71,7 @@
     "unique_tg_accounts": 8658,
     "unique_tg_accounts_nomale": 8574,
     "unique_tg_accounts_all": 13537,
+    "unique_tg_accounts_all_nomale": 12859,
     "people_with_tg": 8673,
     "people_with_tg_nomale": 8589,
     "snils_with_tg_nomale": 8028,
@@ -112,7 +113,11 @@
     "conflict_tg_multi_people": 27,
     "conflict_person_multi_tg": 12,
     "conflict_snils_multi_fio": 4,
-    "unmatched_tg_people": 4979
+    "unmatched_tg_people": 4979,
+    "unmatched_tg_people_nomale": 4381,
+    "unmatched_tg_male": 598,
+    "unmatched_tg_female": 3803,
+    "unmatched_tg_unknown": 578
   },
   "slices": {
     "russia": {
