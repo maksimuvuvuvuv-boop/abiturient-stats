@@ -1,14 +1,14 @@
 {
-  "generated_at": "25.12.2026 13:38",
+  "generated_at": "25.12.2026 13:43",
   "totals": {
-    "files_unique": 825,
-    "universities": 322,
-    "regions": 77,
-    "records": 457977,
-    "rows_ge240": 172578,
+    "files_unique": 824,
+    "universities": 321,
+    "regions": 76,
+    "records": 455568,
+    "rows_ge240": 170169,
     "fio_occ": 71716,
     "fio_init_occ": 23,
-    "snils_occ": 386238,
+    "snils_occ": 383829,
     "unique_snils": 253660,
     "unique_fio_full": 67213,
     "unique_fio_init": 18,
@@ -20,42 +20,42 @@
     "unique_snils_noscore": 26565,
     "unique_fio_noscore": 42640,
     "unique_people_noscore": 69205,
-    "cross_uni_snils": 9857,
+    "cross_uni_snils": 7607,
     "cross_uni_fio": 552,
-    "cross_uni_people": 10409,
+    "cross_uni_people": 8159,
     "ocr_pages": 0,
     "ocr_pending_files": 0,
-    "unique_people_with_tg": 7273,
-    "unique_snils_with_tg": 7273,
+    "unique_people_with_tg": 7680,
+    "unique_snils_with_tg": 7680,
     "unique_fio_with_tg": 0,
-    "tg_coverage_pct": 2.27,
-    "unique_snils_enriched_fio": 16386,
-    "files_total": 825,
+    "tg_coverage_pct": 2.39,
+    "unique_snils_enriched_fio": 17196,
+    "files_total": 824,
     "byte_dup_extra": 0
   },
   "telegram": {
-    "unique_tg_accounts": 7270,
-    "unique_tg_accounts_all": 7270,
-    "people_with_tg": 7273,
-    "coverage_total_pct": 2.27,
-    "snils_with_tg": 7273,
-    "snils_coverage_pct": 2.87,
+    "unique_tg_accounts": 7677,
+    "unique_tg_accounts_all": 7677,
+    "people_with_tg": 7680,
+    "coverage_total_pct": 2.39,
+    "snils_with_tg": 7680,
+    "snils_coverage_pct": 3.03,
     "fio_with_tg": 0,
     "fio_coverage_pct": 0.0,
-    "ge240_with_tg": 7273,
-    "ge240_coverage_pct": 6.52,
+    "ge240_with_tg": 7680,
+    "ge240_coverage_pct": 6.89,
     "noscore_with_tg": 0,
     "noscore_coverage_pct": 0.0,
     "lt240_with_tg": 0,
     "lt240_coverage_pct": 0.0,
-    "snils_enriched_fio": 16386,
-    "snils_enriched_fio_pct": 6.46,
-    "snils_fio_cross_matched": 308,
+    "snils_enriched_fio": 17196,
+    "snils_enriched_fio_pct": 6.78,
+    "snils_fio_cross_matched": 335,
     "files_with_tg_count": 18,
     "files_tg_parsed_count": 18,
-    "files_total_unique": 825,
+    "files_total_unique": 824,
     "files_tg_parsed_pct": 2.18,
-    "tg_match_files_count": 0,
+    "tg_match_files_count": 1,
     "conflict_tg_multi_people": 3,
     "conflict_person_multi_tg": 0,
     "conflict_snils_multi_fio": 0,
@@ -87,21 +87,21 @@
       "cross_uni_people": 396,
       "ocr_pages": 0,
       "ocr_pending_files": 0,
-      "unique_people_with_tg": 562,
-      "unique_snils_with_tg": 562,
+      "unique_people_with_tg": 563,
+      "unique_snils_with_tg": 563,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.52,
-      "unique_snils_enriched_fio": 1095
+      "tg_coverage_pct": 0.53,
+      "unique_snils_enriched_fio": 1096
     },
     "partner": {
-      "files_unique": 304,
-      "universities": 116,
-      "regions": 47,
-      "records": 310562,
-      "rows_ge240": 150411,
+      "files_unique": 303,
+      "universities": 115,
+      "regions": 46,
+      "records": 308153,
+      "rows_ge240": 148002,
       "fio_occ": 1725,
       "fio_init_occ": 0,
-      "snils_occ": 308837,
+      "snils_occ": 306428,
       "unique_snils": 206776,
       "unique_fio_full": 1656,
       "unique_fio_init": 0,
@@ -113,16 +113,16 @@
       "unique_snils_noscore": 8186,
       "unique_fio_noscore": 0,
       "unique_people_noscore": 8186,
-      "cross_uni_snils": 8136,
+      "cross_uni_snils": 5885,
       "cross_uni_fio": 68,
-      "cross_uni_people": 8204,
+      "cross_uni_people": 5953,
       "ocr_pages": 0,
       "ocr_pending_files": 0,
-      "unique_people_with_tg": 7273,
-      "unique_snils_with_tg": 7273,
+      "unique_people_with_tg": 7680,
+      "unique_snils_with_tg": 7680,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 3.49,
-      "unique_snils_enriched_fio": 16385
+      "tg_coverage_pct": 3.68,
+      "unique_snils_enriched_fio": 17195
     },
     "moscow": {
       "files_unique": 64,
@@ -149,11 +149,11 @@
       "cross_uni_people": 69,
       "ocr_pages": 0,
       "ocr_pending_files": 0,
-      "unique_people_with_tg": 337,
-      "unique_snils_with_tg": 337,
+      "unique_people_with_tg": 343,
+      "unique_snils_with_tg": 343,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.96,
-      "unique_snils_enriched_fio": 528
+      "tg_coverage_pct": 0.97,
+      "unique_snils_enriched_fio": 542
     },
     "custom": {
       "files_unique": 0,
@@ -220,14 +220,14 @@
     "overlap_diff_uni": 173
   },
   "content_overlaps": {
-    "same_uni_year_unique_sum": 340006,
+    "same_uni_year_unique_sum": 337597,
     "same_uni_year_groups": 97,
     "same_uni_year_overlap_people": 70383,
     "within_partner": 40654,
     "within_moscow": 0,
     "cross_slice": 27431,
     "subset_files_count": 95,
-    "mislabeled_suspects_count": 29
+    "mislabeled_suspects_count": 15
   },
   "by_year": [
     {
@@ -433,16 +433,16 @@
       "unique_people_noscore": 4405,
       "unique_snils_noscore": 3920,
       "unique_fio_noscore": 485,
-      "unique_people_with_tg": 2087,
-      "unique_snils_with_tg": 2087,
+      "unique_people_with_tg": 2494,
+      "unique_snils_with_tg": 2494,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 3.05,
-      "unique_snils_enriched_fio": 4445,
+      "tg_coverage_pct": 3.64,
+      "unique_snils_enriched_fio": 5255,
       "records": 107718,
       "universities": 71,
       "regions": 30,
-      "cross_uni_people": 2774,
-      "cross_uni_snils": 2763,
+      "cross_uni_people": 2596,
+      "cross_uni_snils": 2585,
       "cross_uni_fio": 11,
       "files": 108
     },
@@ -481,42 +481,42 @@
       "unique_people_noscore": 8803,
       "unique_snils_noscore": 3952,
       "unique_fio_noscore": 4851,
-      "unique_people_with_tg": 520,
-      "unique_snils_with_tg": 520,
+      "unique_people_with_tg": 523,
+      "unique_snils_with_tg": 523,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.72,
-      "unique_snils_enriched_fio": 1069,
+      "tg_coverage_pct": 0.73,
+      "unique_snils_enriched_fio": 1072,
       "records": 104357,
       "universities": 83,
       "regions": 34,
-      "cross_uni_people": 1814,
-      "cross_uni_snils": 1738,
+      "cross_uni_people": 1452,
+      "cross_uni_snils": 1376,
       "cross_uni_fio": 76,
       "files": 136
     },
     {
       "year": "2024",
-      "unique_people": 98058,
-      "unique_snils": 94139,
+      "unique_people": 97317,
+      "unique_snils": 93398,
       "unique_fio": 3919,
-      "unique_people_ge240": 47800,
-      "unique_snils_ge240": 47592,
+      "unique_people_ge240": 47059,
+      "unique_snils_ge240": 46851,
       "unique_fio_ge240": 208,
       "unique_people_noscore": 11722,
       "unique_snils_noscore": 8413,
       "unique_fio_noscore": 3309,
-      "unique_people_with_tg": 4788,
-      "unique_snils_with_tg": 4788,
+      "unique_people_with_tg": 4388,
+      "unique_snils_with_tg": 4388,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 4.88,
-      "unique_snils_enriched_fio": 10265,
-      "records": 147288,
-      "universities": 123,
-      "regions": 50,
-      "cross_uni_people": 6459,
-      "cross_uni_snils": 6417,
+      "tg_coverage_pct": 4.51,
+      "unique_snils_enriched_fio": 9529,
+      "records": 144879,
+      "universities": 122,
+      "regions": 49,
+      "cross_uni_people": 4201,
+      "cross_uni_snils": 4159,
       "cross_uni_fio": 42,
-      "files": 200
+      "files": 199
     },
     {
       "year": "2024_2025",
@@ -561,8 +561,8 @@
       "records": 15772,
       "universities": 64,
       "regions": 37,
-      "cross_uni_people": 450,
-      "cross_uni_snils": 403,
+      "cross_uni_people": 136,
+      "cross_uni_snils": 89,
       "cross_uni_fio": 47,
       "files": 69
     },
@@ -609,8 +609,8 @@
       "records": 37848,
       "universities": 112,
       "regions": 51,
-      "cross_uni_people": 541,
-      "cross_uni_snils": 303,
+      "cross_uni_people": 347,
+      "cross_uni_snils": 109,
       "cross_uni_fio": 238,
       "files": 123
     },
@@ -675,15 +675,15 @@
       "unique_people_noscore": 12528,
       "unique_snils_noscore": 2852,
       "unique_fio_noscore": 9676,
-      "unique_people_with_tg": 820,
-      "unique_snils_with_tg": 820,
+      "unique_people_with_tg": 844,
+      "unique_snils_with_tg": 844,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.85,
-      "unique_snils_enriched_fio": 1582,
+      "tg_coverage_pct": 0.88,
+      "unique_snils_enriched_fio": 1640,
       "records": 170942,
       "universities": 75,
-      "cross_uni_people": 3956,
-      "cross_uni_snils": 3719,
+      "cross_uni_people": 3610,
+      "cross_uni_snils": 3373,
       "cross_uni_fio": 237,
       "files": 241
     },
@@ -698,15 +698,15 @@
       "unique_people_noscore": 4965,
       "unique_snils_noscore": 2933,
       "unique_fio_noscore": 2032,
-      "unique_people_with_tg": 1098,
-      "unique_snils_with_tg": 1098,
+      "unique_people_with_tg": 1107,
+      "unique_snils_with_tg": 1107,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 2.01,
-      "unique_snils_enriched_fio": 3356,
+      "tg_coverage_pct": 2.03,
+      "unique_snils_enriched_fio": 3367,
       "records": 83255,
       "universities": 28,
-      "cross_uni_people": 3851,
-      "cross_uni_snils": 3772,
+      "cross_uni_people": 3094,
+      "cross_uni_snils": 3015,
       "cross_uni_fio": 79,
       "files": 85
     },
@@ -951,11 +951,11 @@
       "unique_people_noscore": 633,
       "unique_snils_noscore": 523,
       "unique_fio_noscore": 110,
-      "unique_people_with_tg": 2,
-      "unique_snils_with_tg": 2,
+      "unique_people_with_tg": 409,
+      "unique_snils_with_tg": 409,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.04,
-      "unique_snils_enriched_fio": 5,
+      "tg_coverage_pct": 8.63,
+      "unique_snils_enriched_fio": 815,
       "records": 4887,
       "universities": 6,
       "cross_uni_people": 131,
@@ -974,11 +974,11 @@
       "unique_people_noscore": 2077,
       "unique_snils_noscore": 931,
       "unique_fio_noscore": 1146,
-      "unique_people_with_tg": 280,
-      "unique_snils_with_tg": 280,
+      "unique_people_with_tg": 281,
+      "unique_snils_with_tg": 281,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 6.09,
-      "unique_snils_enriched_fio": 603,
+      "tg_coverage_pct": 6.11,
+      "unique_snils_enriched_fio": 604,
       "records": 9072,
       "universities": 3,
       "cross_uni_people": 77,
@@ -1004,8 +1004,8 @@
       "unique_snils_enriched_fio": 2686,
       "records": 3467,
       "universities": 2,
-      "cross_uni_people": 440,
-      "cross_uni_snils": 440,
+      "cross_uni_people": 64,
+      "cross_uni_snils": 64,
       "cross_uni_fio": 0,
       "files": 6
     },
@@ -1100,29 +1100,6 @@
       "cross_uni_snils": 101,
       "cross_uni_fio": 10,
       "files": 14
-    },
-    {
-      "region": "2024",
-      "unique_people": 2409,
-      "unique_snils": 2409,
-      "unique_fio": 0,
-      "unique_people_ge240": 2409,
-      "unique_snils_ge240": 2409,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 0,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 0,
-      "unique_people_with_tg": 1102,
-      "unique_snils_with_tg": 1102,
-      "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 45.75,
-      "unique_snils_enriched_fio": 2409,
-      "records": 2409,
-      "universities": 1,
-      "cross_uni_people": 2409,
-      "cross_uni_snils": 2409,
-      "cross_uni_fio": 0,
-      "files": 1
     },
     {
       "region": "Брянская область",
@@ -1464,8 +1441,8 @@
       "unique_snils_enriched_fio": 536,
       "records": 1094,
       "universities": 4,
-      "cross_uni_people": 540,
-      "cross_uni_snils": 536,
+      "cross_uni_people": 101,
+      "cross_uni_snils": 97,
       "cross_uni_fio": 4,
       "files": 19
     },
@@ -1625,8 +1602,8 @@
       "unique_snils_enriched_fio": 343,
       "records": 1513,
       "universities": 3,
-      "cross_uni_people": 344,
-      "cross_uni_snils": 344,
+      "cross_uni_people": 12,
+      "cross_uni_snils": 12,
       "cross_uni_fio": 0,
       "files": 5
     },
@@ -2485,11 +2462,11 @@
       "cross_uni_people": 343,
       "ocr_pages": 0,
       "ocr_pending_files": 0,
-      "unique_people_with_tg": 978,
-      "unique_snils_with_tg": 978,
+      "unique_people_with_tg": 985,
+      "unique_snils_with_tg": 985,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.95,
-      "unique_snils_enriched_fio": 2621
+      "tg_coverage_pct": 0.96,
+      "unique_snils_enriched_fio": 2636
     },
     "конкурсный": {
       "files_unique": 267,
@@ -2523,14 +2500,14 @@
       "unique_snils_enriched_fio": 353
     },
     "список поступающих": {
-      "files_unique": 264,
-      "universities": 107,
-      "regions": 44,
-      "records": 294467,
-      "rows_ge240": 134316,
+      "files_unique": 263,
+      "universities": 106,
+      "regions": 43,
+      "records": 292058,
+      "rows_ge240": 131907,
       "fio_occ": 1572,
       "fio_init_occ": 0,
-      "snils_occ": 292895,
+      "snils_occ": 290486,
       "unique_snils": 199247,
       "unique_fio_full": 1545,
       "unique_fio_init": 0,
@@ -2542,28 +2519,21 @@
       "unique_snils_noscore": 8396,
       "unique_fio_noscore": 0,
       "unique_people_noscore": 8396,
-      "cross_uni_snils": 7076,
+      "cross_uni_snils": 4820,
       "cross_uni_fio": 26,
-      "cross_uni_people": 7102,
+      "cross_uni_people": 4846,
       "ocr_pages": 0,
       "ocr_pending_files": 0,
-      "unique_people_with_tg": 5993,
-      "unique_snils_with_tg": 5993,
+      "unique_people_with_tg": 6040,
+      "unique_snils_with_tg": 6040,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 2.98,
-      "unique_snils_enriched_fio": 12929
+      "tg_coverage_pct": 3.01,
+      "unique_snils_enriched_fio": 13023
     }
   },
   "overlap_matrix": {
     "by_cross": {
       "nodes": [
-        {
-          "cid": "медсборный",
-          "vuz_short": "МедСборный",
-          "vuz_full": "МедСборный",
-          "unique_people": 2409,
-          "cross_uni_people": 2409
-        },
         {
           "cid": "mirea.ru",
           "vuz_short": "РТУ МИРЭА",
@@ -2635,119 +2605,44 @@
           "cross_uni_people": 694
         },
         {
-          "cid": "spmi.ru",
-          "vuz_short": "СПбГУ (Горный)",
-          "vuz_full": "Санкт-Петербургский горный университет",
-          "unique_people": 6335,
-          "cross_uni_people": 543
+          "cid": "vrngmu.ru",
+          "vuz_short": "ВРНГМУ",
+          "vuz_full": "Воронежский ГМУ им. Бурденко",
+          "unique_people": 1577,
+          "cross_uni_people": 392
         },
         {
-          "cid": "kurskmed.com",
-          "vuz_short": "КурГМУ",
-          "vuz_full": "Курский государственный медицинский университет",
-          "unique_people": 536,
-          "cross_uni_people": 536
+          "cid": "tstu.ru",
+          "vuz_short": "ТГТУ",
+          "vuz_full": "Тамбовский государственный технический университет",
+          "unique_people": 555,
+          "cross_uni_people": 288
         },
         {
-          "cid": "almazovcentre.ru",
-          "vuz_short": "Алмазова",
-          "vuz_full": "НМИЦ им. В.А. Алмазова",
-          "unique_people": 938,
-          "cross_uni_people": 422
+          "cid": "sevsu.ru",
+          "vuz_short": "СевГУ",
+          "vuz_full": "Севастопольский государственный университет",
+          "unique_people": 11354,
+          "cross_uni_people": 283
         },
         {
-          "cid": "tyumsmu.ru",
-          "vuz_short": "ТюмГМУ",
-          "vuz_full": "Тюменский государственный медицинский университет",
-          "unique_people": 979,
-          "cross_uni_people": 399
+          "cid": "rsuh.ru",
+          "vuz_short": "РГГУ",
+          "vuz_full": "Федеральное государственное автономное образовательное учреждение высшего образования \"Российский государственный гуманитарный университет\"",
+          "unique_people": 17330,
+          "cross_uni_people": 272
+        },
+        {
+          "cid": "ghpa.ru",
+          "vuz_short": "СПбГХПА",
+          "vuz_full": "СПб художественно-промышленная академия им. Штиглица",
+          "unique_people": 1901,
+          "cross_uni_people": 242
         }
       ],
       "cells": [
         [
           [
-            2409,
-            2409,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            3,
-            3,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            84,
-            84,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            369,
-            369,
-            0
-          ],
-          [
-            536,
-            536,
-            0
-          ],
-          [
-            418,
-            418,
-            0
-          ],
-          [
-            398,
-            398,
-            0
-          ]
-        ],
-        [
-          [
-            0,
-            0,
-            0
-          ],
-          [
             17864,
             17864,
             0
@@ -2798,11 +2693,6 @@
             0
           ],
           [
-            36,
-            36,
-            0
-          ],
-          [
             0,
             0,
             0
@@ -2813,17 +2703,22 @@
             0
           ],
           [
-            0,
-            0,
+            6,
+            6,
+            0
+          ],
+          [
+            51,
+            51,
+            0
+          ],
+          [
+            1,
+            1,
             0
           ]
         ],
         [
-          [
-            3,
-            3,
-            0
-          ],
           [
             3,
             3,
@@ -2875,11 +2770,6 @@
             0
           ],
           [
-            57,
-            57,
-            0
-          ],
-          [
             1,
             1,
             0
@@ -2890,17 +2780,22 @@
             0
           ],
           [
-            0,
-            0,
+            74,
+            74,
+            0
+          ],
+          [
+            72,
+            72,
+            0
+          ],
+          [
+            156,
+            156,
             0
           ]
         ],
         [
-          [
-            0,
-            0,
-            0
-          ],
           [
             3,
             3,
@@ -2952,11 +2847,6 @@
             0
           ],
           [
-            1,
-            1,
-            0
-          ],
-          [
             0,
             0,
             0
@@ -2967,17 +2857,22 @@
             0
           ],
           [
-            0,
-            0,
+            9,
+            9,
+            0
+          ],
+          [
+            40,
+            40,
+            0
+          ],
+          [
+            80,
+            80,
             0
           ]
         ],
         [
-          [
-            0,
-            0,
-            0
-          ],
           [
             892,
             892,
@@ -3029,11 +2924,6 @@
             0
           ],
           [
-            2,
-            2,
-            0
-          ],
-          [
             0,
             0,
             0
@@ -3041,6 +2931,16 @@
           [
             0,
             0,
+            0
+          ],
+          [
+            18,
+            18,
+            0
+          ],
+          [
+            6,
+            6,
             0
           ],
           [
@@ -3050,11 +2950,6 @@
           ]
         ],
         [
-          [
-            0,
-            0,
-            0
-          ],
           [
             12,
             12,
@@ -3106,11 +3001,6 @@
             0
           ],
           [
-            7,
-            7,
-            0
-          ],
-          [
             0,
             0,
             0
@@ -3118,6 +3008,16 @@
           [
             0,
             0,
+            0
+          ],
+          [
+            22,
+            22,
+            0
+          ],
+          [
+            2,
+            2,
             0
           ],
           [
@@ -3127,11 +3027,6 @@
           ]
         ],
         [
-          [
-            0,
-            0,
-            0
-          ],
           [
             1,
             1,
@@ -3183,32 +3078,32 @@
             0
           ],
           [
+            0,
+            0,
+            0
+          ],
+          [
+            288,
+            288,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
             1,
             1,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
             0
           ]
         ],
         [
-          [
-            0,
-            0,
-            0
-          ],
           [
             3,
             3,
@@ -3260,13 +3155,18 @@
             0
           ],
           [
-            2,
-            2,
+            0,
+            0,
             0
           ],
           [
             0,
             0,
+            0
+          ],
+          [
+            3,
+            3,
             0
           ],
           [
@@ -3281,11 +3181,6 @@
           ]
         ],
         [
-          [
-            84,
-            84,
-            0
-          ],
           [
             6,
             6,
@@ -3337,32 +3232,32 @@
             0
           ],
           [
-            3,
-            3,
+            244,
+            244,
             0
           ],
           [
-            45,
-            45,
+            0,
+            0,
             0
           ],
           [
-            23,
-            23,
+            4,
+            4,
             0
           ],
           [
-            16,
-            16,
+            22,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
             0
           ]
         ],
         [
-          [
-            0,
-            0,
-            0
-          ],
           [
             634,
             634,
@@ -3414,8 +3309,13 @@
             0
           ],
           [
-            2,
-            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
             0
           ],
           [
@@ -3424,8 +3324,8 @@
             0
           ],
           [
-            0,
-            0,
+            1,
+            1,
             0
           ],
           [
@@ -3435,11 +3335,6 @@
           ]
         ],
         [
-          [
-            0,
-            0,
-            0
-          ],
           [
             0,
             0,
@@ -3509,22 +3404,17 @@
             0,
             0,
             0
+          ],
+          [
+            0,
+            0,
+            0
           ]
         ],
         [
           [
-            369,
-            369,
-            0
-          ],
-          [
-            36,
-            36,
-            0
-          ],
-          [
-            57,
-            57,
+            0,
+            0,
             0
           ],
           [
@@ -3533,23 +3423,177 @@
             0
           ],
           [
-            2,
-            2,
+            0,
+            0,
             0
           ],
           [
-            7,
-            7,
+            0,
+            0,
             0
           ],
           [
-            1,
-            1,
+            0,
+            0,
             0
           ],
           [
-            2,
-            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            244,
+            244,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1577,
+            1577,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            288,
+            288,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            555,
+            555,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            6,
+            6,
+            0
+          ],
+          [
+            74,
+            74,
+            0
+          ],
+          [
+            9,
+            9,
+            0
+          ],
+          [
+            18,
+            18,
+            0
+          ],
+          [
+            22,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
             0
           ],
           [
@@ -3558,6 +3602,68 @@
             0
           ],
           [
+            4,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            11354,
+            11210,
+            144
+          ],
+          [
+            10,
+            10,
+            0
+          ],
+          [
+            3,
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            51,
+            51,
+            0
+          ],
+          [
+            72,
+            72,
+            0
+          ],
+          [
+            40,
+            40,
+            0
+          ],
+          [
+            6,
+            6,
+            0
+          ],
+          [
             2,
             2,
             0
@@ -3568,9 +3674,14 @@
             0
           ],
           [
-            6335,
-            6226,
-            109
+            0,
+            0,
+            0
+          ],
+          [
+            22,
+            22,
+            0
           ],
           [
             1,
@@ -3585,13 +3696,48 @@
           [
             0,
             0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            10,
+            0
+          ],
+          [
+            17330,
+            17120,
+            210
+          ],
+          [
+            7,
+            7,
             0
           ]
         ],
         [
           [
-            536,
-            536,
+            1,
+            1,
+            0
+          ],
+          [
+            156,
+            156,
+            0
+          ],
+          [
+            80,
+            80,
+            0
+          ],
+          [
+            0,
+            0,
             0
           ],
           [
@@ -3630,193 +3776,24 @@
             0
           ],
           [
-            45,
-            45,
-            0
-          ],
-          [
             0,
             0,
             0
           ],
           [
-            0,
-            0,
+            3,
+            3,
             0
           ],
           [
-            1,
-            1,
+            7,
+            7,
             0
           ],
           [
-            536,
-            536,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ]
-        ],
-        [
-          [
-            418,
-            418,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            23,
-            23,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            938,
-            938,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ]
-        ],
-        [
-          [
-            398,
-            398,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            16,
-            16,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0
-          ],
-          [
-            979,
-            979,
-            0
+            1901,
+            1900,
+            1
           ]
         ]
       ],
@@ -3913,7 +3890,7 @@
           "vuz_short": "СПбГУ (Горный)",
           "vuz_full": "Санкт-Петербургский горный университет",
           "unique_people": 6335,
-          "cross_uni_people": 543
+          "cross_uni_people": 177
         },
         {
           "cid": "stgau.ru",
@@ -5094,39 +5071,6 @@
     "byte_dups": [],
     "mislabeled_suspects": [
       {
-        "file": "data/partner_xlsx/МедВуз_2024_объединённый.xlsx",
-        "cid": "spmi.ru",
-        "year": "2024",
-        "people": 368,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 368,
-        "pct": 100.0
-      },
-      {
-        "file": "data/partner_xlsx/НИБ_2024_объединённый.xlsx",
-        "cid": "nibmoscow.ru",
-        "year": "2024",
-        "people": 347,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 347,
-        "pct": 100.0
-      },
-      {
-        "file": "data/partner_xlsx/ПФА_2024_объединённый.xlsx",
-        "cid": "pfa.ru",
-        "year": "2024",
-        "people": 343,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 343,
-        "pct": 100.0
-      },
-      {
         "file": "data/partner_xlsx/БГТУ_2021_объединённый.xlsx",
         "cid": "tu-bryansk.ru",
         "year": "2021",
@@ -5157,83 +5101,6 @@
         "matched_cid": "tu-bryansk.ru",
         "matched_year": "2024",
         "overlap": 250,
-        "pct": 100.0
-      },
-      {
-        "file": "data/partner_xlsx/Алмазова_2024_объединённый.xlsx",
-        "cid": "almazovcentre.ru",
-        "year": "2024",
-        "people": 211,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 211,
-        "pct": 100.0
-      },
-      {
-        "file": "data/partner_xlsx/Алмазова_2023_объединённый.xlsx",
-        "cid": "almazovcentre.ru",
-        "year": "2023",
-        "people": 208,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 208,
-        "pct": 100.0
-      },
-      {
-        "file": "data/partner_xlsx/ТюмГМУ_2024_объединённый.xlsx",
-        "cid": "tyumsmu.ru",
-        "year": "2024",
-        "people": 204,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 204,
-        "pct": 100.0
-      },
-      {
-        "file": "data/partner_xlsx/КурГМУ_2024_объединённый.xlsx",
-        "cid": "kurskmed.com",
-        "year": "2024",
-        "people": 196,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 196,
-        "pct": 100.0
-      },
-      {
-        "file": "data/partner_xlsx/ТюмГМУ_2026_объединённый.xlsx",
-        "cid": "tyumsmu.ru",
-        "year": "2026",
-        "people": 194,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 194,
-        "pct": 100.0
-      },
-      {
-        "file": "data/partner_xlsx/КурГМУ_2022_объединённый.xlsx",
-        "cid": "kurskmed.com",
-        "year": "2022",
-        "people": 186,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 186,
-        "pct": 100.0
-      },
-      {
-        "file": "data/partner_xlsx/КурГМУ_2023_объединённый.xlsx",
-        "cid": "kurskmed.com",
-        "year": "2023",
-        "people": 154,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 154,
         "pct": 100.0
       },
       {
@@ -5347,28 +5214,6 @@
         "pct": 73.8
       },
       {
-        "file": "data/partner_xlsx/АлмазовскийНМИЦ_СПб_2024_src.xlsx",
-        "cid": "almazovcentre.ru",
-        "year": "2024",
-        "people": 214,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 152,
-        "pct": 71.0
-      },
-      {
-        "file": "data/russia_xlsx/pfa.ru_2025_competitive_list.xlsx",
-        "cid": "pfa.ru",
-        "year": "2025",
-        "people": 477,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 325,
-        "pct": 68.1
-      },
-      {
         "file": "data/partner_xlsx/ЧесГУ_2024_объединённый.xlsx",
         "cid": "chesu.ru",
         "year": "2024",
@@ -5378,28 +5223,6 @@
         "matched_year": "2024",
         "overlap": 290,
         "pct": 62.9
-      },
-      {
-        "file": "data/partner_xlsx/Алмазова_СПб_2024_src.xlsx",
-        "cid": "almazovcentre.ru",
-        "year": "2024",
-        "people": 246,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 152,
-        "pct": 61.8
-      },
-      {
-        "file": "data/russia_xlsx/pfa.ru_2024_competitive_list.xlsx",
-        "cid": "pfa.ru",
-        "year": "2024",
-        "people": 608,
-        "matched_file": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "matched_cid": "медсборный",
-        "matched_year": "2024",
-        "overlap": 343,
-        "pct": 56.4
       },
       {
         "file": "data/partner_xlsx/БГТУ_2024_объединённый.xlsx",
@@ -6043,11 +5866,11 @@
     "tg_parsed_files": [
       {
         "name": "МедСборный_2024_объединённый.xlsx",
-        "rel_path": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-        "cid": "медсборный",
-        "vuz_short": "МедСборный",
-        "year": "2024",
-        "slice": "partner",
+        "rel_path": "data/tg_matches/МедСборный_2024_объединённый.xlsx",
+        "cid": "tg_matches",
+        "vuz_short": "tg_matches",
+        "year": "",
+        "slice": "tg_matches",
         "rows": 2409,
         "unique_people": 2409,
         "tg_people": 1102,
@@ -6138,6 +5961,20 @@
         "tg_rows": 523,
         "snils_enriched_fio": 1476,
         "size_str": "97.4 КБ"
+      },
+      {
+        "name": "ЯрГУ_2022_объединённый.xlsx",
+        "rel_path": "data/partner_xlsx/ЯрГУ_2022_объединённый.xlsx",
+        "cid": "uniyar.ac.ru",
+        "vuz_short": "ЯрГУ",
+        "year": "2022",
+        "slice": "partner",
+        "rows": 818,
+        "unique_people": 818,
+        "tg_people": 408,
+        "tg_rows": 408,
+        "snils_enriched_fio": 814,
+        "size_str": "67.4 КБ"
       },
       {
         "name": "СмолГУ_2024_объединённый.xlsx",
@@ -6378,17 +6215,6 @@
     ],
     "non_domain_cids": [
       {
-        "cid": "медсборный",
-        "vuz_short": "МедСборный",
-        "vuz_full": "МедСборный",
-        "region": "2024",
-        "files_count": 1,
-        "unique_people": 2409,
-        "slices": [
-          "partner"
-        ]
-      },
-      {
         "cid": "edufire37",
         "vuz_short": "edufire37",
         "vuz_full": "Ивановский институт ГПС МЧС",
@@ -6413,17 +6239,17 @@
     ],
     "zero_row_files": [],
     "tg_audit": {
-      "unique_tg_accounts": 7270,
-      "unique_tg_accounts_all": 7270,
+      "unique_tg_accounts": 7677,
+      "unique_tg_accounts_all": 7677,
       "files_with_tg_count": 18,
       "files_tg_parsed_count": 18,
-      "files_total_unique": 825,
-      "tg_match_files_count": 0,
+      "files_total_unique": 824,
+      "tg_match_files_count": 1,
       "unmatched_tg_people": 0,
       "conflict_tg_multi_people": 3,
       "conflict_person_multi_tg": 0,
       "conflict_snils_multi_fio": 0,
-      "snils_fio_cross_matched": 308
+      "snils_fio_cross_matched": 335
     }
   },
   "top_pairs": {
@@ -6449,30 +6275,6 @@
         "count": 631
       },
       {
-        "pair": "kurskmed.com <-> медсборный",
-        "count": 536
-      },
-      {
-        "pair": "almazovcentre.ru <-> медсборный",
-        "count": 418
-      },
-      {
-        "pair": "tyumsmu.ru <-> медсборный",
-        "count": 398
-      },
-      {
-        "pair": "spmi.ru <-> медсборный",
-        "count": 369
-      },
-      {
-        "pair": "nibmoscow.ru <-> медсборный",
-        "count": 347
-      },
-      {
-        "pair": "pfa.ru <-> медсборный",
-        "count": 343
-      },
-      {
         "pair": "kubsu.ru <-> tstu.ru",
         "count": 288
       },
@@ -6487,6 +6289,30 @@
       {
         "pair": "madi.ru <-> mirea.ru",
         "count": 119
+      },
+      {
+        "pair": "rsmu.ru <-> stgmu.ru",
+        "count": 119
+      },
+      {
+        "pair": "herzen.spb.ru <-> voenmeh.ru",
+        "count": 106
+      },
+      {
+        "pair": "uisi.ru <-> urfu.ru",
+        "count": 85
+      },
+      {
+        "pair": "kazangmu.ru <-> rsmu.ru",
+        "count": 85
+      },
+      {
+        "pair": "ghpa.ru <-> spbgik.ru",
+        "count": 80
+      },
+      {
+        "pair": "mf.rmat.ru <-> rmat.ru",
+        "count": 75
       }
     ],
     "fio": [
@@ -6633,11 +6459,11 @@
       "unique_people_noscore": 54,
       "unique_snils_noscore": 52,
       "unique_fio_noscore": 2,
-      "unique_people_with_tg": 78,
-      "unique_snils_with_tg": 78,
+      "unique_people_with_tg": 79,
+      "unique_snils_with_tg": 79,
       "unique_fio_with_tg": 0,
       "tg_coverage_pct": 0.35,
-      "unique_snils_enriched_fio": 112,
+      "unique_snils_enriched_fio": 113,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 31679,
@@ -6686,7 +6512,7 @@
       "unique_snils_with_tg": 0,
       "unique_fio_with_tg": 0,
       "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 3,
+      "unique_snils_enriched_fio": 10,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 34271,
@@ -6725,11 +6551,11 @@
       "unique_people_noscore": 198,
       "unique_snils_noscore": 198,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 19,
-      "unique_snils_with_tg": 19,
+      "unique_people_with_tg": 37,
+      "unique_snils_with_tg": 37,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.11,
-      "unique_snils_enriched_fio": 46,
+      "tg_coverage_pct": 0.21,
+      "unique_snils_enriched_fio": 91,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 35549,
@@ -6776,11 +6602,11 @@
       "unique_people_noscore": 654,
       "unique_snils_noscore": 444,
       "unique_fio_noscore": 210,
-      "unique_people_with_tg": 560,
-      "unique_snils_with_tg": 560,
+      "unique_people_with_tg": 561,
+      "unique_snils_with_tg": 561,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 3.23,
-      "unique_snils_enriched_fio": 865,
+      "tg_coverage_pct": 3.24,
+      "unique_snils_enriched_fio": 867,
       "tg_parsed_files": 1,
       "tg_with_users_files": 1,
       "records": 35528,
@@ -6924,11 +6750,11 @@
       "unique_people_noscore": 13,
       "unique_snils_noscore": 11,
       "unique_fio_noscore": 2,
-      "unique_people_with_tg": 22,
-      "unique_snils_with_tg": 22,
+      "unique_people_with_tg": 28,
+      "unique_snils_with_tg": 28,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.26,
-      "unique_snils_enriched_fio": 25,
+      "tg_coverage_pct": 0.33,
+      "unique_snils_enriched_fio": 33,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 18253,
@@ -7155,15 +6981,15 @@
       "unique_people_noscore": 202,
       "unique_snils_noscore": 93,
       "unique_fio_noscore": 109,
-      "unique_people_with_tg": 526,
-      "unique_snils_with_tg": 526,
+      "unique_people_with_tg": 528,
+      "unique_snils_with_tg": 528,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 8.3,
-      "unique_snils_enriched_fio": 1482,
+      "tg_coverage_pct": 8.33,
+      "unique_snils_enriched_fio": 1484,
       "tg_parsed_files": 1,
       "tg_with_users_files": 1,
       "records": 12309,
-      "cross_uni_people": 543,
+      "cross_uni_people": 177,
       "files_count": 10,
       "size_bytes": 466388,
       "size_str": "455.5 КБ",
@@ -7250,11 +7076,11 @@
       "unique_people_noscore": 1728,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 1728,
-      "unique_people_with_tg": 2,
-      "unique_snils_with_tg": 2,
+      "unique_people_with_tg": 4,
+      "unique_snils_with_tg": 4,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.04,
-      "unique_snils_enriched_fio": 3,
+      "tg_coverage_pct": 0.08,
+      "unique_snils_enriched_fio": 5,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 12394,
@@ -7393,11 +7219,11 @@
       "unique_people_noscore": 1884,
       "unique_snils_noscore": 903,
       "unique_fio_noscore": 981,
-      "unique_people_with_tg": 280,
-      "unique_snils_with_tg": 280,
+      "unique_people_with_tg": 281,
+      "unique_snils_with_tg": 281,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 6.53,
-      "unique_snils_enriched_fio": 603,
+      "tg_coverage_pct": 6.56,
+      "unique_snils_enriched_fio": 604,
       "tg_parsed_files": 1,
       "tg_with_users_files": 1,
       "records": 8760,
@@ -7438,18 +7264,18 @@
       "unique_people_noscore": 386,
       "unique_snils_noscore": 386,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 2,
-      "unique_snils_with_tg": 2,
+      "unique_people_with_tg": 409,
+      "unique_snils_with_tg": 409,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.05,
-      "unique_snils_enriched_fio": 5,
-      "tg_parsed_files": 0,
-      "tg_with_users_files": 0,
+      "tg_coverage_pct": 9.63,
+      "unique_snils_enriched_fio": 815,
+      "tg_parsed_files": 1,
+      "tg_with_users_files": 1,
       "records": 4297,
       "cross_uni_people": 110,
       "files_count": 3,
-      "size_bytes": 188174,
-      "size_str": "183.8 КБ",
+      "size_bytes": 192943,
+      "size_str": "188.4 КБ",
       "source_url": "https://www.uniyar.ac.ru/"
     },
     {
@@ -7573,11 +7399,11 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 1,
-      "unique_snils_with_tg": 1,
+      "unique_people_with_tg": 3,
+      "unique_snils_with_tg": 3,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.03,
-      "unique_snils_enriched_fio": 2,
+      "tg_coverage_pct": 0.09,
+      "unique_snils_enriched_fio": 4,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 5714,
@@ -7899,48 +7725,6 @@
       "size_bytes": 225161,
       "size_str": "219.9 КБ",
       "source_url": "http://www.mgri.ru"
-    },
-    {
-      "cid": "медсборный",
-      "vuz_short": "МедСборный",
-      "vuz_full": "МедСборный",
-      "region": "2024",
-      "regions": [
-        "2024"
-      ],
-      "years": [
-        "2024"
-      ],
-      "year_range": "2024",
-      "slices": [
-        "partner"
-      ],
-      "types": [
-        "Список поступающих"
-      ],
-      "ident": "СНИЛС",
-      "unique_people": 2409,
-      "unique_snils": 2409,
-      "unique_fio": 0,
-      "unique_people_ge240": 2409,
-      "unique_snils_ge240": 2409,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 0,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 0,
-      "unique_people_with_tg": 1102,
-      "unique_snils_with_tg": 1102,
-      "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 45.75,
-      "unique_snils_enriched_fio": 2409,
-      "tg_parsed_files": 1,
-      "tg_with_users_files": 1,
-      "records": 2409,
-      "cross_uni_people": 2409,
-      "files_count": 1,
-      "size_bytes": 187008,
-      "size_str": "182.6 КБ",
-      "source_url": ""
     },
     {
       "cid": "utmn.ru",
@@ -8992,11 +8776,11 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 0,
-      "unique_snils_with_tg": 0,
+      "unique_people_with_tg": 1,
+      "unique_snils_with_tg": 1,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 0,
+      "tg_coverage_pct": 0.08,
+      "unique_snils_enriched_fio": 1,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 2392,
@@ -9459,7 +9243,7 @@
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 1173,
-      "cross_uni_people": 399,
+      "cross_uni_people": 23,
       "files_count": 3,
       "size_bytes": 44297,
       "size_str": "43.3 КБ",
@@ -9503,7 +9287,7 @@
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 1846,
-      "cross_uni_people": 422,
+      "cross_uni_people": 31,
       "files_count": 6,
       "size_bytes": 91004,
       "size_str": "88.9 КБ",
@@ -10210,7 +9994,7 @@
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 1428,
-      "cross_uni_people": 344,
+      "cross_uni_people": 12,
       "files_count": 3,
       "size_bytes": 71130,
       "size_str": "69.5 КБ",
@@ -10726,7 +10510,7 @@
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 536,
-      "cross_uni_people": 536,
+      "cross_uni_people": 97,
       "files_count": 3,
       "size_bytes": 34697,
       "size_str": "33.9 КБ",
@@ -11900,7 +11684,7 @@
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 347,
-      "cross_uni_people": 347,
+      "cross_uni_people": 1,
       "files_count": 1,
       "size_bytes": 17464,
       "size_str": "17.1 КБ",
@@ -14035,11 +13819,11 @@
       "unique_people_noscore": 13,
       "unique_snils_noscore": 13,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 0,
-      "unique_snils_with_tg": 0,
+      "unique_people_with_tg": 1,
+      "unique_snils_with_tg": 1,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 0,
+      "tg_coverage_pct": 0.67,
+      "unique_snils_enriched_fio": 1,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "records": 150,
@@ -21237,7 +21021,7 @@
       "unique_snils_enriched_fio": 208,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
-      "cross_uni_people": 209,
+      "cross_uni_people": 1,
       "source_url": "https://www.almazovcentre.ru/",
       "folder_path": "data/partner_xlsx",
       "size_str": "52.2 КБ",
@@ -21320,7 +21104,7 @@
       "unique_snils_enriched_fio": 211,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
-      "cross_uni_people": 214,
+      "cross_uni_people": 30,
       "source_url": "https://www.almazovcentre.ru/",
       "folder_path": "data/partner_xlsx",
       "size_str": "36.7 КБ",
@@ -27400,11 +27184,11 @@
       "unique_people_noscore": 1,
       "unique_snils_noscore": 1,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 76,
-      "unique_snils_with_tg": 76,
+      "unique_people_with_tg": 77,
+      "unique_snils_with_tg": 77,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.55,
-      "unique_snils_enriched_fio": 108,
+      "tg_coverage_pct": 0.56,
+      "unique_snils_enriched_fio": 109,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 1432,
@@ -32486,7 +32270,7 @@
       "unique_snils_enriched_fio": 186,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
-      "cross_uni_people": 186,
+      "cross_uni_people": 8,
       "source_url": "https://kurskmed.com/",
       "folder_path": "data/partner_xlsx",
       "size_str": "11.8 КБ",
@@ -32538,7 +32322,7 @@
       "unique_snils_enriched_fio": 154,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
-      "cross_uni_people": 154,
+      "cross_uni_people": 0,
       "source_url": "https://kurskmed.com/",
       "folder_path": "data/partner_xlsx",
       "size_str": "10.3 КБ",
@@ -32590,7 +32374,7 @@
       "unique_snils_enriched_fio": 196,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
-      "cross_uni_people": 196,
+      "cross_uni_people": 89,
       "source_url": "https://kurskmed.com/",
       "folder_path": "data/partner_xlsx",
       "size_str": "11.8 КБ",
@@ -34517,7 +34301,7 @@
       "unique_snils_with_tg": 0,
       "unique_fio_with_tg": 0,
       "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 3,
+      "unique_snils_enriched_fio": 10,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 870,
@@ -34570,7 +34354,7 @@
       "unique_snils_with_tg": 0,
       "unique_fio_with_tg": 0,
       "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 3,
+      "unique_snils_enriched_fio": 10,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 920,
@@ -37230,11 +37014,11 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 0,
-      "unique_snils_with_tg": 0,
+      "unique_people_with_tg": 1,
+      "unique_snils_with_tg": 1,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 0,
+      "tg_coverage_pct": 0.23,
+      "unique_snils_enriched_fio": 1,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 12,
@@ -37282,11 +37066,11 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 0,
-      "unique_snils_with_tg": 0,
+      "unique_people_with_tg": 1,
+      "unique_snils_with_tg": 1,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 0,
+      "tg_coverage_pct": 0.23,
+      "unique_snils_enriched_fio": 1,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 12,
@@ -37699,11 +37483,11 @@
       "unique_people_noscore": 185,
       "unique_snils_noscore": 185,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 19,
-      "unique_snils_with_tg": 19,
+      "unique_people_with_tg": 37,
+      "unique_snils_with_tg": 37,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.12,
-      "unique_snils_enriched_fio": 45,
+      "tg_coverage_pct": 0.23,
+      "unique_snils_enriched_fio": 90,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 1965,
@@ -38373,11 +38157,11 @@
       "unique_people_noscore": 2,
       "unique_snils_noscore": 2,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 0,
-      "unique_snils_with_tg": 0,
+      "unique_people_with_tg": 2,
+      "unique_snils_with_tg": 2,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 0,
+      "tg_coverage_pct": 0.11,
+      "unique_snils_enriched_fio": 2,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 52,
@@ -38425,11 +38209,11 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 0,
-      "unique_snils_with_tg": 0,
+      "unique_people_with_tg": 2,
+      "unique_snils_with_tg": 2,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 0,
+      "tg_coverage_pct": 0.11,
+      "unique_snils_enriched_fio": 2,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 52,
@@ -39247,11 +39031,11 @@
       "unique_people_noscore": 1,
       "unique_snils_noscore": 1,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 0,
-      "unique_snils_with_tg": 0,
+      "unique_people_with_tg": 2,
+      "unique_snils_with_tg": 2,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 1,
+      "tg_coverage_pct": 0.11,
+      "unique_snils_enriched_fio": 3,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 643,
@@ -39299,11 +39083,11 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 0,
-      "unique_snils_with_tg": 0,
+      "unique_people_with_tg": 2,
+      "unique_snils_with_tg": 2,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 1,
+      "tg_coverage_pct": 0.1,
+      "unique_snils_enriched_fio": 3,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 501,
@@ -39910,7 +39694,7 @@
       "unique_snils_enriched_fio": 347,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
-      "cross_uni_people": 347,
+      "cross_uni_people": 1,
       "source_url": "https://www.nibmoscow.ru/",
       "folder_path": "data/partner_xlsx",
       "size_str": "17.1 КБ",
@@ -41777,7 +41561,7 @@
       "unique_snils_enriched_fio": 343,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
-      "cross_uni_people": 343,
+      "cross_uni_people": 11,
       "source_url": "https://pfa.ru/",
       "folder_path": "data/partner_xlsx",
       "size_str": "15.8 КБ",
@@ -41829,7 +41613,7 @@
       "unique_snils_enriched_fio": 343,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
-      "cross_uni_people": 344,
+      "cross_uni_people": 12,
       "source_url": "https://pfa.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "29.7 КБ",
@@ -41881,7 +41665,7 @@
       "unique_snils_enriched_fio": 325,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
-      "cross_uni_people": 326,
+      "cross_uni_people": 12,
       "source_url": "https://pfa.ru/",
       "folder_path": "data/russia_xlsx",
       "size_str": "24.0 КБ",
@@ -45641,11 +45425,11 @@
       "unique_people_noscore": 416,
       "unique_snils_noscore": 415,
       "unique_fio_noscore": 1,
-      "unique_people_with_tg": 3,
-      "unique_snils_with_tg": 3,
+      "unique_people_with_tg": 4,
+      "unique_snils_with_tg": 4,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.41,
-      "unique_snils_enriched_fio": 3,
+      "tg_coverage_pct": 0.55,
+      "unique_snils_enriched_fio": 5,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 30,
@@ -45693,11 +45477,11 @@
       "unique_people_noscore": 19,
       "unique_snils_noscore": 19,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 5,
-      "unique_snils_with_tg": 5,
+      "unique_people_with_tg": 6,
+      "unique_snils_with_tg": 6,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.1,
-      "unique_snils_enriched_fio": 8,
+      "tg_coverage_pct": 0.12,
+      "unique_snils_enriched_fio": 10,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 58,
@@ -48661,11 +48445,11 @@
       "unique_people_noscore": 797,
       "unique_snils_noscore": 797,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 1,
-      "unique_snils_with_tg": 1,
+      "unique_people_with_tg": 2,
+      "unique_snils_with_tg": 2,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.13,
-      "unique_snils_enriched_fio": 4,
+      "tg_coverage_pct": 0.25,
+      "unique_snils_enriched_fio": 5,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 6,
@@ -49325,11 +49109,11 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 2,
-      "unique_snils_with_tg": 2,
+      "unique_people_with_tg": 7,
+      "unique_snils_with_tg": 7,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.06,
-      "unique_snils_enriched_fio": 4,
+      "tg_coverage_pct": 0.21,
+      "unique_snils_enriched_fio": 11,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 36,
@@ -49392,11 +49176,11 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 7,
-      "unique_snils_with_tg": 7,
+      "unique_people_with_tg": 8,
+      "unique_snils_with_tg": 8,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.26,
-      "unique_snils_enriched_fio": 7,
+      "tg_coverage_pct": 0.29,
+      "unique_snils_enriched_fio": 8,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 292,
@@ -49460,11 +49244,11 @@
       "unique_people_noscore": 11,
       "unique_snils_noscore": 11,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 19,
-      "unique_snils_with_tg": 19,
+      "unique_people_with_tg": 20,
+      "unique_snils_with_tg": 20,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.58,
-      "unique_snils_enriched_fio": 20,
+      "tg_coverage_pct": 0.61,
+      "unique_snils_enriched_fio": 21,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 904,
@@ -50146,11 +49930,11 @@
       "unique_people_noscore": 0,
       "unique_snils_noscore": 0,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 0,
-      "unique_snils_with_tg": 0,
+      "unique_people_with_tg": 1,
+      "unique_snils_with_tg": 1,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 1,
+      "tg_coverage_pct": 0.12,
+      "unique_snils_enriched_fio": 2,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 33,
@@ -50198,11 +49982,11 @@
       "unique_people_noscore": 93,
       "unique_snils_noscore": 93,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 1,
-      "unique_snils_with_tg": 1,
+      "unique_people_with_tg": 2,
+      "unique_snils_with_tg": 2,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.04,
-      "unique_snils_enriched_fio": 5,
+      "tg_coverage_pct": 0.08,
+      "unique_snils_enriched_fio": 6,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 49,
@@ -50290,7 +50074,7 @@
       "unique_snils_enriched_fio": 1479,
       "tg_parsed_files": 1,
       "tg_with_users_files": 1,
-      "cross_uni_people": 458,
+      "cross_uni_people": 92,
       "source_url": "https://spmi.ru/abitur",
       "folder_path": "data/partner_xlsx",
       "size_str": "293.0 КБ",
@@ -54207,7 +53991,7 @@
       "unique_snils_enriched_fio": 204,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
-      "cross_uni_people": 204,
+      "cross_uni_people": 22,
       "source_url": "https://tyumsmu.ru/",
       "folder_path": "data/partner_xlsx",
       "size_str": "11.9 КБ",
@@ -54259,7 +54043,7 @@
       "unique_snils_enriched_fio": 194,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
-      "cross_uni_people": 195,
+      "cross_uni_people": 1,
       "source_url": "https://tyumsmu.ru/",
       "folder_path": "data/partner_xlsx",
       "size_str": "31.4 КБ",
@@ -55081,30 +54865,30 @@
       "unique_people_noscore": 367,
       "unique_snils_noscore": 367,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 1,
-      "unique_snils_with_tg": 1,
+      "unique_people_with_tg": 408,
+      "unique_snils_with_tg": 408,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.05,
-      "unique_snils_enriched_fio": 4,
-      "tg_parsed_files": 0,
-      "tg_with_users_files": 0,
+      "tg_coverage_pct": 18.38,
+      "unique_snils_enriched_fio": 814,
+      "tg_parsed_files": 1,
+      "tg_with_users_files": 1,
       "cross_uni_people": 77,
       "source_url": "https://www.uniyar.ac.ru/",
       "folder_path": "data/partner_xlsx",
-      "size_str": "112.1 КБ",
+      "size_str": "116.7 КБ",
       "files": [
         {
           "name": "ЯрГУ_2022_объединённый.xlsx",
           "rel_path": "data/partner_xlsx/ЯрГУ_2022_объединённый.xlsx",
-          "size_bytes": 64241,
-          "size_str": "62.7 КБ",
+          "size_bytes": 69010,
+          "size_str": "67.4 КБ",
           "rows": 818,
           "unique_people": 818,
           "ident": "СНИЛС",
-          "tg_parsed": false,
-          "tg_people": 0,
-          "tg_rows": 0,
-          "snils_enriched_fio": 0,
+          "tg_parsed": true,
+          "tg_people": 408,
+          "tg_rows": 408,
+          "snils_enriched_fio": 814,
           "source_url": "https://www.uniyar.ac.ru/",
           "is_dup": false
         },
@@ -55148,11 +54932,11 @@
       "unique_people_noscore": 24,
       "unique_snils_noscore": 24,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 1,
-      "unique_snils_with_tg": 1,
+      "unique_people_with_tg": 4,
+      "unique_snils_with_tg": 4,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.05,
-      "unique_snils_enriched_fio": 1,
+      "tg_coverage_pct": 0.19,
+      "unique_snils_enriched_fio": 4,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 33,
@@ -58038,11 +57822,11 @@
       "unique_people_noscore": 9,
       "unique_snils_noscore": 9,
       "unique_fio_noscore": 0,
-      "unique_people_with_tg": 0,
-      "unique_snils_with_tg": 0,
+      "unique_people_with_tg": 1,
+      "unique_snils_with_tg": 1,
       "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 0.0,
-      "unique_snils_enriched_fio": 0,
+      "tg_coverage_pct": 0.74,
+      "unique_snils_enriched_fio": 1,
       "tg_parsed_files": 0,
       "tg_with_users_files": 0,
       "cross_uni_people": 1,
@@ -58427,58 +58211,6 @@
           "tg_rows": 0,
           "snils_enriched_fio": 0,
           "source_url": "https://zabgu.ru/files/html_document/pdf_files/fixed/Konkursy'_dolzhnostej_PPS/Prikaz_o_kandidatax,_dopushhennyx_k_uchastiyu_v_konkurse_№_247-kp_ot_03.08.2026g..pdf",
-          "is_dup": false
-        }
-      ]
-    },
-    {
-      "cid": "медсборный",
-      "vuz_short": "МедСборный",
-      "vuz_full": "МедСборный",
-      "year": "2024",
-      "slice": "partner",
-      "regions": [
-        "2024"
-      ],
-      "types": [
-        "Список поступающих"
-      ],
-      "ident": "СНИЛС",
-      "records": 2409,
-      "unique_people": 2409,
-      "unique_snils": 2409,
-      "unique_fio": 0,
-      "unique_people_ge240": 2409,
-      "unique_snils_ge240": 2409,
-      "unique_fio_ge240": 0,
-      "unique_people_noscore": 0,
-      "unique_snils_noscore": 0,
-      "unique_fio_noscore": 0,
-      "unique_people_with_tg": 1102,
-      "unique_snils_with_tg": 1102,
-      "unique_fio_with_tg": 0,
-      "tg_coverage_pct": 45.75,
-      "unique_snils_enriched_fio": 2409,
-      "tg_parsed_files": 1,
-      "tg_with_users_files": 1,
-      "cross_uni_people": 2409,
-      "source_url": "",
-      "folder_path": "data/partner_xlsx",
-      "size_str": "182.6 КБ",
-      "files": [
-        {
-          "name": "МедСборный_2024_объединённый.xlsx",
-          "rel_path": "data/partner_xlsx/МедСборный_2024_объединённый.xlsx",
-          "size_bytes": 187008,
-          "size_str": "182.6 КБ",
-          "rows": 2409,
-          "unique_people": 2409,
-          "ident": "СНИЛС",
-          "tg_parsed": true,
-          "tg_people": 1102,
-          "tg_rows": 1102,
-          "snils_enriched_fio": 2409,
-          "source_url": "",
           "is_dup": false
         }
       ]
