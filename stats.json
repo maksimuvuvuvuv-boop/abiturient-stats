@@ -1,9 +1,5 @@
 {
-<<<<<<< Updated upstream
-  "generated_at": "25.12.2026 19:09",
-=======
-  "generated_at": "25.12.2026 14:09",
->>>>>>> Stashed changes
+  "generated_at": "25.12.2026 14:13",
   "totals": {
     "files_unique": 824,
     "universities": 321,
@@ -57,10 +53,7 @@
     "snils_fio_cross_matched": 343,
     "files_with_tg_count": 19,
     "files_tg_parsed_count": 19,
-<<<<<<< Updated upstream
     "files_skip_count": 0,
-=======
->>>>>>> Stashed changes
     "files_total_unique": 824,
     "files_tg_parsed_pct": 2.31,
     "tg_match_files_count": 2,
@@ -5884,13 +5877,10 @@
         "tg_people": 5431,
         "tg_rows": 5431,
         "snils_enriched_fio": 4440,
-<<<<<<< Updated upstream
         "note_status": "",
         "note_comment": "",
         "note_author": "",
         "note_updated_at": "",
-=======
->>>>>>> Stashed changes
         "size_str": "204.7 КБ"
       },
       {
@@ -5995,13 +5985,10 @@
         "tg_people": 558,
         "tg_rows": 558,
         "snils_enriched_fio": 0,
-<<<<<<< Updated upstream
         "note_status": "",
         "note_comment": "",
         "note_author": "",
         "note_updated_at": "",
-=======
->>>>>>> Stashed changes
         "size_str": "62.1 КБ"
       },
       {
@@ -9338,10 +9325,7 @@
       "unique_snils_enriched_fio": 0,
       "tg_parsed_files": 1,
       "tg_with_users_files": 1,
-<<<<<<< Updated upstream
       "tg_skip_files": 0,
-=======
->>>>>>> Stashed changes
       "records": 1054,
       "cross_uni_people": 85,
       "files_count": 1,
@@ -49902,10 +49886,7 @@
       "unique_snils_enriched_fio": 0,
       "tg_parsed_files": 1,
       "tg_with_users_files": 1,
-<<<<<<< Updated upstream
       "tg_skip_files": 0,
-=======
->>>>>>> Stashed changes
       "cross_uni_people": 85,
       "source_url": "https://www.samsmu.ru/abiturientu/",
       "folder_path": "data/partner_xlsx",
