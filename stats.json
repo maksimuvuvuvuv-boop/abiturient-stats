@@ -1,5 +1,5 @@
 {
-  "generated_at": "26.12.2026 13:34",
+  "generated_at": "26.12.2026 13:48",
   "totals": {
     "files_unique": 824,
     "universities": 321,
@@ -8681,8 +8681,8 @@
       "cross_uni_people": 694,
       "cross_uni_people_nomale": 692,
       "files_count": 12,
-      "size_bytes": 665370,
-      "size_str": "649.8 КБ",
+      "size_bytes": 664655,
+      "size_str": "649.1 КБ",
       "source_url": "https://www.chesu.ru/",
       "male_people": 3136,
       "male_snils": 2,
@@ -38891,13 +38891,13 @@
       "cross_uni_people": 0,
       "source_url": "https://www.chesu.ru/",
       "folder_path": "data/russia_xlsx",
-      "size_str": "43.7 КБ",
+      "size_str": "43.0 КБ",
       "files": [
         {
           "name": "chesu.ru_2022_order.xlsx",
           "rel_path": "data/russia_xlsx/chesu.ru_2022_order.xlsx",
-          "size_bytes": 44773,
-          "size_str": "43.7 КБ",
+          "size_bytes": 44058,
+          "size_str": "43.0 КБ",
           "rows": 774,
           "unique_people": 774,
           "unique_people_nomale": 511,
