@@ -1,5 +1,5 @@
 {
-  "generated_at": "26.12.2026 15:00",
+  "generated_at": "26.12.2026 15:07",
   "totals": {
     "files_unique": 824,
     "universities": 321,
@@ -8951,7 +8951,7 @@
       "cross_uni_people": 1644,
       "cross_uni_people_nomale": 1609,
       "files_count": 6,
-      "size_bytes": 1076065,
+      "size_bytes": 1076062,
       "size_str": "1.03 МБ",
       "source_url": "https://www.herzen.spb.ru/abiturients/",
       "male_people": 187,
@@ -45651,7 +45651,7 @@
         {
           "name": "РГПУ_2024_объединённый.xlsx",
           "rel_path": "data/partner_xlsx/РГПУ_2024_объединённый.xlsx",
-          "size_bytes": 347945,
+          "size_bytes": 347942,
           "size_str": "339.8 КБ",
           "rows": 10406,
           "unique_people": 10406,
